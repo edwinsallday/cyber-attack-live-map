@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T10:15:08Z",
+ "updated": "2026-11-28T18:25:04Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,236 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "259243c742",
+   "victim": "College Board",
+   "victim_key": "college board",
+   "sector": "Education",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-28T17:45:59Z",
+   "last_seen": "2026-11-28T17:45:59Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+     "title": "College Board confirms data breach after unauthorized password changes",
+     "published": "2026-11-28T17:45:59Z"
+    }
+   ]
+  },
+  {
+   "id": "2607e0272e",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Energy & utilities",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-28T15:32:49Z",
+   "last_seen": "2026-11-28T15:32:49Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+     "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+     "published": "2026-11-28T15:32:49Z"
+    }
+   ]
+  },
+  {
+   "id": "a442c95c89",
+   "victim": "Water Plant",
+   "victim_key": "water plant",
+   "sector": "Energy & utilities",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-11-28T10:51:27Z",
+   "last_seen": "2026-11-28T13:34:03Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html",
+     "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
+     "published": "2026-11-28T10:51:27Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot/",
+     "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
+     "published": "2026-11-28T13:34:03Z"
+    }
+   ]
+  },
+  {
+   "id": "31fa0cee04",
+   "victim": "Hong Kong’s Octopus",
+   "victim_key": "hong kongs octopus",
+   "sector": "Retail & e-commerce",
+   "country": "Hong Kong",
+   "country_key": "Hong Kong",
+   "city": null,
+   "lat": 22.32,
+   "lon": 114.17,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": "nearly 30K customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-11-28T13:28:22Z",
+   "last_seen": "2026-11-28T13:28:22Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/",
+     "title": "Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants",
+     "published": "2026-11-28T13:28:22Z"
+    }
+   ]
+  },
+  {
+   "id": "99b2a19934",
+   "victim": "Hong Kong’s SmartPLAY",
+   "victim_key": "hong kongs smartplay",
+   "sector": "Travel & hospitality",
+   "country": "Hong Kong",
+   "country_key": "Hong Kong",
+   "city": null,
+   "lat": 22.32,
+   "lon": 114.17,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "90K users",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-11-28T13:24:31Z",
+   "last_seen": "2026-11-28T13:24:31Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/11/28/hong-kongs-smartplay-data-breach-potentially-exposes-90k-users/",
+     "title": "Hong Kong’s SmartPLAY data breach potentially exposes 90K users",
+     "published": "2026-11-28T13:24:31Z"
+    }
+   ]
+  },
+  {
+   "id": "636c132a36",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Transport & logistics",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "at least 113,000 customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-28T13:18:01Z",
+   "last_seen": "2026-11-28T13:18:01Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/11/28/korea-posts-mobile-service-hacked-with-personal-data-of-at-least-113000-customers-leaked/",
+     "title": "Korea Post’s mobile service hacked, with personal data of at least 113,000 customers leaked",
+     "published": "2026-11-28T13:18:01Z"
+    }
+   ]
+  },
+  {
+   "id": "f8e7c93de7",
+   "victim": "Boston Scientific",
+   "victim_key": "boston scientific",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "phishing",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-11-28T13:17:36Z",
+   "last_seen": "2026-11-28T13:17:36Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/",
+     "title": "Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack",
+     "published": "2026-11-28T13:17:36Z"
+    }
+   ]
+  },
   {
    "id": "376475770e",
    "victim": null,

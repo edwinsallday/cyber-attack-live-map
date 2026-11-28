@@ -55,6 +55,13 @@
  "coles": {
   "checked": "2026-11-18"
  },
+ "college board": {
+  "qid": "Q1109023",
+  "label": "College Board",
+  "description": "educational organization",
+  "country": "United States",
+  "checked": "2026-11-28"
+ },
  "collins aerospace": {
   "qid": "Q358594",
   "label": "Collins Aerospace",
@@ -230,5 +237,8 @@
  },
  "vendor": {
   "checked": "2026-11-20"
+ },
+ "water plant": {
+  "checked": "2026-11-28"
  }
 }
