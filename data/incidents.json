@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:11:00Z",
+ "updated": "2026-11-29T16:28:51Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,76 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "00939d404e",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-29T15:16:42Z",
+   "last_seen": "2026-11-29T15:16:42Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+     "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+     "published": "2026-11-29T15:16:42Z"
+    }
+   ]
+  },
+  {
+   "id": "259243c742",
+   "victim": "College Board",
+   "victim_key": "college board",
+   "sector": "Education",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-28T17:45:59Z",
+   "last_seen": "2026-11-29T11:07:42Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+     "title": "College Board confirms data breach after unauthorized password changes",
+     "published": "2026-11-28T17:45:59Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+     "title": "SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets",
+     "published": "2026-11-29T11:07:42Z"
+    }
+   ]
+  },
   {
    "id": "c33ac200ed",
    "victim": null,
@@ -68,38 +138,6 @@
      "url": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/",
      "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
      "published": "2026-11-29T02:23:36Z"
-    }
-   ]
-  },
-  {
-   "id": "259243c742",
-   "victim": "College Board",
-   "victim_key": "college board",
-   "sector": "Education",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-28T17:45:59Z",
-   "last_seen": "2026-11-28T17:45:59Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-     "title": "College Board confirms data breach after unauthorized password changes",
-     "published": "2026-11-28T17:45:59Z"
     }
    ]
   },
