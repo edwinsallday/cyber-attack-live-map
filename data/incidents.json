@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:28:51Z",
+ "updated": "2026-11-29T22:51:31Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -49,13 +49,19 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-11-29T15:16:42Z",
-   "last_seen": "2026-11-29T15:16:42Z",
+   "last_seen": "2026-11-29T16:47:04Z",
    "sources": [
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
      "published": "2026-11-29T15:16:42Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/new-balance-japan-data-breach/",
+     "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
+     "published": "2026-11-29T16:47:04Z"
     }
    ]
   },
