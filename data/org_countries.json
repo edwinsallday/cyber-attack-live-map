@@ -35,6 +35,13 @@
   "country": "South Korea",
   "checked": "2026-11-26"
  },
+ "boston scientific": {
+  "qid": "Q894585",
+  "label": "Boston Scientific",
+  "description": "U.S. multinational medical devices manufacturer",
+  "country": "United States",
+  "checked": "2026-11-30"
+ },
  "capcom": {
   "qid": "Q14428",
   "label": "Capcom",
@@ -78,6 +85,9 @@
   "description": "public research university in Copenhagen, Denmark",
   "country": "Denmark",
   "checked": "2026-11-18"
+ },
+ "decathlon": {
+  "checked": "2026-11-30"
  },
  "engie": {
   "qid": "Q13416787",

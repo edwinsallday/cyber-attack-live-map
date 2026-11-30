@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:08:05Z",
+ "updated": "2026-11-30T16:05:30Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,8 +25,816 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Inside Higher Ed: undefined entity: line 101, column 73"
+ ],
  "incidents": [
+  {
+   "id": "78cad4a502",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T15:59:14Z",
+   "last_seen": "2026-11-30T15:59:14Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/tech-explainer/testing-whether-segmentation-holds-when-the-identity-plane-is-compromised",
+     "title": "Testing whether segmentation holds when the identity plane is compromised",
+     "published": "2026-11-30T15:59:14Z"
+    }
+   ]
+  },
+  {
+   "id": "8ba2d9ec8f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T15:55:00Z",
+   "last_seen": "2026-11-30T15:55:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+     "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+     "published": "2026-11-30T15:55:00Z"
+    }
+   ]
+  },
+  {
+   "id": "259243c742",
+   "victim": "College Board",
+   "victim_key": "college board",
+   "sector": "Education",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-28T17:45:59Z",
+   "last_seen": "2026-11-30T15:32:17Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+     "title": "College Board confirms data breach after unauthorized password changes",
+     "published": "2026-11-28T17:45:59Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+     "title": "SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets",
+     "published": "2026-11-29T11:07:42Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/college-board-confirms-data-breach-following-unauthorized-account-access",
+     "title": "College Board confirms data breach following unauthorized account access",
+     "published": "2026-11-30T15:32:17Z"
+    }
+   ]
+  },
+  {
+   "id": "2607e0272e",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Energy & utilities",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-28T15:32:49Z",
+   "last_seen": "2026-11-30T15:30:59Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+     "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+     "published": "2026-11-28T15:32:49Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/official-software-installers-for-q-dir-and-desktopok-compromised-with-malware",
+     "title": "Official software installers for Q-Dir and DesktopOK compromised with malware",
+     "published": "2026-11-30T15:30:59Z"
+    }
+   ]
+  },
+  {
+   "id": "8cbae16fd0",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-27T00:00:00Z",
+   "last_seen": "2026-11-30T15:14:36Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
+     "title": "British government takes services offline following ‘cyber incident’",
+     "published": "2026-11-27T00:00:00Z"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/uk-welfare-services-offline/",
+     "title": "UK Welfare and Pension Services Taken Offline Following Cyber Incident",
+     "published": "2026-11-27T11:15:00Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/department-for-work-and-pensions-takes-systems-offline-following-cyber-incident",
+     "title": "Department for Work and Pensions takes systems offline following cyber incident",
+     "published": "2026-11-30T15:14:36Z"
+    }
+   ]
+  },
+  {
+   "id": "62ce00fb3a",
+   "victim": "SAP",
+   "victim_key": "sap",
+   "sector": "Technology",
+   "country": "Germany",
+   "country_key": "Germany",
+   "city": null,
+   "lat": 51.13,
+   "lon": 10.29,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-11-27T03:39:12Z",
+   "last_seen": "2026-11-30T15:04:28Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/sap-security-incident/",
+     "title": "SAP Confirms Security Incident as Hackers Reportedly Steal GitHub Tokens and Alter Code",
+     "published": "2026-11-27T03:39:12Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+     "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
+     "published": "2026-11-27T07:36:14Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+     "title": "SAP confirms security incident after suspicious GitHub activity",
+     "published": "2026-11-27T09:56:36Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/sap-germany-cyberattack-github",
+     "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
+     "published": "2026-11-27T13:15:00Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/sap-investigates-security-incident-involving-github-environment",
+     "title": "SAP investigates security incident involving GitHub environment",
+     "published": "2026-11-30T15:04:28Z"
+    }
+   ]
+  },
+  {
+   "id": "10ca47fba7",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T14:56:38Z",
+   "last_seen": "2026-11-30T14:56:38Z",
+   "sources": [
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/1password-hacker-breached-employee-github-account/875855/",
+     "title": "1Password says hacker breached employee GitHub account and stole limited customer data",
+     "published": "2026-11-30T14:56:38Z"
+    }
+   ]
+  },
+  {
+   "id": "0d35f38fc3",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T14:35:16Z",
+   "last_seen": "2026-11-30T14:35:16Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/one-click-google-account/",
+     "title": "Hackers Advertise One-Click Google Account Hijacks and Windows Zero-Days on Dark Web",
+     "published": "2026-11-30T14:35:16Z"
+    }
+   ]
+  },
+  {
+   "id": "4de0291cd7",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Energy & utilities",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T13:30:00Z",
+   "last_seen": "2026-11-30T13:30:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/japan-jera-cyberattack-energy",
+     "title": "Japan’s JERA power company says it was hacked",
+     "published": "2026-11-30T13:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "0d6dfb1db4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "espionage",
+   "records": null,
+   "actor": "Salt Typhoon",
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T13:18:37Z",
+   "last_seen": "2026-11-30T13:18:37Z",
+   "sources": [
+    {
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ai/artex-ai-framework-automates-cyberattacks-from-reconnaissance-to-privileged-access-microsoft-warns/",
+     "title": "ARTEX AI framework automates cyberattacks from reconnaissance to privileged access, Microsoft warns",
+     "published": "2026-11-30T13:18:37Z"
+    }
+   ]
+  },
+  {
+   "id": "0715aeece2",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "Czechia",
+   "country_key": "Czechia",
+   "city": null,
+   "lat": 49.78,
+   "lon": 15.33,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T13:15:00Z",
+   "last_seen": "2026-11-30T13:15:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+     "title": "Czechia suspends government portals, digital ID service after cyberattack",
+     "published": "2026-11-30T13:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": "14c2f279b5",
+   "victim": "Switzerland",
+   "victim_key": "switzerland",
+   "sector": "Technology",
+   "country": "Switzerland",
+   "country_key": "Switzerland",
+   "city": null,
+   "lat": 46.79,
+   "lon": 8.12,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-11-25T16:02:38Z",
+   "last_seen": "2026-11-30T13:11:39Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/switzerland-ai-agent-cyberattacks/",
+     "title": "Switzerland Confirms First AI-Agent Cyberattacks That Successfully Compromised IT Systems",
+     "published": "2026-11-25T16:02:38Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
+     "title": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
+     "published": "2026-11-25T21:06:55Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+     "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+     "published": "2026-11-27T06:04:20Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/ai-agent-cyberattacks-hit-switzerland/",
+     "title": "Switzerland Confirms First Autonomous AI Agent Cyberattacks on Critical Infrastructure",
+     "published": "2026-11-27T09:08:37Z"
+    },
+    {
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ai/swiss-italian-agencies-warn-of-escalating-ai-driven-attacks-as-autonomous-agents-compromise-organizations-critical-infrastructure/",
+     "title": "Swiss, Italian agencies warn of escalating AI-driven attacks as autonomous agents compromise organizations, critical infrastructure",
+     "published": "2026-11-30T13:11:39Z"
+    }
+   ]
+  },
+  {
+   "id": "fc27df21d7",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-28T01:18:52Z",
+   "last_seen": "2026-11-30T13:08:08Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/11/27/cyber-incident-disrupting-services-for-pacific-blue-cross-members/",
+     "title": "Cyber incident disrupting services for Pacific Blue Cross members",
+     "published": "2026-11-28T01:18:52Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+     "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+     "published": "2026-11-30T13:08:08Z"
+    }
+   ]
+  },
+  {
+   "id": "cbac746d95",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T12:51:36Z",
+   "last_seen": "2026-11-30T12:51:36Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/",
+     "title": "SAP stays tight-lipped on breach of its GitHub environment",
+     "published": "2026-11-30T12:51:36Z"
+    }
+   ]
+  },
+  {
+   "id": "f8e7c93de7",
+   "victim": "Boston Scientific",
+   "victim_key": "boston scientific",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "phishing",
+   "records": "177,000 People",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-11-28T13:17:36Z",
+   "last_seen": "2026-11-30T12:00:12Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/",
+     "title": "Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack",
+     "published": "2026-11-28T13:17:36Z"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
+     "title": "Boston Scientific Notifies Customers About Personal Data Breach",
+     "published": "2026-11-30T10:00:00Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+     "title": "Boston Scientific Data Breach Exposes 177,000 People",
+     "published": "2026-11-30T10:02:45Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
+     "title": "Boston Scientific hit by vishing attack impacting 177,789 people",
+     "published": "2026-11-30T12:00:12Z"
+    }
+   ]
+  },
+  {
+   "id": "ed17a99845",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T10:58:13Z",
+   "last_seen": "2026-11-30T10:58:13Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/",
+     "title": "RuneScape maker Jagex confirms breach, resets authentication tokens",
+     "published": "2026-11-30T10:58:13Z"
+    }
+   ]
+  },
+  {
+   "id": "a16c980f95",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T10:10:14Z",
+   "last_seen": "2026-11-30T10:10:14Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+     "title": "RuneScape dev discloses breach, warns players to change passwords",
+     "published": "2026-11-30T10:10:14Z"
+    }
+   ]
+  },
+  {
+   "id": "3d03f6e1f1",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T09:20:00Z",
+   "last_seen": "2026-11-30T09:20:00Z",
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/new-balance-japan-breach/",
+     "title": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
+     "published": "2026-11-30T09:20:00Z"
+    }
+   ]
+  },
+  {
+   "id": "5d885b0f56",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T08:53:56Z",
+   "last_seen": "2026-11-30T08:53:56Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+     "title": "easyDNS data breach exposes customer personal info, AWS keys",
+     "published": "2026-11-30T08:53:56Z"
+    }
+   ]
+  },
+  {
+   "id": "9413ce11cc",
+   "victim": "UK’s Biggest-Spending Government Department",
+   "victim_key": "uks biggestspending government department",
+   "sector": "Government & defence",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-11-30T08:22:53Z",
+   "last_seen": "2026-11-30T08:22:53Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+     "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+     "published": "2026-11-30T08:22:53Z"
+    }
+   ]
+  },
+  {
+   "id": "c138e9a9d0",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T08:07:17Z",
+   "last_seen": "2026-11-30T08:07:17Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/runescape-data-breach/",
+     "title": "Hackers Breach RuneScape Systems, Triggering Game Shutdown and Security Token Resets",
+     "published": "2026-11-30T08:07:17Z"
+    }
+   ]
+  },
+  {
+   "id": "ab9a54e702",
+   "victim": "Decathlon",
+   "victim_key": "decathlon",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T04:54:58Z",
+   "last_seen": "2026-11-30T04:54:58Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/decathlon-data-breach/",
+     "title": "Decathlon Data Breach Exposes 137,535 Email, Phone Numbers, and Addresses",
+     "published": "2026-11-30T04:54:58Z"
+    }
+   ]
+  },
   {
    "id": "98404916e8",
    "victim": null,
@@ -154,44 +962,6 @@
    ]
   },
   {
-   "id": "259243c742",
-   "victim": "College Board",
-   "victim_key": "college board",
-   "sector": "Education",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-28T17:45:59Z",
-   "last_seen": "2026-11-29T11:07:42Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-     "title": "College Board confirms data breach after unauthorized password changes",
-     "published": "2026-11-28T17:45:59Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
-     "title": "SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets",
-     "published": "2026-11-29T11:07:42Z"
-    }
-   ]
-  },
-  {
    "id": "c33ac200ed",
    "victim": null,
    "victim_key": "",
@@ -232,38 +1002,6 @@
      "url": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/",
      "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
      "published": "2026-11-29T02:23:36Z"
-    }
-   ]
-  },
-  {
-   "id": "2607e0272e",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Energy & utilities",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-28T15:32:49Z",
-   "last_seen": "2026-11-28T15:32:49Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-     "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-     "published": "2026-11-28T15:32:49Z"
     }
    ]
   },
@@ -402,38 +1140,6 @@
    ]
   },
   {
-   "id": "f8e7c93de7",
-   "victim": "Boston Scientific",
-   "victim_key": "boston scientific",
-   "sector": "Healthcare",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "phishing",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-11-28T13:17:36Z",
-   "last_seen": "2026-11-28T13:17:36Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/",
-     "title": "Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack",
-     "published": "2026-11-28T13:17:36Z"
-    }
-   ]
-  },
-  {
    "id": "376475770e",
    "victim": null,
    "victim_key": "",
@@ -526,38 +1232,6 @@
      "url": "https://cybersecuritynews.com/iphone-users-are-being-hacked/",
      "title": "Telegram Warns iPhone Users Are Being Hacked on a Massive Scale; Just Visiting a Website Could Be Enough",
      "published": "2026-11-28T04:48:49Z"
-    }
-   ]
-  },
-  {
-   "id": "fc27df21d7",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Healthcare",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-28T01:18:52Z",
-   "last_seen": "2026-11-28T01:18:52Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/11/27/cyber-incident-disrupting-services-for-pacific-blue-cross-members/",
-     "title": "Cyber incident disrupting services for Pacific Blue Cross members",
-     "published": "2026-11-28T01:18:52Z"
     }
    ]
   },
@@ -912,56 +1586,6 @@
    ]
   },
   {
-   "id": "62ce00fb3a",
-   "victim": "SAP",
-   "victim_key": "sap",
-   "sector": "Technology",
-   "country": "Germany",
-   "country_key": "Germany",
-   "city": null,
-   "lat": 51.13,
-   "lon": 10.29,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-11-27T03:39:12Z",
-   "last_seen": "2026-11-27T13:15:00Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/sap-security-incident/",
-     "title": "SAP Confirms Security Incident as Hackers Reportedly Steal GitHub Tokens and Alter Code",
-     "published": "2026-11-27T03:39:12Z"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-     "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-     "published": "2026-11-27T07:36:14Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-     "title": "SAP confirms security incident after suspicious GitHub activity",
-     "published": "2026-11-27T09:56:36Z"
-    },
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/sap-germany-cyberattack-github",
-     "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
-     "published": "2026-11-27T13:15:00Z"
-    }
-   ]
-  },
-  {
    "id": "e9045b4692",
    "victim": null,
    "victim_key": "",
@@ -1102,44 +1726,6 @@
    ]
   },
   {
-   "id": "8cbae16fd0",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Banking & finance",
-   "country": "United Kingdom",
-   "country_key": "United Kingdom",
-   "city": null,
-   "lat": 53.88,
-   "lon": -2.66,
-   "precision": "country",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-27T00:00:00Z",
-   "last_seen": "2026-11-27T11:15:00Z",
-   "sources": [
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-     "title": "British government takes services offline following ‘cyber incident’",
-     "published": "2026-11-27T00:00:00Z"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/uk-welfare-services-offline/",
-     "title": "UK Welfare and Pension Services Taken Offline Following Cyber Incident",
-     "published": "2026-11-27T11:15:00Z"
-    }
-   ]
-  },
-  {
    "id": "564b556565",
    "victim": null,
    "victim_key": "",
@@ -1168,56 +1754,6 @@
      "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
      "title": "100,000 Potentially Impacted by Colorado Data Breach",
      "published": "2026-11-27T09:30:54Z"
-    }
-   ]
-  },
-  {
-   "id": "14c2f279b5",
-   "victim": "Switzerland",
-   "victim_key": "switzerland",
-   "sector": "Technology",
-   "country": "Switzerland",
-   "country_key": "Switzerland",
-   "city": null,
-   "lat": 46.79,
-   "lon": 8.12,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-11-25T16:02:38Z",
-   "last_seen": "2026-11-27T09:08:37Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/switzerland-ai-agent-cyberattacks/",
-     "title": "Switzerland Confirms First AI-Agent Cyberattacks That Successfully Compromised IT Systems",
-     "published": "2026-11-25T16:02:38Z"
-    },
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
-     "title": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
-     "published": "2026-11-25T21:06:55Z"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-     "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-     "published": "2026-11-27T06:04:20Z"
-    },
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/ai-agent-cyberattacks-hit-switzerland/",
-     "title": "Switzerland Confirms First Autonomous AI Agent Cyberattacks on Critical Infrastructure",
-     "published": "2026-11-27T09:08:37Z"
     }
    ]
   },
