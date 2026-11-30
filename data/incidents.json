@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:51:31Z",
+ "updated": "2026-11-30T04:08:05Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -28,6 +28,88 @@
  "feed_errors": [],
  "incidents": [
   {
+   "id": "98404916e8",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-26T11:05:01Z",
+   "last_seen": "2026-11-30T02:43:55Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/11/26/fincen-breach-systems-offline/",
+     "title": "US agency tracking money laundering is latest casualty in string of federal breaches",
+     "published": "2026-11-26T11:05:01Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/11/27/hackers-breach-us-air-force-cloud-one-platform-putting-military-data-at-risk/",
+     "title": "Hackers breach US Air Force Cloud One platform, putting military data at risk",
+     "published": "2026-11-27T13:02:10Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+     "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+     "published": "2026-11-27T15:09:40Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/weekly-cybersecurity-newsletter-nov-2/",
+     "title": "Weekly Cybersecurity Newsletter: U.S. Air Force Cloud Breach, SAP Security Incident, 1Password Breach, and More",
+     "published": "2026-11-30T02:43:55Z"
+    }
+   ]
+  },
+  {
+   "id": "a84b96ed6c",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": "$1.64 million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T00:39:15Z",
+   "last_seen": "2026-11-30T00:39:15Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack/",
+     "title": "AU: Hi-View Resources loses $1.64 million in cyberattack",
+     "published": "2026-11-30T00:39:15Z"
+    }
+   ]
+  },
+  {
    "id": "00939d404e",
    "victim": null,
    "victim_key": "",
@@ -49,7 +131,7 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-11-29T15:16:42Z",
-   "last_seen": "2026-11-29T16:47:04Z",
+   "last_seen": "2026-11-30T00:38:42Z",
    "sources": [
     {
      "name": "BleepingComputer",
@@ -62,6 +144,12 @@
      "url": "https://cybersecuritynews.com/new-balance-japan-data-breach/",
      "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
      "published": "2026-11-29T16:47:04Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/",
+     "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
+     "published": "2026-11-30T00:38:42Z"
     }
    ]
   },
@@ -378,6 +466,38 @@
    ]
   },
   {
+   "id": "7ee7ee38a1",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-28T08:18:09Z",
+   "last_seen": "2026-11-28T08:18:09Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/qualified-e-signature-certified-a-plaintext-leak-830-page-gdpr-export-exposes-905672-characters-under-1044-black-bars/",
+     "title": "Qualified E-Signature Certified a Plaintext Leak: 830-Page GDPR Export Exposes 905,672 Characters Under 1,044 Black Bars",
+     "published": "2026-11-28T08:18:09Z"
+    }
+   ]
+  },
+  {
    "id": "436306d235",
    "victim": null,
    "victim_key": "",
@@ -616,50 +736,6 @@
      "url": "https://www.hipaajournal.com/data-breaches-leggett-comprehensive-orthopedics-kern-county-behavioral-health/",
      "title": "Data Breaches Confirmed by Leggett & Platt; Comprehensive Orthopedics; Kern County Behavioral Health",
      "published": "2026-11-27T16:37:36Z"
-    }
-   ]
-  },
-  {
-   "id": "98404916e8",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Government & defence",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-26T11:05:01Z",
-   "last_seen": "2026-11-27T15:09:40Z",
-   "sources": [
-    {
-     "name": "Help Net Security",
-     "url": "https://www.helpnetsecurity.com/2026/11/26/fincen-breach-systems-offline/",
-     "title": "US agency tracking money laundering is latest casualty in string of federal breaches",
-     "published": "2026-11-26T11:05:01Z"
-    },
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/11/27/hackers-breach-us-air-force-cloud-one-platform-putting-military-data-at-risk/",
-     "title": "Hackers breach US Air Force Cloud One platform, putting military data at risk",
-     "published": "2026-11-27T13:02:10Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-     "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-     "published": "2026-11-27T15:09:40Z"
     }
    ]
   },
