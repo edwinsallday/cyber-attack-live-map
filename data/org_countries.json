@@ -174,6 +174,13 @@
   "country": "United States",
   "checked": "2026-11-18"
  },
+ "pacific blue cross": {
+  "qid": "Q24965390",
+  "label": "Pacific Blue Cross",
+  "description": "health insurance provider in Canada",
+  "country": "Canada",
+  "checked": "2026-12-01"
+ },
  "plagiarism checker turnitin": {
   "checked": "2026-11-25"
  },
@@ -196,6 +203,9 @@
   "description": "financial technology company",
   "country": "Lithuania",
   "checked": "2026-11-18"
+ },
+ "sat administrator college board": {
+  "checked": "2026-12-01"
  },
  "sbc medical group": {
   "checked": "2026-11-20"

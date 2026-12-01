@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:05:30Z",
+ "updated": "2026-12-01T06:46:24Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -29,6 +29,392 @@
   "Inside Higher Ed: undefined entity: line 101, column 73"
  ],
  "incidents": [
+  {
+   "id": "8cbae16fd0",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-27T00:00:00Z",
+   "last_seen": "2026-12-01T06:35:36Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
+     "title": "British government takes services offline following ‘cyber incident’",
+     "published": "2026-11-27T00:00:00Z"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/uk-welfare-services-offline/",
+     "title": "UK Welfare and Pension Services Taken Offline Following Cyber Incident",
+     "published": "2026-11-27T11:15:00Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/department-for-work-and-pensions-takes-systems-offline-following-cyber-incident",
+     "title": "Department for Work and Pensions takes systems offline following cyber incident",
+     "published": "2026-11-30T15:14:36Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/dwp-cyberattack-likely-ai-enabled/",
+     "title": "AI-Enabled Cyberattack Knocks UK Welfare Department’s Online Services Offline",
+     "published": "2026-12-01T06:35:36Z"
+    }
+   ]
+  },
+  {
+   "id": "2996e4bc5f",
+   "victim": "Canada",
+   "victim_key": "canada",
+   "sector": "Technology",
+   "country": "Canada",
+   "country_key": "Canada",
+   "city": null,
+   "lat": 57.75,
+   "lon": -101.57,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-01T05:19:17Z",
+   "last_seen": "2026-12-01T05:19:17Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/",
+     "title": "Canada Says Hackers Using AI Tools Breached Its Export Controls System",
+     "published": "2026-12-01T05:19:17Z"
+    }
+   ]
+  },
+  {
+   "id": "fc27df21d7",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "Canada",
+   "country_key": "Canada",
+   "city": null,
+   "lat": 57.75,
+   "lon": -101.57,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-28T01:18:52Z",
+   "last_seen": "2026-11-30T23:38:27Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/11/27/cyber-incident-disrupting-services-for-pacific-blue-cross-members/",
+     "title": "Cyber incident disrupting services for Pacific Blue Cross members",
+     "published": "2026-11-28T01:18:52Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+     "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+     "published": "2026-11-30T13:08:08Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/pacific-blue-cross-investigates-cyber-incident-affecting-member-services",
+     "title": "Pacific Blue Cross investigates cyber incident affecting member services",
+     "published": "2026-11-30T23:38:27Z"
+    }
+   ]
+  },
+  {
+   "id": "673003d00d",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": "Germany",
+   "country_key": "Germany",
+   "city": null,
+   "lat": 51.13,
+   "lon": 10.29,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T20:18:59Z",
+   "last_seen": "2026-11-30T23:38:01Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+     "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+     "published": "2026-11-30T20:18:59Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/german-retailer-dm-reports-data-breach-at-third-party-service-provider-bazaarvoice",
+     "title": "German retailer dm reports data breach at third-party service provider Bazaarvoice",
+     "published": "2026-11-30T23:38:01Z"
+    }
+   ]
+  },
+  {
+   "id": "6c904cad8a",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "Czechia",
+   "country_key": "Czechia",
+   "city": null,
+   "lat": 49.78,
+   "lon": 15.33,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T23:08:23Z",
+   "last_seen": "2026-11-30T23:08:23Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/cyberattack-forces-czech-digital-identity-app-offline",
+     "title": "Cyberattack forces Czech digital identity app offline",
+     "published": "2026-11-30T23:08:23Z"
+    }
+   ]
+  },
+  {
+   "id": "5f76ac4f7c",
+   "victim": "Turnitin",
+   "victim_key": "turnitin",
+   "sector": "Education",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-24T18:59:52Z",
+   "last_seen": "2026-11-30T21:26:26Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
+     "title": "Turnitin discloses cyberattack affecting customer-facing systems",
+     "published": "2026-11-24T18:59:52Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+     "title": "Turnitin confirms student data exposed in education platform breach",
+     "published": "2026-11-30T21:26:26Z"
+    }
+   ]
+  },
+  {
+   "id": "7813c8af0a",
+   "victim": "SAT Administrator College Board",
+   "victim_key": "sat administrator college board",
+   "sector": "Education",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T18:27:07Z",
+   "last_seen": "2026-11-30T18:27:07Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+     "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+     "published": "2026-11-30T18:27:07Z"
+    }
+   ]
+  },
+  {
+   "id": "259243c742",
+   "victim": "College Board",
+   "victim_key": "college board",
+   "sector": "Education",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-28T17:45:59Z",
+   "last_seen": "2026-11-30T16:45:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+     "title": "College Board confirms data breach after unauthorized password changes",
+     "published": "2026-11-28T17:45:59Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+     "title": "SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets",
+     "published": "2026-11-29T11:07:42Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/college-board-confirms-data-breach-following-unauthorized-account-access",
+     "title": "College Board confirms data breach following unauthorized account access",
+     "published": "2026-11-30T15:32:17Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/cyberattack-college-board-ai",
+     "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+     "published": "2026-11-30T16:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": "b1fc74a662",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T16:38:52Z",
+   "last_seen": "2026-11-30T16:38:52Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+     "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+     "published": "2026-11-30T16:38:52Z"
+    }
+   ]
+  },
+  {
+   "id": "5d885b0f56",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T08:53:56Z",
+   "last_seen": "2026-11-30T16:02:56Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+     "title": "easyDNS data breach exposes customer personal info, AWS keys",
+     "published": "2026-11-30T08:53:56Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+     "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+     "published": "2026-11-30T16:02:56Z"
+    }
+   ]
+  },
   {
    "id": "78cad4a502",
    "victim": null,
@@ -94,50 +480,6 @@
    ]
   },
   {
-   "id": "259243c742",
-   "victim": "College Board",
-   "victim_key": "college board",
-   "sector": "Education",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-28T17:45:59Z",
-   "last_seen": "2026-11-30T15:32:17Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-     "title": "College Board confirms data breach after unauthorized password changes",
-     "published": "2026-11-28T17:45:59Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
-     "title": "SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets",
-     "published": "2026-11-29T11:07:42Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/college-board-confirms-data-breach-following-unauthorized-account-access",
-     "title": "College Board confirms data breach following unauthorized account access",
-     "published": "2026-11-30T15:32:17Z"
-    }
-   ]
-  },
-  {
    "id": "2607e0272e",
    "victim": null,
    "victim_key": "",
@@ -176,46 +518,34 @@
    ]
   },
   {
-   "id": "8cbae16fd0",
+   "id": "159ce0fc46",
    "victim": null,
    "victim_key": "",
-   "sector": "Banking & finance",
-   "country": "United Kingdom",
-   "country_key": "United Kingdom",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
    "city": null,
-   "lat": 53.88,
-   "lon": -2.66,
-   "precision": "country",
+   "lat": null,
+   "lon": null,
+   "precision": "none",
    "country_source": null,
-   "type": "other",
+   "type": "data_breach",
    "records": null,
    "actor": null,
    "attacker_country": null,
    "attacker_lat": null,
    "attacker_lon": null,
-   "critical": true,
+   "critical": false,
    "summary": null,
    "confidence": "low",
-   "first_seen": "2026-11-27T00:00:00Z",
-   "last_seen": "2026-11-30T15:14:36Z",
+   "first_seen": "2026-11-30T15:16:38Z",
+   "last_seen": "2026-11-30T15:16:38Z",
    "sources": [
     {
-     "name": "The Record",
-     "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-     "title": "British government takes services offline following ‘cyber incident’",
-     "published": "2026-11-27T00:00:00Z"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/uk-welfare-services-offline/",
-     "title": "UK Welfare and Pension Services Taken Offline Following Cyber Incident",
-     "published": "2026-11-27T11:15:00Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/department-for-work-and-pensions-takes-systems-offline-following-cyber-incident",
-     "title": "Department for Work and Pensions takes systems offline following cyber incident",
-     "published": "2026-11-30T15:14:36Z"
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+     "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+     "published": "2026-11-30T15:16:38Z"
     }
    ]
   },
@@ -492,44 +822,6 @@
    ]
   },
   {
-   "id": "fc27df21d7",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Healthcare",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-28T01:18:52Z",
-   "last_seen": "2026-11-30T13:08:08Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/11/27/cyber-incident-disrupting-services-for-pacific-blue-cross-members/",
-     "title": "Cyber incident disrupting services for Pacific Blue Cross members",
-     "published": "2026-11-28T01:18:52Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-     "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-     "published": "2026-11-30T13:08:08Z"
-    }
-   ]
-  },
-  {
    "id": "cbac746d95",
    "victim": null,
    "victim_key": "",
@@ -704,38 +996,6 @@
      "url": "https://www.infosecurity-magazine.com/news/new-balance-japan-breach/",
      "title": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
      "published": "2026-11-30T09:20:00Z"
-    }
-   ]
-  },
-  {
-   "id": "5d885b0f56",
-   "victim": null,
-   "victim_key": "",
-   "sector": null,
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-30T08:53:56Z",
-   "last_seen": "2026-11-30T08:53:56Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-     "title": "easyDNS data breach exposes customer personal info, AWS keys",
-     "published": "2026-11-30T08:53:56Z"
     }
    ]
   },
@@ -2830,38 +3090,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/",
      "title": "New Inception extortion gang launches large-scale vishing campaign",
      "published": "2026-11-24T20:21:20Z"
-    }
-   ]
-  },
-  {
-   "id": "5f76ac4f7c",
-   "victim": "Turnitin",
-   "victim_key": "turnitin",
-   "sector": null,
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-24T18:59:52Z",
-   "last_seen": "2026-11-24T18:59:52Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
-     "title": "Turnitin discloses cyberattack affecting customer-facing systems",
-     "published": "2026-11-24T18:59:52Z"
     }
    ]
   },
