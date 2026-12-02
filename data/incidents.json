@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:46:24Z",
+ "updated": "2026-12-02T04:18:44Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -26,9 +26,41 @@
   "CSIS"
  ],
  "feed_errors": [
-  "Inside Higher Ed: undefined entity: line 101, column 73"
+  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
  ],
  "incidents": [
+  {
+   "id": "318c2d5d8c",
+   "victim": "Japan’s Energy Firm JERA",
+   "victim_key": "japans energy firm jera",
+   "sector": "Energy & utilities",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-01T20:30:39Z",
+   "last_seen": "2026-12-01T20:30:39Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204464/cyber-crime/japans-energy-firm-jera-reports-data-breach-investigates-exposure-of-business-information.html",
+     "title": "Japan’s Energy Firm JERA Reports Data Breach, Investigates Exposure of Business Information",
+     "published": "2026-12-01T20:30:39Z"
+    }
+   ]
+  },
   {
    "id": "8cbae16fd0",
    "victim": null,
@@ -51,7 +83,7 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-11-27T00:00:00Z",
-   "last_seen": "2026-12-01T06:35:36Z",
+   "last_seen": "2026-12-01T19:59:41Z",
    "sources": [
     {
      "name": "The Record",
@@ -76,6 +108,44 @@
      "url": "https://thecyberexpress.com/dwp-cyberattack-likely-ai-enabled/",
      "title": "AI-Enabled Cyberattack Knocks UK Welfare Department’s Online Services Offline",
      "published": "2026-12-01T06:35:36Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+     "title": "UK probes suspected AI-powered cyberattack on pensions department",
+     "published": "2026-12-01T19:59:41Z"
+    }
+   ]
+  },
+  {
+   "id": "888ac6df25",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Crypto & digital assets",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "financial_theft",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T18:09:00Z",
+   "last_seen": "2026-12-01T18:09:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+     "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
+     "published": "2026-12-01T18:09:00Z"
     }
    ]
   },
@@ -101,13 +171,313 @@
    "summary": null,
    "confidence": "medium",
    "first_seen": "2026-12-01T05:19:17Z",
-   "last_seen": "2026-12-01T05:19:17Z",
+   "last_seen": "2026-12-01T18:07:57Z",
    "sources": [
     {
      "name": "The Cyber Express",
      "url": "https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/",
      "title": "Canada Says Hackers Using AI Tools Breached Its Export Controls System",
      "published": "2026-12-01T05:19:17Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+     "title": "Canada says AI-driven attack breached its export permit system",
+     "published": "2026-12-01T18:07:57Z"
+    }
+   ]
+  },
+  {
+   "id": "f8e3897f03",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T15:22:09Z",
+   "last_seen": "2026-12-01T15:22:09Z",
+   "sources": [
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/cisa-ai-artex-agentic-frameworks-warning/875989/",
+     "title": "CISA shares advice for repelling agentic AI–fueled cyberattacks",
+     "published": "2026-12-01T15:22:09Z"
+    }
+   ]
+  },
+  {
+   "id": "61209818fa",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Energy & utilities",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T11:00:00Z",
+   "last_seen": "2026-12-01T14:18:36Z",
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
+     "title": "Japanese Power Generation Giant JERA Reveals Breach",
+     "published": "2026-12-01T11:00:00Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+     "title": "Japan's largest power company JERA hacked, operations unaffected",
+     "published": "2026-12-01T14:18:36Z"
+    }
+   ]
+  },
+  {
+   "id": "102e9dfb71",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T14:11:58Z",
+   "last_seen": "2026-12-01T14:11:58Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/01/uk-home-care-supplier-allegedly-hacked-patient-data-leaked/",
+     "title": "UK: Home care supplier allegedly hacked, patient data leaked",
+     "published": "2026-12-01T14:11:58Z"
+    }
+   ]
+  },
+  {
+   "id": "26752a98fd",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T13:37:38Z",
+   "last_seen": "2026-12-01T13:37:38Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+     "title": "easyDNS Data Breach Impacts Customer Information",
+     "published": "2026-12-01T13:37:38Z"
+    }
+   ]
+  },
+  {
+   "id": "6d02b4a4a3",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T12:56:34Z",
+   "last_seen": "2026-12-01T12:56:34Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/01/fr-bordeaux-hospital-confirms-patient-record-data-stolen-in-cyberattack/",
+     "title": "Fr: Bordeaux Hospital Confirms Patient-Record Data Stolen in Cyberattack",
+     "published": "2026-12-01T12:56:34Z"
+    }
+   ]
+  },
+  {
+   "id": "ad262cabcc",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T12:54:32Z",
+   "last_seen": "2026-12-01T12:54:32Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/01/in-shivam-medisoft-confirms-extortion-demand-amid-alleged-breach-of-13-6m-patient-records/",
+     "title": "In: Shivam Medisoft confirms extortion demand amid alleged breach of 13.6M patient records",
+     "published": "2026-12-01T12:54:32Z"
+    }
+   ]
+  },
+  {
+   "id": "84253d84a8",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T12:31:11Z",
+   "last_seen": "2026-12-01T12:31:11Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
+     "title": "Hackers grab dm shoppers’ personal data through Bazaarvoice breach",
+     "published": "2026-12-01T12:31:11Z"
+    }
+   ]
+  },
+  {
+   "id": "2f2c25cf89",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T10:23:27Z",
+   "last_seen": "2026-12-01T10:23:27Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+     "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+     "published": "2026-12-01T10:23:27Z"
+    }
+   ]
+  },
+  {
+   "id": "2319b562f8",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "Canada",
+   "country_key": "Canada",
+   "city": null,
+   "lat": 57.75,
+   "lon": -101.57,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T06:26:48Z",
+   "last_seen": "2026-12-01T06:26:48Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+     "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+     "published": "2026-12-01T06:26:48Z"
     }
    ]
   },
