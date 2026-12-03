@@ -89,6 +89,9 @@
  "decathlon": {
   "checked": "2026-11-30"
  },
+ "each": {
+  "checked": "2026-12-03"
+ },
  "engie": {
   "qid": "Q13416787",
   "label": "Engie",
@@ -120,6 +123,13 @@
   "description": "large retail travel agency in Australasia",
   "country": "Australia",
   "checked": "2026-11-28"
+ },
+ "foxconn": {
+  "qid": "Q463094",
+  "label": "Foxconn",
+  "description": "Taiwanese multinational electronics contract manufacturer",
+  "country": "Taiwan",
+  "checked": "2026-12-03"
  },
  "frontline education": {
   "checked": "2026-11-18"
@@ -157,6 +167,9 @@
   "country": "Spain",
   "checked": "2026-11-24"
  },
+ "lifestance health": {
+  "checked": "2026-12-03"
+ },
  "maileva": {
   "checked": "2026-11-18"
  },
@@ -174,6 +187,9 @@
   "country": "United States",
   "checked": "2026-11-18"
  },
+ "osaic wealth": {
+  "checked": "2026-12-03"
+ },
  "pacific blue cross": {
   "qid": "Q24965390",
   "label": "Pacific Blue Cross",
@@ -186,6 +202,9 @@
  },
  "prism medical products": {
   "checked": "2026-11-24"
+ },
+ "proliance surgeons": {
+  "checked": "2026-12-03"
  },
  "rackspace": {
   "checked": "2026-11-23"

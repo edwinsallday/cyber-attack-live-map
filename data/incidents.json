@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:18:44Z",
+ "updated": "2026-12-03T04:14:17Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,818 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "f5564ed990",
+   "victim": "Florida",
+   "victim_key": "florida",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-03T03:05:09Z",
+   "last_seen": "2026-12-03T03:05:09Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/",
+     "title": "Daixin starts to leak data from Florida hospice and home health care network breach",
+     "published": "2026-12-03T03:05:09Z"
+    }
+   ]
+  },
+  {
+   "id": "4009f383d5",
+   "victim": "LifeStance Health",
+   "victim_key": "lifestance health",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-03T02:05:48Z",
+   "last_seen": "2026-12-03T02:05:48Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/02/lifestance-health-confirms-security-incident-investigating-scope/",
+     "title": "LifeStance Health Confirms Security Incident, Investigating Scope",
+     "published": "2026-12-03T02:05:48Z"
+    }
+   ]
+  },
+  {
+   "id": "837a92ef3e",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "Ghana",
+   "country_key": "Ghana",
+   "city": null,
+   "lat": 7.93,
+   "lon": -1.24,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T23:40:15Z",
+   "last_seen": "2026-12-02T23:40:15Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/ghana-central-bank-limits-withdrawals-following-cyberattacks",
+     "title": "Ghana central bank limits withdrawals following cyberattacks",
+     "published": "2026-12-02T23:40:15Z"
+    }
+   ]
+  },
+  {
+   "id": "393862c0ea",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T23:34:20Z",
+   "last_seen": "2026-12-02T23:34:20Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/perplexity-fends-off-autonomous-ai-powered-cyberattack",
+     "title": "Perplexity fends off autonomous AI-powered cyberattack",
+     "published": "2026-12-02T23:34:20Z"
+    }
+   ]
+  },
+  {
+   "id": "3b7431de91",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "2.1 million patients",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T23:33:05Z",
+   "last_seen": "2026-12-02T23:33:05Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/lifestance-health-data-breach-impacts-2-1-million-patients",
+     "title": "Lifestance health data breach impacts 2.1 million patients",
+     "published": "2026-12-02T23:33:05Z"
+    }
+   ]
+  },
+  {
+   "id": "57a9850fb8",
+   "victim": "Foxconn",
+   "victim_key": "foxconn",
+   "sector": "Manufacturing & industry",
+   "country": "Taiwan",
+   "country_key": "Taiwan",
+   "city": null,
+   "lat": 23.74,
+   "lon": 120.97,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": "$15 million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T19:28:48Z",
+   "last_seen": "2026-12-02T23:32:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+     "title": "Foxconn confirms security breach after hackers demand $15 million",
+     "published": "2026-12-02T19:28:48Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/foxconn-confirms-security-breach-following-data-theft-claims",
+     "title": "Foxconn confirms security breach following data theft claims",
+     "published": "2026-12-02T23:32:00Z"
+    }
+   ]
+  },
+  {
+   "id": "883242c55f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T23:27:43Z",
+   "last_seen": "2026-12-02T23:27:43Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/healthcare-and-insurance-providers-report-massive-data-breaches",
+     "title": "Healthcare and insurance providers report massive data breaches",
+     "published": "2026-12-02T23:27:43Z"
+    }
+   ]
+  },
+  {
+   "id": "2ac7b84310",
+   "victim": "Osaic Wealth",
+   "victim_key": "osaic wealth",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "3.3 million people",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T08:15:56Z",
+   "last_seen": "2026-12-02T22:32:39Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+     "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+     "published": "2026-12-02T08:15:56Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+     "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+     "published": "2026-12-02T22:32:39Z"
+    }
+   ]
+  },
+  {
+   "id": "a496ac4bfb",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Telecoms",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T19:30:57Z",
+   "last_seen": "2026-12-02T19:30:57Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+     "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+     "published": "2026-12-02T19:30:57Z"
+    }
+   ]
+  },
+  {
+   "id": "1264dbf91a",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T18:30:00Z",
+   "last_seen": "2026-12-02T18:30:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+     "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+     "published": "2026-12-02T18:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "eec77e5451",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T15:20:42Z",
+   "last_seen": "2026-12-02T16:06:23Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/02/pcloud-says-last-weeks-breach-exposed-encrypted-password-vaults/",
+     "title": "pCloud says last week’s breach exposed encrypted password vaults",
+     "published": "2026-12-02T15:20:42Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+     "title": "pCloud confirms hackers accessed encrypted password vaults",
+     "published": "2026-12-02T16:06:23Z"
+    }
+   ]
+  },
+  {
+   "id": "becd13effc",
+   "victim": "South African",
+   "victim_key": "south african",
+   "sector": "Education",
+   "country": "South Africa",
+   "country_key": "South Africa",
+   "city": null,
+   "lat": -28.96,
+   "lon": 25.12,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-02T16:05:32Z",
+   "last_seen": "2026-12-02T16:05:32Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/",
+     "title": "d6 breach hits South African school parent portal, company says",
+     "published": "2026-12-02T16:05:32Z"
+    }
+   ]
+  },
+  {
+   "id": "2996e4bc5f",
+   "victim": "Canada",
+   "victim_key": "canada",
+   "sector": "Technology",
+   "country": "Canada",
+   "country_key": "Canada",
+   "city": null,
+   "lat": 57.75,
+   "lon": -101.57,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-01T05:19:17Z",
+   "last_seen": "2026-12-02T15:00:00Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/",
+     "title": "Canada Says Hackers Using AI Tools Breached Its Export Controls System",
+     "published": "2026-12-01T05:19:17Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+     "title": "Canada says AI-driven attack breached its export permit system",
+     "published": "2026-12-01T18:07:57Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/nexcol-breach-affected-4600-users/",
+     "title": "125,000 Documents Exposed in Canada’s NEXCOL Breach, Minister Anand Confirms",
+     "published": "2026-12-02T06:44:29Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+     "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+     "published": "2026-12-02T11:33:56Z"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
+     "title": "Canada Says Export Permit Breach Affected 125,000 Documents",
+     "published": "2026-12-02T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "c5f5911ac8",
+   "victim": "Proliance Surgeons",
+   "victim_key": "proliance surgeons",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "source",
+   "type": "data_breach",
+   "records": "1.69M Patients",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T14:27:46Z",
+   "last_seen": "2026-12-02T14:27:46Z",
+   "sources": [
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/proliance-surgeons-data-breach/",
+     "title": "Proliance Surgeons Discloses Cybersecurity Incident Affecting 1.69M Patients",
+     "published": "2026-12-02T14:27:46Z"
+    }
+   ]
+  },
+  {
+   "id": "a8a497f96a",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T14:00:32Z",
+   "last_seen": "2026-12-02T14:00:32Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/02/la-green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/",
+     "title": "LA: Green Clinic issues public notice on cyberattack; historical patient records remain unavailable",
+     "published": "2026-12-02T14:00:32Z"
+    }
+   ]
+  },
+  {
+   "id": "8f7e7f73cb",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T13:48:26Z",
+   "last_seen": "2026-12-02T13:48:26Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/wardenstealer-malware/",
+     "title": "WardenStealer Malware Targets ChatGPT and Claude Tokens as Stolen AI Access Goes on Sale",
+     "published": "2026-12-02T13:48:26Z"
+    }
+   ]
+  },
+  {
+   "id": "7ff66145c5",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Crypto & digital assets",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T13:16:03Z",
+   "last_seen": "2026-12-02T13:16:03Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/pavokwiloader-malware/",
+     "title": "PavokwiLoader Malware Hijacks Windows Browsers to Steal Passwords and Crypto Wallet Data",
+     "published": "2026-12-02T13:16:03Z"
+    }
+   ]
+  },
+  {
+   "id": "4780484628",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Telecoms",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T13:15:00Z",
+   "last_seen": "2026-12-02T13:15:00Z",
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/",
+     "title": "CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes",
+     "published": "2026-12-02T13:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": "c0a83b3421",
+   "victim": "Each",
+   "victim_key": "each",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T13:11:38Z",
+   "last_seen": "2026-12-02T13:11:38Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+     "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+     "published": "2026-12-02T13:11:38Z"
+    }
+   ]
+  },
+  {
+   "id": "8284ab0f18",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ddos",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T12:51:44Z",
+   "last_seen": "2026-12-02T12:51:44Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/flylegit-malware/",
+     "title": "FlyLegit Malware Turns Compromised Devices Into Remote-Controlled Attack Machines",
+     "published": "2026-12-02T12:51:44Z"
+    }
+   ]
+  },
+  {
+   "id": "8cae4ed3a5",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "espionage",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T12:48:31Z",
+   "last_seen": "2026-12-02T12:48:31Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204523/malware/tzrat-bypasses-android-protections-to-spy-on-users.html",
+     "title": "TZRat Bypasses Android Protections to Spy on Users",
+     "published": "2026-12-02T12:48:31Z"
+    }
+   ]
+  },
+  {
+   "id": "dcf404bafb",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": "Romania",
+   "country_key": "Romania",
+   "city": null,
+   "lat": 45.86,
+   "lon": 24.94,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T09:26:17Z",
+   "last_seen": "2026-12-02T09:26:17Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+     "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+     "published": "2026-12-02T09:26:17Z"
+    }
+   ]
+  },
+  {
+   "id": "3a51881186",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Telecoms",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T06:22:12Z",
+   "last_seen": "2026-12-02T06:22:12Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+     "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+     "published": "2026-12-02T06:22:12Z"
+    }
+   ]
+  },
+  {
+   "id": "33c4190b9c",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-02T05:59:49Z",
+   "last_seen": "2026-12-02T05:59:49Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/agentic-offensive-frameworks-draw-cisa/",
+     "title": "US, Canada and Switzerland Warn AI Hacking Tools Are Driving Real Breaches",
+     "published": "2026-12-02T05:59:49Z"
+    }
+   ]
+  },
   {
    "id": "318c2d5d8c",
    "victim": "Japan’s Energy Firm JERA",
@@ -150,44 +958,6 @@
    ]
   },
   {
-   "id": "2996e4bc5f",
-   "victim": "Canada",
-   "victim_key": "canada",
-   "sector": "Technology",
-   "country": "Canada",
-   "country_key": "Canada",
-   "city": null,
-   "lat": 57.75,
-   "lon": -101.57,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-01T05:19:17Z",
-   "last_seen": "2026-12-01T18:07:57Z",
-   "sources": [
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/",
-     "title": "Canada Says Hackers Using AI Tools Breached Its Export Controls System",
-     "published": "2026-12-01T05:19:17Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-     "title": "Canada says AI-driven attack breached its export permit system",
-     "published": "2026-12-01T18:07:57Z"
-    }
-   ]
-  },
-  {
    "id": "f8e3897f03",
    "victim": null,
    "victim_key": "",
@@ -286,6 +1056,38 @@
      "url": "https://databreaches.net/2026/12/01/uk-home-care-supplier-allegedly-hacked-patient-data-leaked/",
      "title": "UK: Home care supplier allegedly hacked, patient data leaked",
      "published": "2026-12-01T14:11:58Z"
+    }
+   ]
+  },
+  {
+   "id": "5f7d45e233",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T13:38:53Z",
+   "last_seen": "2026-12-01T13:38:53Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/microsoft-store-apps/",
+     "title": "Hackers Hide Malware in 4 Microsoft Store Apps, Then Disable Windows Defender and Infect PCs",
+     "published": "2026-12-01T13:38:53Z"
     }
    ]
   },
@@ -446,6 +1248,82 @@
      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
      "published": "2026-12-01T10:23:27Z"
+    }
+   ]
+  },
+  {
+   "id": "5d885b0f56",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-30T08:53:56Z",
+   "last_seen": "2026-12-01T09:23:44Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+     "title": "easyDNS data breach exposes customer personal info, AWS keys",
+     "published": "2026-11-30T08:53:56Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+     "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+     "published": "2026-11-30T16:02:56Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/easydns-data-breach/",
+     "title": "easyDNS Data Breach Exposes Customer AWS Keys and Password Hashes for 28,941 Mailboxes",
+     "published": "2026-12-01T09:23:44Z"
+    }
+   ]
+  },
+  {
+   "id": "20eb1f4ae9",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-01T08:54:52Z",
+   "last_seen": "2026-12-01T08:54:52Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/fbi-launches-90-day-countershift-campaign/",
+     "title": "FBI Launches 90-Day Countershift Campaign to Combat AI-Driven Cyberattacks and Credential Theft",
+     "published": "2026-12-01T08:54:52Z"
     }
    ]
   },
@@ -744,44 +1622,6 @@
      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
      "published": "2026-11-30T16:38:52Z"
-    }
-   ]
-  },
-  {
-   "id": "5d885b0f56",
-   "victim": null,
-   "victim_key": "",
-   "sector": null,
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-30T08:53:56Z",
-   "last_seen": "2026-11-30T16:02:56Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-     "title": "easyDNS data breach exposes customer personal info, AWS keys",
-     "published": "2026-11-30T08:53:56Z"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-     "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-     "published": "2026-11-30T16:02:56Z"
     }
    ]
   },
