@@ -89,6 +89,13 @@
  "decathlon": {
   "checked": "2026-11-30"
  },
+ "doordash": {
+  "qid": "Q20714323",
+  "label": "DoorDash",
+  "description": "American food delivery company",
+  "country": "United States",
+  "checked": "2026-12-04"
+ },
  "each": {
   "checked": "2026-12-03"
  },
@@ -199,6 +206,12 @@
  },
  "plagiarism checker turnitin": {
   "checked": "2026-11-25"
+ },
+ "port of rotterdam": {
+  "checked": "2026-12-04"
+ },
+ "port of rotterdam authority": {
+  "checked": "2026-12-04"
  },
  "prism medical products": {
   "checked": "2026-11-24"
