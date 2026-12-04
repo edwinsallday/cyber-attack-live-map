@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:31:39Z",
+ "updated": "2026-12-04T14:05:27Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -28,6 +28,102 @@
  "feed_errors": [],
  "incidents": [
   {
+   "id": "546b75bba3",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T13:19:49Z",
+   "last_seen": "2026-12-04T13:19:49Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/04/roche-activates-security-measures-after-alleged-cyber-attack/",
+     "title": "Roche activates security measures after alleged cyber attack",
+     "published": "2026-12-04T13:19:49Z"
+    }
+   ]
+  },
+  {
+   "id": "ccbeed83a0",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T11:50:11Z",
+   "last_seen": "2026-12-04T11:50:11Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+     "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+     "published": "2026-12-04T11:50:11Z"
+    }
+   ]
+  },
+  {
+   "id": "82a2c6db01",
+   "victim": "Acquia",
+   "victim_key": "acquia",
+   "sector": null,
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T11:34:01Z",
+   "last_seen": "2026-12-04T11:34:01Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+     "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+     "published": "2026-12-04T11:34:01Z"
+    }
+   ]
+  },
+  {
    "id": "c7c62d4ce6",
    "victim": "DoorDash",
    "victim_key": "doordash",
@@ -49,13 +145,221 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-04T01:08:48Z",
-   "last_seen": "2026-12-04T01:08:48Z",
+   "last_seen": "2026-12-04T09:35:54Z",
    "sources": [
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
      "published": "2026-12-04T01:08:48Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/doordash-cyberattack/",
+     "title": "DoorDash Confirms Data Breach After Attackers Use AI Tools to Exploit System Flaw",
+     "published": "2026-12-04T08:00:53Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+     "title": "DoorDash breached by attackers using AI, user data accessed",
+     "published": "2026-12-04T09:35:54Z"
+    }
+   ]
+  },
+  {
+   "id": "8bbaab6929",
+   "victim": "BreachForums",
+   "victim_key": "breachforums",
+   "sector": null,
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T09:24:18Z",
+   "last_seen": "2026-12-04T09:24:18Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/breachforums-hacked/",
+     "title": "BreachForums Hacked Again as Rival Cybercrime Forum Leaks 711,000 Email Addresses",
+     "published": "2026-12-04T09:24:18Z"
+    }
+   ]
+  },
+  {
+   "id": "e4c28b463b",
+   "victim": "Woolworths",
+   "victim_key": "woolworths",
+   "sector": "Retail & e-commerce",
+   "country": "South Africa",
+   "country_key": "South Africa",
+   "city": null,
+   "lat": -28.96,
+   "lon": 25.12,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T08:27:16Z",
+   "last_seen": "2026-12-04T08:38:40Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/woolworths-data-breach/",
+     "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
+     "published": "2026-12-04T08:27:16Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+     "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+     "published": "2026-12-04T08:38:40Z"
+    }
+   ]
+  },
+  {
+   "id": "2996e4bc5f",
+   "victim": "Canada",
+   "victim_key": "canada",
+   "sector": "Technology",
+   "country": "Canada",
+   "country_key": "Canada",
+   "city": null,
+   "lat": 57.75,
+   "lon": -101.57,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-01T05:19:17Z",
+   "last_seen": "2026-12-04T08:35:34Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/",
+     "title": "Canada Says Hackers Using AI Tools Breached Its Export Controls System",
+     "published": "2026-12-01T05:19:17Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+     "title": "Canada says AI-driven attack breached its export permit system",
+     "published": "2026-12-01T18:07:57Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/nexcol-breach-affected-4600-users/",
+     "title": "125,000 Documents Exposed in Canada’s NEXCOL Breach, Minister Anand Confirms",
+     "published": "2026-12-02T06:44:29Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+     "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+     "published": "2026-12-02T11:33:56Z"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
+     "title": "Canada Says Export Permit Breach Affected 125,000 Documents",
+     "published": "2026-12-02T15:00:00Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/canada-cyberattacks-armed-forces-portal/",
+     "title": "After NEXCOL Breach, Canada Takes Armed Forces Recruitment Site Offline",
+     "published": "2026-12-04T08:35:34Z"
+    }
+   ]
+  },
+  {
+   "id": "254d51320e",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T08:30:21Z",
+   "last_seen": "2026-12-04T08:30:21Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/aws-detects-ai-agent/",
+     "title": "AWS Detects AI Agent Attempting 94 Cyberattack Actions in Just 13 Minutes",
+     "published": "2026-12-04T08:30:21Z"
+    }
+   ]
+  },
+  {
+   "id": "965655b335",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "espionage",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T07:39:54Z",
+   "last_seen": "2026-12-04T07:39:54Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/irahook-malware-in-fake-unoplay-game/",
+     "title": "Hackers Hide IRAHook Malware in Fake UnoPlay Game to Steal Passwords and Spy on Windows Users",
+     "published": "2026-12-04T07:39:54Z"
     }
    ]
   },
@@ -974,62 +1278,6 @@
      "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/",
      "title": "d6 breach hits South African school parent portal, company says",
      "published": "2026-12-02T16:05:32Z"
-    }
-   ]
-  },
-  {
-   "id": "2996e4bc5f",
-   "victim": "Canada",
-   "victim_key": "canada",
-   "sector": "Technology",
-   "country": "Canada",
-   "country_key": "Canada",
-   "city": null,
-   "lat": 57.75,
-   "lon": -101.57,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-01T05:19:17Z",
-   "last_seen": "2026-12-02T15:00:00Z",
-   "sources": [
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/",
-     "title": "Canada Says Hackers Using AI Tools Breached Its Export Controls System",
-     "published": "2026-12-01T05:19:17Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-     "title": "Canada says AI-driven attack breached its export permit system",
-     "published": "2026-12-01T18:07:57Z"
-    },
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/nexcol-breach-affected-4600-users/",
-     "title": "125,000 Documents Exposed in Canada’s NEXCOL Breach, Minister Anand Confirms",
-     "published": "2026-12-02T06:44:29Z"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-     "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-     "published": "2026-12-02T11:33:56Z"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
-     "title": "Canada Says Export Permit Breach Affected 125,000 Documents",
-     "published": "2026-12-02T15:00:00Z"
     }
    ]
   },
@@ -11354,38 +11602,6 @@
      "url": "https://www.infosecurity-magazine.com/news/asos-customers-message-suspected/",
      "title": "ASOS Customers Receive Bizarre “Hacked” Message Amid Suspected Snowflake Compromise",
      "published": "2026-10-06T11:41:00Z"
-    }
-   ]
-  },
-  {
-   "id": "7d292d009c",
-   "victim": "Frontline Education",
-   "victim_key": "frontline education",
-   "sector": "Education",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-05T09:00:00Z",
-   "last_seen": "2026-10-05T09:00:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/frontline-education-breach-k12/",
-     "title": "Frontline Education Breach Impacts K-12 School District Staff",
-     "published": "2026-10-05T09:00:00Z"
     }
    ]
   }

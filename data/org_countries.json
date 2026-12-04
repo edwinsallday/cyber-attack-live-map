@@ -2,6 +2,13 @@
  "access dental management": {
   "checked": "2026-11-18"
  },
+ "acquia": {
+  "qid": "Q4674765",
+  "label": "Acquia",
+  "description": "software-as-a-service company",
+  "country": "United States",
+  "checked": "2026-12-04"
+ },
  "after n0n claims": {
   "checked": "2026-11-20"
  },
@@ -41,6 +48,13 @@
   "description": "U.S. multinational medical devices manufacturer",
   "country": "United States",
   "checked": "2026-11-30"
+ },
+ "breachforums": {
+  "qid": "Q117459359",
+  "label": "BreachForums",
+  "description": "Defunct black marketplace and cybercrime forum",
+  "country": "United States",
+  "checked": "2026-12-04"
  },
  "capcom": {
   "qid": "Q14428",
@@ -292,5 +306,12 @@
  },
  "water plant": {
   "checked": "2026-11-28"
+ },
+ "woolworths": {
+  "qid": "Q8033997",
+  "label": "Woolworths",
+  "description": "South African retail company",
+  "country": "South Africa",
+  "checked": "2026-12-04"
  }
 }
