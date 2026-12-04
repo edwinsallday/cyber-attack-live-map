@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:05:27Z",
+ "updated": "2026-12-04T21:58:17Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,8 +25,220 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "DataBreaches.net: mismatched tag: line 93, column 2"
+ ],
  "incidents": [
+  {
+   "id": "524e2ebfc0",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T21:56:42Z",
+   "last_seen": "2026-12-04T21:56:42Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+     "title": "G.SKILL website hacked to distribute malware in software downloads",
+     "published": "2026-12-04T21:56:42Z"
+    }
+   ]
+  },
+  {
+   "id": "50f1aed888",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T16:15:08Z",
+   "last_seen": "2026-12-04T16:15:08Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/news/security-teams-are-stressed-by-ai-based-attacks-but-the-ttps-remain-the-same",
+     "title": "AI-driven cyberattacks overwhelm security teams as threats surge",
+     "published": "2026-12-04T16:15:08Z"
+    }
+   ]
+  },
+  {
+   "id": "b74f09ff42",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T15:42:18Z",
+   "last_seen": "2026-12-04T15:42:18Z",
+   "sources": [
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
+     "title": "DoorDash uncovered cyberattack in November that employed automated AI tools",
+     "published": "2026-12-04T15:42:18Z"
+    }
+   ]
+  },
+  {
+   "id": "c7c62d4ce6",
+   "victim": "DoorDash",
+   "victim_key": "doordash",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T01:08:48Z",
+   "last_seen": "2026-12-04T15:00:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+     "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+     "published": "2026-12-04T01:08:48Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/doordash-cyberattack/",
+     "title": "DoorDash Confirms Data Breach After Attackers Use AI Tools to Exploit System Flaw",
+     "published": "2026-12-04T08:00:53Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+     "title": "DoorDash breached by attackers using AI, user data accessed",
+     "published": "2026-12-04T09:35:54Z"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+     "title": "DoorDash Hit by AI Attack, Customer Data Breached",
+     "published": "2026-12-04T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "a16a22d077",
+   "victim": "Texas",
+   "victim_key": "texas",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-04T15:00:00Z",
+   "last_seen": "2026-12-04T15:00:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+     "title": "Texas investigating cyberattack on state environmental agency",
+     "published": "2026-12-04T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "fe63541689",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "Poland",
+   "country_key": "Poland",
+   "city": null,
+   "lat": 52.15,
+   "lon": 19.31,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T14:13:00Z",
+   "last_seen": "2026-12-04T14:13:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+     "title": "Polish public health institute restricts IT access after cyber incident",
+     "published": "2026-12-04T14:13:00Z"
+    }
+   ]
+  },
   {
    "id": "546b75bba3",
    "victim": null,
@@ -120,50 +332,6 @@
      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
      "published": "2026-12-04T11:34:01Z"
-    }
-   ]
-  },
-  {
-   "id": "c7c62d4ce6",
-   "victim": "DoorDash",
-   "victim_key": "doordash",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-04T01:08:48Z",
-   "last_seen": "2026-12-04T09:35:54Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-     "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-     "published": "2026-12-04T01:08:48Z"
-    },
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/doordash-cyberattack/",
-     "title": "DoorDash Confirms Data Breach After Attackers Use AI Tools to Exploit System Flaw",
-     "published": "2026-12-04T08:00:53Z"
-    },
-    {
-     "name": "Help Net Security",
-     "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
-     "title": "DoorDash breached by attackers using AI, user data accessed",
-     "published": "2026-12-04T09:35:54Z"
     }
    ]
   },
