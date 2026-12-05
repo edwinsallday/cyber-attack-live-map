@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:35:16Z",
+ "updated": "2026-12-05T12:35:30Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -11870,38 +11870,6 @@
      "url": "https://www.infosecurity-magazine.com/news/danish-cpr-breach-supply-chain-risk/",
      "title": "Danish CPR Breach Highlights Challenge of Supply Chain Risk",
      "published": "2026-10-07T08:20:00Z"
-    }
-   ]
-  },
-  {
-   "id": "43a4470f0e",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Retail & e-commerce",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-06T11:41:00Z",
-   "last_seen": "2026-10-06T11:41:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/asos-customers-message-suspected/",
-     "title": "ASOS Customers Receive Bizarre “Hacked” Message Amid Suspected Snowflake Compromise",
-     "published": "2026-10-06T11:41:00Z"
     }
    ]
   }
