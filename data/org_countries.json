@@ -197,6 +197,13 @@
  "maileva": {
   "checked": "2026-11-18"
  },
+ "mixpanel": {
+  "qid": "Q25048114",
+  "label": "Mixpanel",
+  "description": "business analytics company",
+  "country": "United States",
+  "checked": "2026-12-05"
+ },
  "nvidia": {
   "qid": "Q182477",
   "label": "Nvidia",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:35:30Z",
+ "updated": "2026-12-05T20:53:20Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,140 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "8483b13783",
+   "victim": "Mixpanel",
+   "victim_key": "mixpanel",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-05T20:33:30Z",
+   "last_seen": "2026-12-05T20:33:30Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+     "title": "Mixpanel discloses new security breach impacting customers",
+     "published": "2026-12-05T20:33:30Z"
+    }
+   ]
+  },
+  {
+   "id": "bbd1d8ba23",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Legal & professional services",
+   "country": "Hong Kong",
+   "country_key": "Hong Kong",
+   "city": null,
+   "lat": 22.32,
+   "lon": 114.17,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "110,000 people",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-05T18:35:57Z",
+   "last_seen": "2026-12-05T18:35:57Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
+     "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
+     "published": "2026-12-05T18:35:57Z"
+    }
+   ]
+  },
+  {
+   "id": "7905caa823",
+   "victim": "GL.iNet",
+   "victim_key": "glinet",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-11-23T02:44:06Z",
+   "last_seen": "2026-12-05T15:05:15Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/gl-inet-confirms-cloud-vulnerability-led-to-router-and-kvm-malware-infections",
+     "title": "GL.iNet confirms cloud vulnerability led to router and KVM malware infections",
+     "published": "2026-11-23T02:44:06Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+     "title": "GL.iNet admits using reverse shells on routers during breach response",
+     "published": "2026-12-05T15:05:15Z"
+    }
+   ]
+  },
+  {
+   "id": "887b286692",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-05T14:03:53Z",
+   "last_seen": "2026-12-05T14:03:53Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html",
+     "title": "BreachForums leak was copied on handover day in August, not stolen in November",
+     "published": "2026-12-05T14:03:53Z"
+    }
+   ]
+  },
   {
    "id": "524e2ebfc0",
    "victim": null,
@@ -6738,38 +6872,6 @@
      "url": "https://cybersecuritynews.com/hack-volkswagen-cars-via-bluetooth/",
      "title": "Researchers Hack Volkswagen Cars via Bluetooth to Spy on Conversations and Track GPS Locations",
      "published": "2026-11-23T03:09:11Z"
-    }
-   ]
-  },
-  {
-   "id": "7905caa823",
-   "victim": "GL.iNet",
-   "victim_key": "glinet",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-23T02:44:06Z",
-   "last_seen": "2026-11-23T02:44:06Z",
-   "sources": [
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/gl-inet-confirms-cloud-vulnerability-led-to-router-and-kvm-malware-infections",
-     "title": "GL.iNet confirms cloud vulnerability led to router and KVM malware infections",
-     "published": "2026-11-23T02:44:06Z"
     }
    ]
   },
