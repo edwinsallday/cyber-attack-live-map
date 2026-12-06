@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:15:45Z",
+ "updated": "2026-12-06T10:49:09Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,114 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "f141cea8ec",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T06:08:51Z",
+   "last_seen": "2026-12-06T06:08:51Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
+     "title": "FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses",
+     "published": "2026-12-06T06:08:51Z"
+    }
+   ]
+  },
+  {
+   "id": "4998e9c5df",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "Greece",
+   "country_key": "Greece",
+   "city": null,
+   "lat": 39.34,
+   "lon": 22.56,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T05:49:22Z",
+   "last_seen": "2026-12-06T05:49:22Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
+     "title": "Greece takes tax portal offline after cyberattack on government systems",
+     "published": "2026-12-06T05:49:22Z"
+    }
+   ]
+  },
+  {
+   "id": "e4c28b463b",
+   "victim": "Woolworths",
+   "victim_key": "woolworths",
+   "sector": "Retail & e-commerce",
+   "country": "South Africa",
+   "country_key": "South Africa",
+   "city": null,
+   "lat": -28.96,
+   "lon": 25.12,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T08:27:16Z",
+   "last_seen": "2026-12-06T02:34:06Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/woolworths-data-breach/",
+     "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
+     "published": "2026-12-04T08:27:16Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+     "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+     "published": "2026-12-04T08:38:40Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
+     "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+     "published": "2026-12-06T02:34:06Z"
+    }
+   ]
+  },
   {
    "id": "4009f383d5",
    "victim": "LifeStance Health",
@@ -674,44 +782,6 @@
      "url": "https://thecyberexpress.com/breachforums-hacked/",
      "title": "BreachForums Hacked Again as Rival Cybercrime Forum Leaks 711,000 Email Addresses",
      "published": "2026-12-04T09:24:18Z"
-    }
-   ]
-  },
-  {
-   "id": "e4c28b463b",
-   "victim": "Woolworths",
-   "victim_key": "woolworths",
-   "sector": "Retail & e-commerce",
-   "country": "South Africa",
-   "country_key": "South Africa",
-   "city": null,
-   "lat": -28.96,
-   "lon": 25.12,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-04T08:27:16Z",
-   "last_seen": "2026-12-04T08:38:40Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/woolworths-data-breach/",
-     "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
-     "published": "2026-12-04T08:27:16Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-     "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-     "published": "2026-12-04T08:38:40Z"
     }
    ]
   },
@@ -11946,38 +12016,6 @@
      "url": "https://www.infosecurity-magazine.com/news/asos-data-breach-stolen-employee/",
      "title": "ASOS Confirms Data Breach Linked to Stolen Employee Credentials",
      "published": "2026-10-08T13:36:00Z"
-    }
-   ]
-  },
-  {
-   "id": "17d59a0b3e",
-   "victim": "Danish CPR",
-   "victim_key": "danish cpr",
-   "sector": null,
-   "country": "Denmark",
-   "country_key": "Denmark",
-   "city": null,
-   "lat": 56.22,
-   "lon": 9.31,
-   "precision": "country",
-   "country_source": null,
-   "type": "supply_chain",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-10-07T08:20:00Z",
-   "last_seen": "2026-10-07T08:20:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/danish-cpr-breach-supply-chain-risk/",
-     "title": "Danish CPR Breach Highlights Challenge of Supply Chain Risk",
-     "published": "2026-10-07T08:20:00Z"
     }
    ]
   }
