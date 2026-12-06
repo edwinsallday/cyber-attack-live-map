@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:49:09Z",
+ "updated": "2026-12-06T19:13:45Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,362 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "7545287f0d",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-03T21:39:06Z",
+   "last_seen": "2026-12-06T19:02:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+     "title": "American Bar Association battles AI-powered cyberattack",
+     "published": "2026-12-03T21:39:06Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/american-bar-association-website-remains-offline-following-ai-powered-cyberattacks",
+     "title": "American Bar Association website remains offline following AI-powered cyberattacks",
+     "published": "2026-12-06T19:02:00Z"
+    }
+   ]
+  },
+  {
+   "id": "79b7166fde",
+   "victim": "Principal Financial Group",
+   "victim_key": "principal financial",
+   "sector": "Banking & finance",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T18:36:49Z",
+   "last_seen": "2026-12-06T18:36:49Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+     "published": "2026-12-06T18:36:49Z"
+    }
+   ]
+  },
+  {
+   "id": "bbd1d8ba23",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Legal & professional services",
+   "country": "Hong Kong",
+   "country_key": "Hong Kong",
+   "city": null,
+   "lat": 22.32,
+   "lon": 114.17,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "110,000 people",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-05T18:35:57Z",
+   "last_seen": "2026-12-06T17:40:09Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
+     "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
+     "published": "2026-12-05T18:35:57Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
+     "title": "HK: Hong Kong Baptist Hospital data breaches under investigation",
+     "published": "2026-12-06T17:40:09Z"
+    }
+   ]
+  },
+  {
+   "id": "c7f24cf28b",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T17:32:18Z",
+   "last_seen": "2026-12-06T17:32:18Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/mitigation-first-strategies-against-ai-accelerated-cyberattacks",
+     "title": "Mitigation-first strategies against AI-accelerated cyberattacks",
+     "published": "2026-12-06T17:32:18Z"
+    }
+   ]
+  },
+  {
+   "id": "92416d97de",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T13:54:49Z",
+   "last_seen": "2026-12-06T15:13:25Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/",
+     "title": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
+     "published": "2026-12-04T13:54:49Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+     "title": "Monash IVF data breach exposes fertility, patient data",
+     "published": "2026-12-06T15:13:25Z"
+    }
+   ]
+  },
+  {
+   "id": "97b5914964",
+   "victim": "Medical Practice Network",
+   "victim_key": "medical practice network",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": "225,000 Patients",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T13:49:56Z",
+   "last_seen": "2026-12-06T13:49:56Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/",
+     "title": "Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected",
+     "published": "2026-12-06T13:49:56Z"
+    }
+   ]
+  },
+  {
+   "id": "e4c28b463b",
+   "victim": "Woolworths",
+   "victim_key": "woolworths",
+   "sector": "Retail & e-commerce",
+   "country": "South Africa",
+   "country_key": "South Africa",
+   "city": null,
+   "lat": -28.96,
+   "lon": 25.12,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T08:27:16Z",
+   "last_seen": "2026-12-06T12:58:45Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/woolworths-data-breach/",
+     "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
+     "published": "2026-12-04T08:27:16Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+     "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+     "published": "2026-12-04T08:38:40Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
+     "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+     "published": "2026-12-06T02:34:06Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/06/au-woolworths-confirms-customer-data-stolen-in-cyberattack-on-14-million-record-database/",
+     "title": "AU: Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+     "published": "2026-12-06T12:58:45Z"
+    }
+   ]
+  },
+  {
+   "id": "3fefb48532",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T12:56:50Z",
+   "last_seen": "2026-12-06T12:56:50Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
+     "title": "Hackers Use AI to Breach DoorDash and Steal Users’ Home Addresses and Phone Numbers",
+     "published": "2026-12-06T12:56:50Z"
+    }
+   ]
+  },
+  {
+   "id": "7a2bc4713f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "South Korea",
+   "country_key": "South Korea",
+   "city": null,
+   "lat": 36.43,
+   "lon": 127.82,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T12:43:54Z",
+   "last_seen": "2026-12-06T12:43:54Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/",
+     "title": "KR: Personal data of nearly 14,000 prosecution employees leaked through welfare website breach",
+     "published": "2026-12-06T12:43:54Z"
+    }
+   ]
+  },
+  {
+   "id": "818123f7b4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "Italy",
+   "country_key": "Italy",
+   "city": null,
+   "lat": 43.47,
+   "lon": 12.22,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T12:43:32Z",
+   "last_seen": "2026-12-06T12:43:32Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/",
+     "title": "IT: Mooney confirms hacker attack, says no ransom was paid",
+     "published": "2026-12-06T12:43:32Z"
+    }
+   ]
+  },
   {
    "id": "f141cea8ec",
    "victim": null,
@@ -88,50 +444,6 @@
      "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
      "title": "Greece takes tax portal offline after cyberattack on government systems",
      "published": "2026-12-06T05:49:22Z"
-    }
-   ]
-  },
-  {
-   "id": "e4c28b463b",
-   "victim": "Woolworths",
-   "victim_key": "woolworths",
-   "sector": "Retail & e-commerce",
-   "country": "South Africa",
-   "country_key": "South Africa",
-   "city": null,
-   "lat": -28.96,
-   "lon": 25.12,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-04T08:27:16Z",
-   "last_seen": "2026-12-06T02:34:06Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/woolworths-data-breach/",
-     "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
-     "published": "2026-12-04T08:27:16Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-     "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-     "published": "2026-12-04T08:38:40Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
-     "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
-     "published": "2026-12-06T02:34:06Z"
     }
    ]
   },
@@ -208,38 +520,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
      "title": "Mixpanel discloses new security breach impacting customers",
      "published": "2026-12-05T20:33:30Z"
-    }
-   ]
-  },
-  {
-   "id": "bbd1d8ba23",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Legal & professional services",
-   "country": "Hong Kong",
-   "country_key": "Hong Kong",
-   "city": null,
-   "lat": 22.32,
-   "lon": 114.17,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "110,000 people",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-05T18:35:57Z",
-   "last_seen": "2026-12-05T18:35:57Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
-     "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
-     "published": "2026-12-05T18:35:57Z"
     }
    ]
   },
@@ -626,38 +906,6 @@
    ]
   },
   {
-   "id": "92416d97de",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Healthcare",
-   "country": "Australia",
-   "country_key": "Australia",
-   "city": null,
-   "lat": -25.56,
-   "lon": 134.38,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-04T13:54:49Z",
-   "last_seen": "2026-12-04T13:54:49Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/",
-     "title": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
-     "published": "2026-12-04T13:54:49Z"
-    }
-   ]
-  },
-  {
    "id": "546b75bba3",
    "victim": null,
    "victim_key": "",
@@ -1010,38 +1258,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
      "published": "2026-12-03T22:14:03Z"
-    }
-   ]
-  },
-  {
-   "id": "7545287f0d",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-03T21:39:06Z",
-   "last_seen": "2026-12-03T21:39:06Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-     "title": "American Bar Association battles AI-powered cyberattack",
-     "published": "2026-12-03T21:39:06Z"
     }
    ]
   },

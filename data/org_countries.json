@@ -197,6 +197,9 @@
  "maileva": {
   "checked": "2026-11-18"
  },
+ "medical practice network": {
+  "checked": "2026-12-06"
+ },
  "mixpanel": {
   "qid": "Q25048114",
   "label": "Mixpanel",
@@ -239,6 +242,13 @@
  },
  "powerschool": {
   "checked": "2026-12-05"
+ },
+ "principal financial group": {
+  "qid": "Q3403513",
+  "label": "Principal Financial Group",
+  "description": "financial services company",
+  "country": "United States",
+  "checked": "2026-12-06"
  },
  "prism medical products": {
   "checked": "2026-11-24"
