@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:53:20Z",
+ "updated": "2026-12-06T02:15:45Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,50 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "4009f383d5",
+   "victim": "LifeStance Health",
+   "victim_key": "lifestance health",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "source",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-03T02:05:48Z",
+   "last_seen": "2026-12-05T22:03:13Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/02/lifestance-health-confirms-security-incident-investigating-scope/",
+     "title": "LifeStance Health Confirms Security Incident, Investigating Scope",
+     "published": "2026-12-03T02:05:48Z"
+    },
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/",
+     "title": "LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records",
+     "published": "2026-12-03T15:31:40Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
+     "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
+     "published": "2026-12-05T22:03:13Z"
+    }
+   ]
+  },
   {
    "id": "8483b13783",
    "victim": "Mixpanel",
@@ -1048,44 +1092,6 @@
      "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
      "published": "2026-12-03T16:51:28Z"
-    }
-   ]
-  },
-  {
-   "id": "4009f383d5",
-   "victim": "LifeStance Health",
-   "victim_key": "lifestance health",
-   "sector": "Healthcare",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "source",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-03T02:05:48Z",
-   "last_seen": "2026-12-03T15:31:40Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/02/lifestance-health-confirms-security-incident-investigating-scope/",
-     "title": "LifeStance Health Confirms Security Incident, Investigating Scope",
-     "published": "2026-12-03T02:05:48Z"
-    },
-    {
-     "name": "HIPAA Journal",
-     "url": "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/",
-     "title": "LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records",
-     "published": "2026-12-03T15:31:40Z"
     }
    ]
   },
