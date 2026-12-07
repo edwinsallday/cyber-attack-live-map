@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:13:45Z",
+ "updated": "2026-12-07T01:28:49Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,108 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "7944793a66",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "Thailand",
+   "country_key": "Thailand",
+   "city": null,
+   "lat": 15.02,
+   "lon": 101.01,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T23:14:29Z",
+   "last_seen": "2026-12-06T23:14:29Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/06/th-bangkok-dusit-medical-services-issues-statement-after-cyberattacks-on-affiliated-hospitals/",
+     "title": "TH: Bangkok Dusit Medical Services issues statement after cyberattacks on affiliated hospitals",
+     "published": "2026-12-06T23:14:29Z"
+    }
+   ]
+  },
+  {
+   "id": "79b7166fde",
+   "victim": "Principal Financial Group",
+   "victim_key": "principal financial",
+   "sector": "Banking & finance",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T18:36:49Z",
+   "last_seen": "2026-12-06T23:11:53Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+     "published": "2026-12-06T18:36:49Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/06/principal-financial-group-hit-by-cyberattack-takes-systems-offline/",
+     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+     "published": "2026-12-06T23:11:53Z"
+    }
+   ]
+  },
+  {
+   "id": "aed2d28d20",
+   "victim": "Liberty Mutual",
+   "victim_key": "liberty mutual",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T21:01:30Z",
+   "last_seen": "2026-12-06T21:01:30Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+     "title": "Liberty Mutual investigates data breach after hackers email customers",
+     "published": "2026-12-06T21:01:30Z"
+    }
+   ]
+  },
   {
    "id": "7545287f0d",
    "victim": null,
@@ -62,38 +164,6 @@
      "url": "https://www.scworld.com/brief/american-bar-association-website-remains-offline-following-ai-powered-cyberattacks",
      "title": "American Bar Association website remains offline following AI-powered cyberattacks",
      "published": "2026-12-06T19:02:00Z"
-    }
-   ]
-  },
-  {
-   "id": "79b7166fde",
-   "victim": "Principal Financial Group",
-   "victim_key": "principal financial",
-   "sector": "Banking & finance",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-06T18:36:49Z",
-   "last_seen": "2026-12-06T18:36:49Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-     "published": "2026-12-06T18:36:49Z"
     }
    ]
   },
