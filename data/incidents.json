@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:59:46Z",
+ "updated": "2026-12-08T10:49:01Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,434 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Inside Higher Ed: undefined entity: line 231, column 43"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "00032581ff",
+   "victim": "Nestle",
+   "victim_key": "nestle",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T10:30:19Z",
+   "last_seen": "2026-12-08T10:30:19Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+     "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+     "published": "2026-12-08T10:30:19Z"
+    }
+   ]
+  },
+  {
+   "id": "1163ce3ad3",
+   "victim": "Australia Post",
+   "victim_key": "australia post",
+   "sector": "Transport & logistics",
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "5 million customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-08T09:57:06Z",
+   "last_seen": "2026-12-08T10:28:32Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+     "title": "Australia Post discloses data breach affecting 5 million customers",
+     "published": "2026-12-08T09:57:06Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/australia-post-hacked/",
+     "title": "Australia Post Hacked, Personal Data of Around 5 Million Customers Exposed in Cyberattack",
+     "published": "2026-12-08T10:28:32Z"
+    }
+   ]
+  },
+  {
+   "id": "615ac2f8fe",
+   "victim": "NRG Energy",
+   "victim_key": "nrg energy",
+   "sector": "Energy & utilities",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": "LockBit",
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T11:18:27Z",
+   "last_seen": "2026-12-08T09:53:53Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+     "title": "NRG Energy discloses data breach exposing customer information",
+     "published": "2026-12-07T11:18:27Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204919/data-breach/nrg-energy-investigates-data-theft-as-lockbit-threatens-to-leak-direct-energy-data.html",
+     "title": "NRG Energy investigates data theft as LockBit threatens to leak Direct Energy data",
+     "published": "2026-12-08T09:53:53Z"
+    }
+   ]
+  },
+  {
+   "id": "c3fe628fed",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T08:57:35Z",
+   "last_seen": "2026-12-08T08:57:35Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+     "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+     "published": "2026-12-08T08:57:35Z"
+    }
+   ]
+  },
+  {
+   "id": "dc67830f29",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T08:38:40Z",
+   "last_seen": "2026-12-08T08:38:40Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+     "title": "Woolworths shuts down website, online shopping after new breach",
+     "published": "2026-12-08T08:38:40Z"
+    }
+   ]
+  },
+  {
+   "id": "4f7e68e6c7",
+   "victim": "HashiCorp GitHub",
+   "victim_key": "hashicorp github",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-07T18:25:28Z",
+   "last_seen": "2026-12-08T08:35:21Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+     "title": "HashiCorp GitHub breach exposes keys used to publish software",
+     "published": "2026-12-07T18:25:28Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/hashicorp-restricts-terraform/",
+     "title": "HashiCorp Restricts Terraform and Vault Software Releases Following GitHub Security Breach",
+     "published": "2026-12-08T08:35:21Z"
+    }
+   ]
+  },
+  {
+   "id": "be2f8f7972",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Energy & utilities",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T09:01:33Z",
+   "last_seen": "2026-12-08T08:01:57Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/lg-energy-solution-cyberattack/",
+     "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production at 15 Plants Worldwide",
+     "published": "2026-12-07T09:01:33Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html",
+     "title": "LG Energy Solution resumes production at seven plants after global cyberattack",
+     "published": "2026-12-07T12:28:59Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/lg-energy-cyberattack-factories",
+     "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+     "published": "2026-12-07T13:00:00Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/lg-energy-solution-resumes-production-following-global-cyberattack",
+     "title": "LG Energy Solution resumes production following global cyberattack",
+     "published": "2026-12-08T00:47:02Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/lg-energy-solution-cyberattack/",
+     "title": "LG Energy Solution Restarts 13 Plants After Global Cyberattack",
+     "published": "2026-12-08T08:01:57Z"
+    }
+   ]
+  },
+  {
+   "id": "b2fc4fa53f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T07:36:09Z",
+   "last_seen": "2026-12-08T07:36:09Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+     "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+     "published": "2026-12-08T07:36:09Z"
+    }
+   ]
+  },
+  {
+   "id": "c80801e521",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T06:33:06Z",
+   "last_seen": "2026-12-08T06:33:06Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/breach-apereo-cas-servers/",
+     "title": "Hackers Use AI Agents to Breach Apereo CAS Servers and Steal Login Credentials",
+     "published": "2026-12-08T06:33:06Z"
+    }
+   ]
+  },
+  {
+   "id": "5a9019e4d3",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "espionage",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T06:16:36Z",
+   "last_seen": "2026-12-08T06:16:36Z",
+   "sources": [
+    {
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ransomware/group-ib-exposes-patchwork-phishing-campaigns-using-compromised-mailboxes-to-deliver-badnews-backdoor/",
+     "title": "Group-IB exposes Patchwork phishing campaigns using compromised mailboxes to deliver BADNEWS backdoor",
+     "published": "2026-12-08T06:16:36Z"
+    }
+   ]
+  },
+  {
+   "id": "407d6a8f7e",
+   "victim": "Nestlé",
+   "victim_key": "nestl",
+   "sector": "Crypto & digital assets",
+   "country": "Switzerland",
+   "country_key": "Switzerland",
+   "city": null,
+   "lat": 46.79,
+   "lon": 8.12,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "ransomware",
+   "records": "$80 Million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T02:37:24Z",
+   "last_seen": "2026-12-08T02:37:24Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
+     "title": "Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom",
+     "published": "2026-12-08T02:37:24Z"
+    }
+   ]
+  },
+  {
+   "id": "b1b9a747f9",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T01:09:24Z",
+   "last_seen": "2026-12-08T01:09:24Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/hashicorp-bot-accounts-compromised-in-credential-theft-incident",
+     "title": "HashiCorp bot accounts compromised in credential theft incident",
+     "published": "2026-12-08T01:09:24Z"
+    }
+   ]
+  },
   {
    "id": "3b479a5a90",
    "victim": "UN Refugee Agency",
@@ -64,38 +488,6 @@
      "url": "https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/",
      "title": "UN Refugee Agency says 660,000 impacted by data breach",
      "published": "2026-12-07T19:17:05Z"
-    }
-   ]
-  },
-  {
-   "id": "4f7e68e6c7",
-   "victim": "HashiCorp GitHub",
-   "victim_key": "hashicorp github",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "supply_chain",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-07T18:25:28Z",
-   "last_seen": "2026-12-07T18:25:28Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-     "title": "HashiCorp GitHub breach exposes keys used to publish software",
-     "published": "2026-12-07T18:25:28Z"
     }
    ]
   },
@@ -436,50 +828,6 @@
    ]
   },
   {
-   "id": "be2f8f7972",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Energy & utilities",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-07T09:01:33Z",
-   "last_seen": "2026-12-07T13:00:00Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/lg-energy-solution-cyberattack/",
-     "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production at 15 Plants Worldwide",
-     "published": "2026-12-07T09:01:33Z"
-    },
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html",
-     "title": "LG Energy Solution resumes production at seven plants after global cyberattack",
-     "published": "2026-12-07T12:28:59Z"
-    },
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/lg-energy-cyberattack-factories",
-     "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-     "published": "2026-12-07T13:00:00Z"
-    }
-   ]
-  },
-  {
    "id": "7e60609c37",
    "victim": null,
    "victim_key": "",
@@ -572,38 +920,6 @@
      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
      "published": "2026-12-07T12:00:38Z"
-    }
-   ]
-  },
-  {
-   "id": "615ac2f8fe",
-   "victim": "NRG Energy",
-   "victim_key": "nrg energy",
-   "sector": "Energy & utilities",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-07T11:18:27Z",
-   "last_seen": "2026-12-07T11:18:27Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-     "title": "NRG Energy discloses data breach exposing customer information",
-     "published": "2026-12-07T11:18:27Z"
     }
    ]
   },

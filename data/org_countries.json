@@ -219,6 +219,16 @@
   "country": "United States",
   "checked": "2026-12-05"
  },
+ "nestle": {
+  "checked": "2026-12-08"
+ },
+ "nestlé": {
+  "qid": "Q160746",
+  "label": "Nestlé",
+  "description": "Swiss multi-national food and beverage company",
+  "country": "Switzerland",
+  "checked": "2026-12-08"
+ },
  "nrg energy": {
   "qid": "Q6955139",
   "label": "NRG Energy",
