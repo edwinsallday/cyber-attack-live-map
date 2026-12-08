@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:29:08Z",
+ "updated": "2026-12-07T23:59:46Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -30,6 +30,412 @@
  ],
  "incidents": [
   {
+   "id": "3b479a5a90",
+   "victim": "UN Refugee Agency",
+   "victim_key": "un refugee agency",
+   "sector": "Government & defence",
+   "country": "Germany",
+   "country_key": "Germany",
+   "city": null,
+   "lat": 51.13,
+   "lon": 10.29,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T16:22:00Z",
+   "last_seen": "2026-12-07T19:17:05Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+     "title": "UN Refugee Agency says 660,000 impacted by data breach",
+     "published": "2026-12-07T16:22:00Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/",
+     "title": "UN Refugee Agency says 660,000 impacted by data breach",
+     "published": "2026-12-07T19:17:05Z"
+    }
+   ]
+  },
+  {
+   "id": "4f7e68e6c7",
+   "victim": "HashiCorp GitHub",
+   "victim_key": "hashicorp github",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-07T18:25:28Z",
+   "last_seen": "2026-12-07T18:25:28Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+     "title": "HashiCorp GitHub breach exposes keys used to publish software",
+     "published": "2026-12-07T18:25:28Z"
+    }
+   ]
+  },
+  {
+   "id": "d045c31613",
+   "victim": "Apereo CAS Servers",
+   "victim_key": "apereo cas servers",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T17:50:04Z",
+   "last_seen": "2026-12-07T17:50:04Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+     "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+     "published": "2026-12-07T17:50:04Z"
+    }
+   ]
+  },
+  {
+   "id": "e0c92a85d7",
+   "victim": "HashiCorp CI",
+   "victim_key": "hashicorp ci",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T16:04:00Z",
+   "last_seen": "2026-12-07T16:04:00Z",
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+     "title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+     "published": "2026-12-07T16:04:00Z"
+    }
+   ]
+  },
+  {
+   "id": "cfee0fa1ee",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T15:00:10Z",
+   "last_seen": "2026-12-07T15:00:10Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+     "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+     "published": "2026-12-07T15:00:10Z"
+    }
+   ]
+  },
+  {
+   "id": "c7c62d4ce6",
+   "victim": "DoorDash",
+   "victim_key": "doordash",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": "over 273M customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-04T01:08:48Z",
+   "last_seen": "2026-12-07T14:44:52Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+     "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+     "published": "2026-12-04T01:08:48Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/doordash-cyberattack/",
+     "title": "DoorDash Confirms Data Breach After Attackers Use AI Tools to Exploit System Flaw",
+     "published": "2026-12-04T08:00:53Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+     "title": "DoorDash breached by attackers using AI, user data accessed",
+     "published": "2026-12-04T09:35:54Z"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+     "title": "DoorDash Hit by AI Attack, Customer Data Breached",
+     "published": "2026-12-04T15:00:00Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/",
+     "title": "DoorDash data breach leaks over 273M customers’ addresses",
+     "published": "2026-12-07T14:44:52Z"
+    }
+   ]
+  },
+  {
+   "id": "4998e9c5df",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "Greece",
+   "country_key": "Greece",
+   "city": null,
+   "lat": 39.34,
+   "lon": 22.56,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T05:49:22Z",
+   "last_seen": "2026-12-07T14:32:00Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
+     "title": "Greece takes tax portal offline after cyberattack on government systems",
+     "published": "2026-12-06T05:49:22Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/greece-takes-tax-portal-offline-following-cyberattack-on-government-systems",
+     "title": "Greece takes tax portal offline following cyberattack on government systems",
+     "published": "2026-12-07T03:02:18Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+     "title": "Greece takes tax portal offline amid investigation into cyberattack",
+     "published": "2026-12-07T14:32:00Z"
+    }
+   ]
+  },
+  {
+   "id": "897fabb270",
+   "victim": "Roche",
+   "victim_key": "roche",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": "ShinyHunters",
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T14:24:44Z",
+   "last_seen": "2026-12-07T14:24:44Z",
+   "sources": [
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/",
+     "title": "Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters",
+     "published": "2026-12-07T14:24:44Z"
+    }
+   ]
+  },
+  {
+   "id": "4a919074a5",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "$265,000",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T14:20:55Z",
+   "last_seen": "2026-12-07T14:20:55Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/payment-certificate/",
+     "title": "Hackers Use Stolen Payment Certificate to Process $265,000 in Fraudulent Payouts in Under an Hour",
+     "published": "2026-12-07T14:20:55Z"
+    }
+   ]
+  },
+  {
+   "id": "fc08f65cd3",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T14:05:32Z",
+   "last_seen": "2026-12-07T14:05:32Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/monash-ivf-group-reports-data-breach-involving-patient-health-information",
+     "title": "Monash IVF Group reports data breach involving patient health information",
+     "published": "2026-12-07T14:05:32Z"
+    }
+   ]
+  },
+  {
+   "id": "79b7166fde",
+   "victim": "Principal Financial Group",
+   "victim_key": "principal financial",
+   "sector": "Banking & finance",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T18:36:49Z",
+   "last_seen": "2026-12-07T13:52:36Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+     "published": "2026-12-06T18:36:49Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/06/principal-financial-group-hit-by-cyberattack-takes-systems-offline/",
+     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+     "published": "2026-12-06T23:11:53Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/principal-financial-group-addresses-security-incident",
+     "title": "Principal Financial Group addresses security incident",
+     "published": "2026-12-07T13:52:36Z"
+    }
+   ]
+  },
+  {
    "id": "be2f8f7972",
    "victim": null,
    "victim_key": "",
@@ -51,13 +457,153 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-07T09:01:33Z",
-   "last_seen": "2026-12-07T09:01:33Z",
+   "last_seen": "2026-12-07T13:00:00Z",
    "sources": [
     {
      "name": "Cybersecurity News",
      "url": "https://cybersecuritynews.com/lg-energy-solution-cyberattack/",
      "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production at 15 Plants Worldwide",
      "published": "2026-12-07T09:01:33Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html",
+     "title": "LG Energy Solution resumes production at seven plants after global cyberattack",
+     "published": "2026-12-07T12:28:59Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/lg-energy-cyberattack-factories",
+     "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+     "published": "2026-12-07T13:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "7e60609c37",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Energy & utilities",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": "LockBit",
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T12:49:10Z",
+   "last_seen": "2026-12-07T12:49:10Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+     "title": "US Power Giant NRG Reveals Customer Data Theft",
+     "published": "2026-12-07T12:49:10Z"
+    }
+   ]
+  },
+  {
+   "id": "0455faee1d",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T12:18:05Z",
+   "last_seen": "2026-12-07T12:18:05Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/interac-data-breach/",
+     "title": "Hackers Use AI to Breach Interac and Access Customer Data and Payment Card Numbers",
+     "published": "2026-12-07T12:18:05Z"
+    }
+   ]
+  },
+  {
+   "id": "d3d95ed5da",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T12:00:38Z",
+   "last_seen": "2026-12-07T12:00:38Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+     "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+     "published": "2026-12-07T12:00:38Z"
+    }
+   ]
+  },
+  {
+   "id": "615ac2f8fe",
+   "victim": "NRG Energy",
+   "victim_key": "nrg energy",
+   "sector": "Energy & utilities",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T11:18:27Z",
+   "last_seen": "2026-12-07T11:18:27Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+     "title": "NRG Energy discloses data breach exposing customer information",
+     "published": "2026-12-07T11:18:27Z"
     }
    ]
   },
@@ -122,44 +668,6 @@
      "url": "https://thecyberexpress.com/whi-cyberattack-derails-billion-tokyo-ipo/",
      "title": "Bain-Backed WHI Pulls Tokyo IPO Days Before Listing After Cyberattack",
      "published": "2026-12-07T05:39:27Z"
-    }
-   ]
-  },
-  {
-   "id": "4998e9c5df",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Government & defence",
-   "country": "Greece",
-   "country_key": "Greece",
-   "city": null,
-   "lat": 39.34,
-   "lon": 22.56,
-   "precision": "country",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-06T05:49:22Z",
-   "last_seen": "2026-12-07T03:02:18Z",
-   "sources": [
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
-     "title": "Greece takes tax portal offline after cyberattack on government systems",
-     "published": "2026-12-06T05:49:22Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/greece-takes-tax-portal-offline-following-cyberattack-on-government-systems",
-     "title": "Greece takes tax portal offline following cyberattack on government systems",
-     "published": "2026-12-07T03:02:18Z"
     }
    ]
   },
@@ -236,44 +744,6 @@
      "url": "https://databreaches.net/2026/12/06/th-bangkok-dusit-medical-services-issues-statement-after-cyberattacks-on-affiliated-hospitals/",
      "title": "TH: Bangkok Dusit Medical Services issues statement after cyberattacks on affiliated hospitals",
      "published": "2026-12-06T23:14:29Z"
-    }
-   ]
-  },
-  {
-   "id": "79b7166fde",
-   "victim": "Principal Financial Group",
-   "victim_key": "principal financial",
-   "sector": "Banking & finance",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-06T18:36:49Z",
-   "last_seen": "2026-12-06T23:11:53Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-     "published": "2026-12-06T18:36:49Z"
-    },
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/06/principal-financial-group-hit-by-cyberattack-takes-systems-offline/",
-     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-     "published": "2026-12-06T23:11:53Z"
     }
    ]
   },
@@ -904,56 +1374,6 @@
      "url": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
      "title": "DoorDash uncovered cyberattack in November that employed automated AI tools",
      "published": "2026-12-04T15:42:18Z"
-    }
-   ]
-  },
-  {
-   "id": "c7c62d4ce6",
-   "victim": "DoorDash",
-   "victim_key": "doordash",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-04T01:08:48Z",
-   "last_seen": "2026-12-04T15:00:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-     "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-     "published": "2026-12-04T01:08:48Z"
-    },
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/doordash-cyberattack/",
-     "title": "DoorDash Confirms Data Breach After Attackers Use AI Tools to Exploit System Flaw",
-     "published": "2026-12-04T08:00:53Z"
-    },
-    {
-     "name": "Help Net Security",
-     "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
-     "title": "DoorDash breached by attackers using AI, user data accessed",
-     "published": "2026-12-04T09:35:54Z"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
-     "title": "DoorDash Hit by AI Attack, Customer Data Breached",
-     "published": "2026-12-04T15:00:00Z"
     }
    ]
   },
@@ -12380,38 +12800,6 @@
      "url": "https://www.infosecurity-magazine.com/news/karaoke-giant-data-breach-eight/",
      "title": "Karaoke Giant Reveals Data Breach Impacting Eight Million",
      "published": "2026-10-12T08:35:00Z"
-    }
-   ]
-  },
-  {
-   "id": "4512f2043b",
-   "victim": "ASOS",
-   "victim_key": "asos",
-   "sector": "Retail & e-commerce",
-   "country": "United Kingdom",
-   "country_key": "United Kingdom",
-   "city": null,
-   "lat": 53.88,
-   "lon": -2.66,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-08T13:36:00Z",
-   "last_seen": "2026-10-08T13:36:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/asos-data-breach-stolen-employee/",
-     "title": "ASOS Confirms Data Breach Linked to Stolen Employee Credentials",
-     "published": "2026-10-08T13:36:00Z"
     }
    ]
   }

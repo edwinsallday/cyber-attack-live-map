@@ -21,6 +21,9 @@
  "an unclassified cia system was": {
   "checked": "2026-11-25"
  },
+ "apereo cas servers": {
+  "checked": "2026-12-08"
+ },
  "asos": {
   "qid": "Q211951",
   "label": "ASOS",
@@ -170,6 +173,9 @@
  "globetopper": {
   "checked": "2026-11-24"
  },
+ "hashicorp ci": {
+  "checked": "2026-12-08"
+ },
  "infoblox": {
   "qid": "Q15831130",
   "label": "Infoblox",
@@ -212,6 +218,13 @@
   "description": "business analytics company",
   "country": "United States",
   "checked": "2026-12-05"
+ },
+ "nrg energy": {
+  "qid": "Q6955139",
+  "label": "NRG Energy",
+  "description": "American energy company",
+  "country": "United States",
+  "checked": "2026-12-08"
  },
  "nvidia": {
   "qid": "Q182477",
@@ -279,6 +292,9 @@
   "country": "Lithuania",
   "checked": "2026-11-18"
  },
+ "roche": {
+  "checked": "2026-12-08"
+ },
  "sat administrator college board": {
   "checked": "2026-12-01"
  },
@@ -323,6 +339,13 @@
  },
  "u.s. treasury’s fincen": {
   "checked": "2026-11-25"
+ },
+ "un refugee agency": {
+  "qid": "Q132551",
+  "label": "Office of the United Nations High Commissioner for Refugees",
+  "description": "United Nations agency mandated to protect and support refugees",
+  "country": "Germany",
+  "checked": "2026-12-08"
  },
  "us treasury": {
   "checked": "2026-11-25"
