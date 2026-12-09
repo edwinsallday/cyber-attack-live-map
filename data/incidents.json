@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:04:59Z",
+ "updated": "2026-12-09T22:22:01Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,8 +25,238 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Inside Higher Ed: undefined entity: line 101, column 29"
+ ],
  "incidents": [
+  {
+   "id": "b2fc4fa53f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T07:36:09Z",
+   "last_seen": "2026-12-09T21:14:07Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+     "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+     "published": "2026-12-08T07:36:09Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
+     "title": "Cobalt Strike licenses revoked by Fortra after security incident",
+     "published": "2026-12-08T12:29:35Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+     "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+     "published": "2026-12-08T13:31:48Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/cobalt-strike-license-keys-revoked/",
+     "title": "Fortra Revokes All Cobalt Strike License Keys Following AI-Driven Cybersecurity Incident",
+     "published": "2026-12-08T13:55:14Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+     "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+     "published": "2026-12-09T12:41:11Z"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/",
+     "title": "Cobalt Strike Returns Online After AI-Driven Cyber Incident",
+     "published": "2026-12-09T14:30:00Z"
+    },
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+     "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+     "published": "2026-12-09T21:14:07Z"
+    }
+   ]
+  },
+  {
+   "id": "c85185f570",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-09T20:57:15Z",
+   "last_seen": "2026-12-09T20:57:15Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+     "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+     "published": "2026-12-09T20:57:15Z"
+    }
+   ]
+  },
+  {
+   "id": "47484e3f24",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-09T18:28:43Z",
+   "last_seen": "2026-12-09T18:28:43Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/agco-reports-cybersecurity-incident-impacting-ptx-operations",
+     "title": "AGCO reports cybersecurity incident impacting PTx operations",
+     "published": "2026-12-09T18:28:43Z"
+    }
+   ]
+  },
+  {
+   "id": "ccc788a835",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-09T17:30:00Z",
+   "last_seen": "2026-12-09T17:30:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+     "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+     "published": "2026-12-09T17:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "3fe0530b07",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "source",
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-09T15:26:04Z",
+   "last_seen": "2026-12-09T15:26:04Z",
+   "sources": [
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/uic-college-medicine-hoag-hospital-data-breaches/",
+     "title": "UIC College of Medicine, Hoag Hospital Among Latest Healthcare Data Breach Victims",
+     "published": "2026-12-09T15:26:04Z"
+    }
+   ]
+  },
+  {
+   "id": "53ce65a041",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-09T14:52:23Z",
+   "last_seen": "2026-12-09T14:52:23Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/",
+     "title": "Cyber incident blocks new prescriptions at Waianae Coast Comprehensive Health Center in Hawaii",
+     "published": "2026-12-09T14:52:23Z"
+    }
+   ]
+  },
   {
    "id": "dc67830f29",
    "victim": null,
@@ -49,7 +279,7 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-08T08:38:40Z",
-   "last_seen": "2026-12-09T06:53:36Z",
+   "last_seen": "2026-12-09T14:42:03Z",
    "sources": [
     {
      "name": "BleepingComputer",
@@ -68,6 +298,12 @@
      "url": "https://thecyberexpress.com/woolworths-cyberattack-shuts-online-shopping/",
      "title": "Woolworths Shuts Online Shopping Across Australia and New Zealand After Cyberattack",
      "published": "2026-12-09T06:53:36Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/",
+     "title": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
+     "published": "2026-12-09T14:42:03Z"
     }
    ]
   },
@@ -93,7 +329,7 @@
    "summary": null,
    "confidence": "medium",
    "first_seen": "2026-12-08T09:57:06Z",
-   "last_seen": "2026-12-09T05:12:23Z",
+   "last_seen": "2026-12-09T14:31:59Z",
    "sources": [
     {
      "name": "BleepingComputer",
@@ -118,6 +354,114 @@
      "url": "https://thecyberexpress.com/australia-post-data-breach-exposes-customer/",
      "title": "Australia Post Hacked: Staff Salaries, Birth Dates and Customer Addresses Exposed",
      "published": "2026-12-09T05:12:23Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+     "title": "Australia Post Data Breach Impacts 5.3 Million People",
+     "published": "2026-12-09T13:59:31Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html",
+     "title": "5.3 Million People Affected by Australia Post Data Breach",
+     "published": "2026-12-09T14:31:59Z"
+    }
+   ]
+  },
+  {
+   "id": "9cd4fda425",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-09T13:45:00Z",
+   "last_seen": "2026-12-09T13:45:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/japan-cyberattack-political-party",
+     "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+     "published": "2026-12-09T13:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": "529ce0740d",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-09T13:29:21Z",
+   "last_seen": "2026-12-09T13:29:21Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/hackers-email-patients-links/",
+     "title": "Hackers Email Patients Links to Stolen Health Data as Redwire Targets US Healthcare Providers",
+     "published": "2026-12-09T13:29:21Z"
+    }
+   ]
+  },
+  {
+   "id": "f4b69977e7",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-09T10:54:02Z",
+   "last_seen": "2026-12-09T10:54:02Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+     "title": "Cyberattacks Hit Several Munich Re Group Companies",
+     "published": "2026-12-09T10:54:02Z"
     }
    ]
   },
@@ -434,56 +778,6 @@
      "url": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/",
      "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
      "published": "2026-12-08T14:41:46Z"
-    }
-   ]
-  },
-  {
-   "id": "b2fc4fa53f",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-08T07:36:09Z",
-   "last_seen": "2026-12-08T13:55:14Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-     "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-     "published": "2026-12-08T07:36:09Z"
-    },
-    {
-     "name": "Help Net Security",
-     "url": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
-     "title": "Cobalt Strike licenses revoked by Fortra after security incident",
-     "published": "2026-12-08T12:29:35Z"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-     "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-     "published": "2026-12-08T13:31:48Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/cobalt-strike-license-keys-revoked/",
-     "title": "Fortra Revokes All Cobalt Strike License Keys Following AI-Driven Cybersecurity Incident",
-     "published": "2026-12-08T13:55:14Z"
     }
    ]
   },

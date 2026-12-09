@@ -151,6 +151,13 @@
   "country": "Australia",
   "checked": "2026-11-28"
  },
+ "fortra": {
+  "qid": "Q126177969",
+  "label": "Fortra",
+  "description": "American cybersecurity company",
+  "country": "United States",
+  "checked": "2026-12-09"
+ },
  "fortra revokes all current cobalt strike license keys after reported ai-driven": {
   "checked": "2026-12-08"
  },
