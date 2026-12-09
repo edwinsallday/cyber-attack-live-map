@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:19:21Z",
+ "updated": "2026-12-09T07:04:59Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,172 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "dc67830f29",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T08:38:40Z",
+   "last_seen": "2026-12-09T06:53:36Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+     "title": "Woolworths shuts down website, online shopping after new breach",
+     "published": "2026-12-08T08:38:40Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/woolworths-takes-online-shopping-offline/",
+     "title": "Woolworths Takes Online Shopping Offline as Hackers Target Additional Systems After Data Breach",
+     "published": "2026-12-08T13:58:28Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/woolworths-cyberattack-shuts-online-shopping/",
+     "title": "Woolworths Shuts Online Shopping Across Australia and New Zealand After Cyberattack",
+     "published": "2026-12-09T06:53:36Z"
+    }
+   ]
+  },
+  {
+   "id": "1163ce3ad3",
+   "victim": "Australia Post",
+   "victim_key": "australia post",
+   "sector": "Transport & logistics",
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "5 million customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-08T09:57:06Z",
+   "last_seen": "2026-12-09T05:12:23Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+     "title": "Australia Post discloses data breach affecting 5 million customers",
+     "published": "2026-12-08T09:57:06Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/australia-post-hacked/",
+     "title": "Australia Post Hacked, Personal Data of Around 5 Million Customers Exposed in Cyberattack",
+     "published": "2026-12-08T10:28:32Z"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+     "title": "Australia Post Breach Hits Five Million Customers and Staff",
+     "published": "2026-12-08T14:30:00Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/australia-post-data-breach-exposes-customer/",
+     "title": "Australia Post Hacked: Staff Salaries, Birth Dates and Customer Addresses Exposed",
+     "published": "2026-12-09T05:12:23Z"
+    }
+   ]
+  },
+  {
+   "id": "bc27b9dab8",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "South Korea",
+   "country_key": "South Korea",
+   "city": null,
+   "lat": 36.43,
+   "lon": 127.82,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-09T02:00:00Z",
+   "last_seen": "2026-12-09T02:00:00Z",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+     "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+     "published": "2026-12-09T02:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "897fabb270",
+   "victim": "Roche",
+   "victim_key": "roche",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": "ShinyHunters",
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T14:24:44Z",
+   "last_seen": "2026-12-09T01:42:21Z",
+   "sources": [
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/",
+     "title": "Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters",
+     "published": "2026-12-07T14:24:44Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/roche-investigates-potential-data-breach-involving-millions-of-records",
+     "title": "Roche investigates potential data breach involving millions of records",
+     "published": "2026-12-09T01:42:21Z"
+    }
+   ]
+  },
   {
    "id": "407d6a8f7e",
    "victim": "Nestlé",
@@ -51,7 +213,7 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-08T02:37:24Z",
-   "last_seen": "2026-12-08T18:26:34Z",
+   "last_seen": "2026-12-09T01:39:07Z",
    "sources": [
     {
      "name": "Cybersecurity News",
@@ -70,6 +232,50 @@
      "url": "https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html",
      "title": "Two hacking groups claim to have stolen nearly one million Nestlé records",
      "published": "2026-12-08T18:26:34Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/nestle-investigates-cybersecurity-incident-following-data-theft-claims",
+     "title": "Nestlé investigates cybersecurity incident following data theft claims",
+     "published": "2026-12-09T01:39:07Z"
+    }
+   ]
+  },
+  {
+   "id": "d045c31613",
+   "victim": "Apereo CAS Servers",
+   "victim_key": "apereo cas servers",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-07T17:50:04Z",
+   "last_seen": "2026-12-08T22:26:09Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+     "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+     "published": "2026-12-07T17:50:04Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+     "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+     "published": "2026-12-08T22:26:09Z"
     }
    ]
   },
@@ -232,50 +438,6 @@
    ]
   },
   {
-   "id": "1163ce3ad3",
-   "victim": "Australia Post",
-   "victim_key": "australia post",
-   "sector": "Transport & logistics",
-   "country": "Australia",
-   "country_key": "Australia",
-   "city": null,
-   "lat": -25.56,
-   "lon": 134.38,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "5 million customers",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-08T09:57:06Z",
-   "last_seen": "2026-12-08T14:30:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-     "title": "Australia Post discloses data breach affecting 5 million customers",
-     "published": "2026-12-08T09:57:06Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/australia-post-hacked/",
-     "title": "Australia Post Hacked, Personal Data of Around 5 Million Customers Exposed in Cyberattack",
-     "published": "2026-12-08T10:28:32Z"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
-     "title": "Australia Post Breach Hits Five Million Customers and Staff",
-     "published": "2026-12-08T14:30:00Z"
-    }
-   ]
-  },
-  {
    "id": "b2fc4fa53f",
    "victim": null,
    "victim_key": "",
@@ -297,7 +459,7 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-08T07:36:09Z",
-   "last_seen": "2026-12-08T13:31:48Z",
+   "last_seen": "2026-12-08T13:55:14Z",
    "sources": [
     {
      "name": "BleepingComputer",
@@ -316,6 +478,44 @@
      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
      "published": "2026-12-08T13:31:48Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/cobalt-strike-license-keys-revoked/",
+     "title": "Fortra Revokes All Cobalt Strike License Keys Following AI-Driven Cybersecurity Incident",
+     "published": "2026-12-08T13:55:14Z"
+    }
+   ]
+  },
+  {
+   "id": "2dff8f9f23",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T13:52:07Z",
+   "last_seen": "2026-12-08T13:52:07Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/shifts-payment-tool-breach/",
+     "title": "Hackers Breach US State Department Payment Tool ‘SHIFTS’, Forcing Global Shutdown",
+     "published": "2026-12-08T13:52:07Z"
     }
    ]
   },
@@ -496,6 +696,38 @@
    ]
   },
   {
+   "id": "9c3e20bdd2",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T11:47:50Z",
+   "last_seen": "2026-12-08T11:47:50Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/fake-pdf-reader/",
+     "title": "Hackers Use Fake PDF Reader to Steal Chrome Browsing History and Infect Windows PCs",
+     "published": "2026-12-08T11:47:50Z"
+    }
+   ]
+  },
+  {
    "id": "7545287f0d",
    "victim": null,
    "victim_key": "",
@@ -642,38 +874,6 @@
    ]
   },
   {
-   "id": "dc67830f29",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Retail & e-commerce",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-08T08:38:40Z",
-   "last_seen": "2026-12-08T08:38:40Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-     "title": "Woolworths shuts down website, online shopping after new breach",
-     "published": "2026-12-08T08:38:40Z"
-    }
-   ]
-  },
-  {
    "id": "c80801e521",
    "victim": null,
    "victim_key": "",
@@ -808,38 +1008,6 @@
    ]
   },
   {
-   "id": "d045c31613",
-   "victim": "Apereo CAS Servers",
-   "victim_key": "apereo cas servers",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-07T17:50:04Z",
-   "last_seen": "2026-12-07T17:50:04Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-     "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-     "published": "2026-12-07T17:50:04Z"
-    }
-   ]
-  },
-  {
    "id": "e0c92a85d7",
    "victim": "HashiCorp CI",
    "victim_key": "hashicorp ci",
@@ -944,38 +1112,6 @@
      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
      "title": "Greece takes tax portal offline amid investigation into cyberattack",
      "published": "2026-12-07T14:32:00Z"
-    }
-   ]
-  },
-  {
-   "id": "897fabb270",
-   "victim": "Roche",
-   "victim_key": "roche",
-   "sector": "Healthcare",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": "ShinyHunters",
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-07T14:24:44Z",
-   "last_seen": "2026-12-07T14:24:44Z",
-   "sources": [
-    {
-     "name": "Cybersecurity Dive",
-     "url": "https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/",
-     "title": "Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters",
-     "published": "2026-12-07T14:24:44Z"
     }
    ]
   },
