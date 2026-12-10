@@ -183,6 +183,13 @@
  "globetopper": {
   "checked": "2026-11-24"
  },
+ "hashicorp": {
+  "qid": "Q21463167",
+  "label": "HashiCorp",
+  "description": "American software company",
+  "country": "United States",
+  "checked": "2026-12-10"
+ },
  "hashicorp ci": {
   "checked": "2026-12-08"
  },
@@ -232,6 +239,9 @@
   "country": "United States",
   "checked": "2026-12-05"
  },
+ "msi": {
+  "checked": "2026-12-10"
+ },
  "nestle": {
   "checked": "2026-12-08"
  },
@@ -241,6 +251,9 @@
   "description": "Swiss multi-national food and beverage company",
   "country": "Switzerland",
   "checked": "2026-12-08"
+ },
+ "nginx": {
+  "checked": "2026-12-10"
  },
  "nrg energy": {
   "qid": "Q6955139",

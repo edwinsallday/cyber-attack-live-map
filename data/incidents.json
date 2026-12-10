@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:22:01Z",
+ "updated": "2026-12-10T10:45:38Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,270 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Inside Higher Ed: undefined entity: line 101, column 29"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "840760fe21",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "70,000 Customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T09:30:56Z",
+   "last_seen": "2026-12-10T09:30:56Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/bunnings-data-breach/",
+     "title": "Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers",
+     "published": "2026-12-10T09:30:56Z"
+    }
+   ]
+  },
+  {
+   "id": "081b0cf5ae",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T08:01:11Z",
+   "last_seen": "2026-12-10T08:01:11Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+     "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+     "published": "2026-12-10T08:01:11Z"
+    }
+   ]
+  },
+  {
+   "id": "aa3e3a97b5",
+   "victim": "NGINX",
+   "victim_key": "nginx",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T04:49:06Z",
+   "last_seen": "2026-12-10T04:49:06Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/",
+     "title": "NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory",
+     "published": "2026-12-10T04:49:06Z"
+    }
+   ]
+  },
+  {
+   "id": "975fc5170f",
+   "victim": "MSI",
+   "victim_key": "msi",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T03:46:37Z",
+   "last_seen": "2026-12-10T03:46:37Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/msi-security-breach/",
+     "title": "MSI Investigating Possible Security Breach Following Suspected Unauthorized Access",
+     "published": "2026-12-10T03:46:37Z"
+    }
+   ]
+  },
+  {
+   "id": "022dcbb719",
+   "victim": "HashiCorp",
+   "victim_key": "hashicorp",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-09T23:05:10Z",
+   "last_seen": "2026-12-10T03:43:04Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+     "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+     "published": "2026-12-09T23:05:10Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/hashicorp-hcp-terraform-cloud/",
+     "title": "HashiCorp Confirms Hackers Breached HCP Terraform Cloud, Suspends Services Following Cyberattack",
+     "published": "2026-12-10T03:43:04Z"
+    }
+   ]
+  },
+  {
+   "id": "66f72e07ca",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T01:58:14Z",
+   "last_seen": "2026-12-10T01:58:14Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/09/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-reports-say/",
+     "title": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, reports say",
+     "published": "2026-12-10T01:58:14Z"
+    }
+   ]
+  },
+  {
+   "id": "611d570311",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "phishing",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T00:53:35Z",
+   "last_seen": "2026-12-10T00:53:35Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/international-bancshares-corporation-reports-data-breach-following-social-engineering-attack",
+     "title": "International Bancshares Corporation reports data breach following social engineering attack",
+     "published": "2026-12-10T00:53:35Z"
+    }
+   ]
+  },
+  {
+   "id": "a65887bc0f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T00:37:18Z",
+   "last_seen": "2026-12-10T00:37:18Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/munich-re-reports-cyberattack-affecting-global-business-units",
+     "title": "Munich Re reports cyberattack affecting global business units",
+     "published": "2026-12-10T00:37:18Z"
+    }
+   ]
+  },
   {
    "id": "b2fc4fa53f",
    "victim": null,
