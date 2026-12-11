@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:19:45Z",
+ "updated": "2026-12-11T21:21:08Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,518 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "8df47c6e1f",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T21:02:00Z",
+   "last_seen": "2026-12-11T21:02:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+     "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+     "published": "2026-12-11T21:02:00Z"
+    }
+   ]
+  },
+  {
+   "id": "4de1312a6e",
+   "victim": "Ryanair",
+   "victim_key": "ryanair",
+   "sector": "Banking & finance",
+   "country": "Ireland",
+   "country_key": "Ireland",
+   "city": null,
+   "lat": 53.18,
+   "lon": -8.01,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-11T20:16:48Z",
+   "last_seen": "2026-12-11T20:16:48Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+     "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+     "published": "2026-12-11T20:16:48Z"
+    }
+   ]
+  },
+  {
+   "id": "9df062383f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T19:26:08Z",
+   "last_seen": "2026-12-11T19:26:08Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
+     "title": "Rockwood teachers report thousands stolen from Anthem health savings accounts",
+     "published": "2026-12-11T19:26:08Z"
+    }
+   ]
+  },
+  {
+   "id": "2c53f46bb3",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T18:55:00Z",
+   "last_seen": "2026-12-11T18:55:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+     "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+     "published": "2026-12-11T18:55:00Z"
+    }
+   ]
+  },
+  {
+   "id": "3e6a960f86",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T18:20:25Z",
+   "last_seen": "2026-12-11T18:20:25Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+     "title": "Czech government shuts down IT systems to contain cyberattack",
+     "published": "2026-12-11T18:20:25Z"
+    }
+   ]
+  },
+  {
+   "id": "ce6661d718",
+   "victim": "Accumedic",
+   "victim_key": "accumedic",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-11T17:40:37Z",
+   "last_seen": "2026-12-11T17:40:37Z",
+   "sources": [
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/accumedic-computer-systems-data-breach/",
+     "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
+     "published": "2026-12-11T17:40:37Z"
+    }
+   ]
+  },
+  {
+   "id": "b3ddc07874",
+   "victim": "GitHub",
+   "victim_key": "github",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-11T10:58:58Z",
+   "last_seen": "2026-12-11T15:58:42Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+     "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+     "published": "2026-12-11T10:58:58Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+     "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+     "published": "2026-12-11T12:00:03Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+     "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+     "published": "2026-12-11T13:32:50Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/github-data-breach-customer/",
+     "title": "GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information",
+     "published": "2026-12-11T15:58:42Z"
+    }
+   ]
+  },
+  {
+   "id": "b8d2019336",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": "Thailand",
+   "country_key": "Thailand",
+   "city": null,
+   "lat": 15.02,
+   "lon": 101.01,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T07:19:57Z",
+   "last_seen": "2026-12-11T15:42:12Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+     "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+     "published": "2026-12-11T07:19:57Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/powerful-spyware/",
+     "title": "Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates",
+     "published": "2026-12-11T15:42:12Z"
+    }
+   ]
+  },
+  {
+   "id": "4939b72162",
+   "victim": "Avant",
+   "victim_key": "avant",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "11 Million People",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T11:54:55Z",
+   "last_seen": "2026-12-11T11:54:55Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+     "title": "Avant Data Breach Impacts Close to 11 Million People",
+     "published": "2026-12-11T11:54:55Z"
+    }
+   ]
+  },
+  {
+   "id": "6fc7eec909",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "espionage",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T11:13:53Z",
+   "last_seen": "2026-12-11T11:13:53Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205256/intelligence/foreign-nation-state-actors-reportedly-breaches-two-us-cyber-command-networks.html",
+     "title": "Foreign Nation-State Actors Reportedly Breaches Two US Cyber Command Networks",
+     "published": "2026-12-11T11:13:53Z"
+    }
+   ]
+  },
+  {
+   "id": "bd942c00c9",
+   "victim": "F.B.I",
+   "victim_key": "fbi",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": "at Least 100,000 People",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T13:55:04Z",
+   "last_seen": "2026-12-11T08:15:39Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
+     "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
+     "published": "2026-12-10T13:55:04Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+     "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+     "published": "2026-12-11T08:15:39Z"
+    }
+   ]
+  },
+  {
+   "id": "457bb3aff2",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T07:30:11Z",
+   "last_seen": "2026-12-11T07:30:11Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
+     "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+     "published": "2026-12-11T07:30:11Z"
+    }
+   ]
+  },
+  {
+   "id": "f905860283",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T07:04:46Z",
+   "last_seen": "2026-12-11T07:04:46Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+     "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+     "published": "2026-12-11T07:04:46Z"
+    }
+   ]
+  },
+  {
+   "id": "d696d27825",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T06:30:39Z",
+   "last_seen": "2026-12-11T06:30:39Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
+     "title": "AI cyberattacks are getting cheaper, and security spending has to change",
+     "published": "2026-12-11T06:30:39Z"
+    }
+   ]
+  },
+  {
+   "id": "7a0db42b8e",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": "$10 million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T05:30:59Z",
+   "last_seen": "2026-12-11T05:30:59Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/",
+     "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
+     "published": "2026-12-11T05:30:59Z"
+    }
+   ]
+  },
   {
    "id": "2a67482d8c",
    "victim": null,
@@ -158,6 +666,12 @@
      "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
      "published": "2026-12-10T14:21:00Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/nestle-data-breach/",
+     "title": "Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records",
+     "published": "2026-12-10T14:51:16Z"
     },
     {
      "name": "Security Affairs",
@@ -324,38 +838,6 @@
      "url": "https://www.hipaajournal.com/mankato-clinic-alliance-coal-brightmoor-hospice-ford-audio-systems-data-breaches/",
      "title": "Four HIPAA-Regulated Entities Report Data Breaches Affecting More Than 37,000 Individuals",
      "published": "2026-12-10T15:02:10Z"
-    }
-   ]
-  },
-  {
-   "id": "bd942c00c9",
-   "victim": "F.B.I",
-   "victim_key": "fbi",
-   "sector": "Government & defence",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-10T13:55:04Z",
-   "last_seen": "2026-12-10T13:55:04Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
-     "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
-     "published": "2026-12-10T13:55:04Z"
     }
    ]
   },
@@ -14386,38 +14868,6 @@
      "title": "Cyber incident in South Korea (CSIS significant cyber incidents timeline)",
      "published": "2026-10-15T12:00:00Z",
      "date_precision": "month"
-    }
-   ]
-  },
-  {
-   "id": "2524f939ba",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Travel & hospitality",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "supply_chain",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-12T08:35:00Z",
-   "last_seen": "2026-10-12T08:35:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/karaoke-giant-data-breach-eight/",
-     "title": "Karaoke Giant Reveals Data Breach Impacting Eight Million",
-     "published": "2026-10-12T08:35:00Z"
     }
    ]
   }
