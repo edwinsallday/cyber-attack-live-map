@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:45:38Z",
+ "updated": "2026-12-11T04:19:45Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,8 +25,518 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
+ ],
  "incidents": [
+  {
+   "id": "2a67482d8c",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T23:15:51Z",
+   "last_seen": "2026-12-10T23:15:51Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+     "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+     "published": "2026-12-10T23:15:51Z"
+    }
+   ]
+  },
+  {
+   "id": "d382364df3",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": "ShinyHunters",
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T22:43:03Z",
+   "last_seen": "2026-12-10T22:43:03Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/fbi-faces-congressional-scrutiny-over-major-data-breaches",
+     "title": "FBI faces congressional scrutiny over major data breaches",
+     "published": "2026-12-10T22:43:03Z"
+    }
+   ]
+  },
+  {
+   "id": "407d6a8f7e",
+   "victim": "Nestlé",
+   "victim_key": "nestl",
+   "sector": "Crypto & digital assets",
+   "country": "Switzerland",
+   "country_key": "Switzerland",
+   "city": null,
+   "lat": 46.79,
+   "lon": 8.12,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "ransomware",
+   "records": "$80 Million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T02:37:24Z",
+   "last_seen": "2026-12-10T21:30:07Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
+     "title": "Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom",
+     "published": "2026-12-08T02:37:24Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+     "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+     "published": "2026-12-08T16:41:24Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html",
+     "title": "Two hacking groups claim to have stolen nearly one million Nestlé records",
+     "published": "2026-12-08T18:26:34Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/nestle-investigates-cybersecurity-incident-following-data-theft-claims",
+     "title": "Nestlé investigates cybersecurity incident following data theft claims",
+     "published": "2026-12-09T01:39:07Z"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
+     "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
+     "published": "2026-12-10T10:51:00Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+     "title": "Nestlé confirms cyberattack impacting customer, partner data",
+     "published": "2026-12-10T14:04:41Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+     "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+     "published": "2026-12-10T14:21:00Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205204/data-breach/nestle-confirms-data-breach-after-two-hacking-groups-claim-to-have-stolen-nearly-one-million-records.html",
+     "title": "Nestlé confirms data breach after two hacking groups claim to have stolen nearly one million records",
+     "published": "2026-12-10T21:30:07Z"
+    }
+   ]
+  },
+  {
+   "id": "a5106e5cf5",
+   "victim": "ShinyHunters FBI",
+   "victim_key": "shinyhunters fbi",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": "at least 100,000 people",
+   "actor": "ShinyHunters",
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-10T19:39:59Z",
+   "last_seen": "2026-12-10T19:39:59Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+     "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+     "published": "2026-12-10T19:39:59Z"
+    }
+   ]
+  },
+  {
+   "id": "b602cb807d",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T17:09:00Z",
+   "last_seen": "2026-12-10T17:09:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+     "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+     "published": "2026-12-10T17:09:00Z"
+    }
+   ]
+  },
+  {
+   "id": "a32131493c",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T16:33:02Z",
+   "last_seen": "2026-12-10T16:33:02Z",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+     "title": "Emperador Ransomware Attack Spills From One Company to Another",
+     "published": "2026-12-10T16:33:02Z"
+    }
+   ]
+  },
+  {
+   "id": "0ba1c0ff84",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T15:25:47Z",
+   "last_seen": "2026-12-10T15:25:47Z",
+   "sources": [
+    {
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/regulation-standards-and-compliance/uk-unveils-national-cyber-action-plan-to-counter-state-backed-cyberattacks-ransomware-and-emerging-ai-enabled-threats/",
+     "title": "UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats",
+     "published": "2026-12-10T15:25:47Z"
+    }
+   ]
+  },
+  {
+   "id": "cb6a51168a",
+   "victim": "Affecting More Than",
+   "victim_key": "affecting more than",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "source",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T15:02:10Z",
+   "last_seen": "2026-12-10T15:02:10Z",
+   "sources": [
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/mankato-clinic-alliance-coal-brightmoor-hospice-ford-audio-systems-data-breaches/",
+     "title": "Four HIPAA-Regulated Entities Report Data Breaches Affecting More Than 37,000 Individuals",
+     "published": "2026-12-10T15:02:10Z"
+    }
+   ]
+  },
+  {
+   "id": "bd942c00c9",
+   "victim": "F.B.I",
+   "victim_key": "fbi",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T13:55:04Z",
+   "last_seen": "2026-12-10T13:55:04Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
+     "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
+     "published": "2026-12-10T13:55:04Z"
+    }
+   ]
+  },
+  {
+   "id": "9fe1c1eb88",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T13:54:42Z",
+   "last_seen": "2026-12-10T13:54:42Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments/",
+     "title": "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments",
+     "published": "2026-12-10T13:54:42Z"
+    }
+   ]
+  },
+  {
+   "id": "022dcbb719",
+   "victim": "HashiCorp",
+   "victim_key": "hashicorp",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-09T23:05:10Z",
+   "last_seen": "2026-12-10T13:32:38Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+     "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+     "published": "2026-12-09T23:05:10Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/hashicorp-hcp-terraform-cloud/",
+     "title": "HashiCorp Confirms Hackers Breached HCP Terraform Cloud, Suspends Services Following Cyberattack",
+     "published": "2026-12-10T03:43:04Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
+     "title": "HCP Terraform breached, HashiCorp suspends service to contain intrusion",
+     "published": "2026-12-10T13:32:38Z"
+    }
+   ]
+  },
+  {
+   "id": "00032581ff",
+   "victim": "Nestle",
+   "victim_key": "nestle",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T10:30:19Z",
+   "last_seen": "2026-12-10T13:25:16Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+     "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+     "published": "2026-12-08T10:30:19Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+     "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+     "published": "2026-12-10T13:25:16Z"
+    }
+   ]
+  },
+  {
+   "id": "892663dc97",
+   "victim": "Drive Price Hikes",
+   "victim_key": "drive price hikes",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T12:45:00Z",
+   "last_seen": "2026-12-10T12:45:00Z",
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
+     "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
+     "published": "2026-12-10T12:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": "3d166e18d4",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-10T12:30:00Z",
+   "last_seen": "2026-12-10T12:30:00Z",
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/hashicorp-hcp-terraform-suspended/",
+     "title": "HashiCorp Halts HCP Terraform Over Unauthorized Access",
+     "published": "2026-12-10T12:30:00Z"
+    }
+   ]
+  },
   {
    "id": "840760fe21",
    "victim": null,
@@ -152,44 +662,6 @@
      "url": "https://cybersecuritynews.com/msi-security-breach/",
      "title": "MSI Investigating Possible Security Breach Following Suspected Unauthorized Access",
      "published": "2026-12-10T03:46:37Z"
-    }
-   ]
-  },
-  {
-   "id": "022dcbb719",
-   "victim": "HashiCorp",
-   "victim_key": "hashicorp",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-09T23:05:10Z",
-   "last_seen": "2026-12-10T03:43:04Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-     "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-     "published": "2026-12-09T23:05:10Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/hashicorp-hcp-terraform-cloud/",
-     "title": "HashiCorp Confirms Hackers Breached HCP Terraform Cloud, Suspends Services Following Cyberattack",
-     "published": "2026-12-10T03:43:04Z"
     }
    ]
   },
@@ -796,56 +1268,6 @@
    ]
   },
   {
-   "id": "407d6a8f7e",
-   "victim": "Nestlé",
-   "victim_key": "nestl",
-   "sector": "Crypto & digital assets",
-   "country": "Switzerland",
-   "country_key": "Switzerland",
-   "city": null,
-   "lat": 46.79,
-   "lon": 8.12,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "ransomware",
-   "records": "$80 Million",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-08T02:37:24Z",
-   "last_seen": "2026-12-09T01:39:07Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
-     "title": "Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom",
-     "published": "2026-12-08T02:37:24Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-     "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-     "published": "2026-12-08T16:41:24Z"
-    },
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html",
-     "title": "Two hacking groups claim to have stolen nearly one million Nestlé records",
-     "published": "2026-12-08T18:26:34Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/nestle-investigates-cybersecurity-incident-following-data-theft-claims",
-     "title": "Nestlé investigates cybersecurity incident following data theft claims",
-     "published": "2026-12-09T01:39:07Z"
-    }
-   ]
-  },
-  {
    "id": "d045c31613",
    "victim": "Apereo CAS Servers",
    "victim_key": "apereo cas servers",
@@ -1322,38 +1744,6 @@
      "url": "https://www.infosecurity-magazine.com/news/woolworths-australia-website/",
      "title": "Woolworths Australia Website Offline Following Suspected Cyber Incident",
      "published": "2026-12-08T11:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "00032581ff",
-   "victim": "Nestle",
-   "victim_key": "nestle",
-   "sector": null,
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-08T10:30:19Z",
-   "last_seen": "2026-12-08T10:30:19Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-     "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-     "published": "2026-12-08T10:30:19Z"
     }
    ]
   },

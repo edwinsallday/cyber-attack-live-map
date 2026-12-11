@@ -9,6 +9,9 @@
   "country": "United States",
   "checked": "2026-12-04"
  },
+ "affecting more than": {
+  "checked": "2026-12-11"
+ },
  "after n0n claims": {
   "checked": "2026-11-20"
  },
@@ -116,6 +119,9 @@
   "country": "United States",
   "checked": "2026-12-04"
  },
+ "drive price hikes": {
+  "checked": "2026-12-11"
+ },
  "each": {
   "checked": "2026-12-03"
  },
@@ -131,6 +137,9 @@
  },
  "european commission uncovers": {
   "checked": "2026-11-24"
+ },
+ "f.b.i": {
+  "checked": "2026-12-11"
  },
  "fifa": {
   "checked": "2026-11-27"
@@ -195,6 +204,9 @@
  },
  "hashicorp restricts software releases following": {
   "checked": "2026-12-08"
+ },
+ "hcp terraform": {
+  "checked": "2026-12-11"
  },
  "infoblox": {
   "qid": "Q15831130",
