@@ -112,6 +112,9 @@
   "country": "Denmark",
   "checked": "2026-11-18"
  },
+ "data": {
+  "checked": "2026-12-12"
+ },
  "decathlon": {
   "checked": "2026-11-30"
  },
@@ -345,6 +348,13 @@
  },
  "roche": {
   "checked": "2026-12-08"
+ },
+ "ryanair": {
+  "qid": "Q170614",
+  "label": "Ryanair",
+  "description": "low-cost airline of Ireland",
+  "country": "Ireland",
+  "checked": "2026-12-12"
  },
  "sat administrator college board": {
   "checked": "2026-12-01"
