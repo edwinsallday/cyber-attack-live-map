@@ -276,6 +276,9 @@
  "nginx": {
   "checked": "2026-12-10"
  },
+ "nhn payco": {
+  "checked": "2026-12-14"
+ },
  "nrg energy": {
   "qid": "Q6955139",
   "label": "NRG Energy",

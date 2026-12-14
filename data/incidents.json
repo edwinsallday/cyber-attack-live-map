@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:22:33Z",
+ "updated": "2026-12-14T08:14:09Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,11 +25,232 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Krebs on Security: robots.txt does not allow this feed",
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "a3bcb8bac8",
+   "victim": "Nigeria Immigration",
+   "victim_key": "nigeria immigration",
+   "sector": "Banking & finance",
+   "country": "Nigeria",
+   "country_key": "Nigeria",
+   "city": null,
+   "lat": 9.55,
+   "lon": 8.0,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-14T07:40:56Z",
+   "last_seen": "2026-12-14T07:40:56Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/nigeria-immigration-breach/",
+     "title": "Nigeria Immigration Data Breach Exposes 830,000 Passport Records, 400,000 Visa Applications",
+     "published": "2026-12-14T07:40:56Z"
+    }
+   ]
+  },
+  {
+   "id": "c5cd85e0c9",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T05:56:41Z",
+   "last_seen": "2026-12-14T05:56:41Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/ukaea-cyber-incident-shuts-microsoft-services/",
+     "title": "UK’s National Fusion Lab Shuts Microsoft Services After Cyber Incident",
+     "published": "2026-12-14T05:56:41Z"
+    }
+   ]
+  },
+  {
+   "id": "f0b610f86f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T05:27:02Z",
+   "last_seen": "2026-12-14T05:27:02Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/trinity-college-dublin-cyber-incident/",
+     "title": "Trinity College Dublin Moves Computer Exams to Paper After Cyber Incident",
+     "published": "2026-12-14T05:27:02Z"
+    }
+   ]
+  },
+  {
+   "id": "0537472cea",
+   "victim": "Origin Energy",
+   "victim_key": "origin energy",
+   "sector": "Energy & utilities",
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-14T05:00:05Z",
+   "last_seen": "2026-12-14T05:00:05Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/origin-energy1bill-cyberattack/",
+     "title": "Origin Energy Investigates Cyberattack After Unauthorized Access to Household Bill Management",
+     "published": "2026-12-14T05:00:05Z"
+    }
+   ]
+  },
+  {
+   "id": "15b44e97c3",
+   "victim": "NHN PAYCO",
+   "victim_key": "nhn payco",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T04:15:19Z",
+   "last_seen": "2026-12-14T04:15:19Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/data-breach-at-nhn-payco-exposes-millions-of-user-records",
+     "title": "Data breach at NHN PAYCO exposes millions of user records",
+     "published": "2026-12-14T04:15:19Z"
+    }
+   ]
+  },
+  {
+   "id": "ce20bb663d",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T03:38:59Z",
+   "last_seen": "2026-12-14T03:38:59Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/wizz-air-jet2-and-other-firms-report-data-breaches",
+     "title": "Wizz Air, Jet2 and other firms report data breaches",
+     "published": "2026-12-14T03:38:59Z"
+    }
+   ]
+  },
+  {
+   "id": "fc85722929",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T03:38:43Z",
+   "last_seen": "2026-12-14T03:38:43Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/fenris-creations-reports-data-breach-affecting-eve-online-players",
+     "title": "Fenris Creations reports data breach affecting EVE Online players",
+     "published": "2026-12-14T03:38:43Z"
+    }
+   ]
+  },
   {
    "id": "d39a5d4bbf",
    "victim": "EVE Online",
@@ -291,6 +512,82 @@
    ]
   },
   {
+   "id": "4de1312a6e",
+   "victim": "Ryanair",
+   "victim_key": "ryanair",
+   "sector": "Banking & finance",
+   "country": "Ireland",
+   "country_key": "Ireland",
+   "city": null,
+   "lat": 53.18,
+   "lon": -8.01,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-11T20:16:48Z",
+   "last_seen": "2026-12-12T04:32:40Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+     "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+     "published": "2026-12-11T20:16:48Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
+     "title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
+     "published": "2026-12-11T23:08:44Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/ryanair-confirms-data-breach/",
+     "title": "Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers",
+     "published": "2026-12-12T04:32:40Z"
+    }
+   ]
+  },
+  {
+   "id": "d859f29baa",
+   "victim": "Deloitte",
+   "victim_key": "deloitte",
+   "sector": "Legal & professional services",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-12T03:42:18Z",
+   "last_seen": "2026-12-12T03:42:18Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+     "title": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
+     "published": "2026-12-12T03:42:18Z"
+    }
+   ]
+  },
+  {
    "id": "212358b0b9",
    "victim": "Data",
    "victim_key": "data",
@@ -351,44 +648,6 @@
      "url": "https://databreaches.net/2026/12/11/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
      "title": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
      "published": "2026-12-12T01:47:14Z"
-    }
-   ]
-  },
-  {
-   "id": "4de1312a6e",
-   "victim": "Ryanair",
-   "victim_key": "ryanair",
-   "sector": "Banking & finance",
-   "country": "Ireland",
-   "country_key": "Ireland",
-   "city": null,
-   "lat": 53.18,
-   "lon": -8.01,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-11T20:16:48Z",
-   "last_seen": "2026-12-11T23:08:44Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-     "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-     "published": "2026-12-11T20:16:48Z"
-    },
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
-     "title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
-     "published": "2026-12-11T23:08:44Z"
     }
    ]
   },
