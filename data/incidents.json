@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:14:09Z",
+ "updated": "2026-12-15T05:36:49Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,808 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "4c4474955f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T05:20:37Z",
+   "last_seen": "2026-12-15T05:20:37Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/maryland-beacon-cybersecurity-incident/",
+     "title": "Maryland Shuts Down Its Unemployment Portal After Cyber Incident",
+     "published": "2026-12-15T05:20:37Z"
+    }
+   ]
+  },
+  {
+   "id": "d859f29baa",
+   "victim": "Deloitte",
+   "victim_key": "deloitte",
+   "sector": "Legal & professional services",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-12T03:42:18Z",
+   "last_seen": "2026-12-15T02:07:40Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+     "title": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
+     "published": "2026-12-12T03:42:18Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+     "title": "Deloitte discloses data breach affecting employee payroll info",
+     "published": "2026-12-14T10:40:07Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+     "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+     "published": "2026-12-14T12:06:52Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
+     "title": "Deloitte breach exposes employees’ bank account numbers, compensation details",
+     "published": "2026-12-14T14:12:04Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/deloitte-reports-data-breach-involving-employee-payroll-records",
+     "title": "Deloitte reports data breach involving employee payroll records",
+     "published": "2026-12-15T02:07:40Z"
+    }
+   ]
+  },
+  {
+   "id": "fc3e122723",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Transport & logistics",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T01:45:31Z",
+   "last_seen": "2026-12-15T01:45:31Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/changi-airport-group-reports-data-breach-affecting-1-7-million-passengers",
+     "title": "Changi Airport Group reports data breach affecting 1.7 million passengers",
+     "published": "2026-12-15T01:45:31Z"
+    }
+   ]
+  },
+  {
+   "id": "1fa0c589ab",
+   "victim": "Suffered By Health Apps",
+   "victim_key": "suffered by health apps",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T01:14:25Z",
+   "last_seen": "2026-12-15T01:14:25Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/",
+     "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
+     "published": "2026-12-15T01:14:25Z"
+    }
+   ]
+  },
+  {
+   "id": "ff24bd34db",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T01:08:44Z",
+   "last_seen": "2026-12-15T01:08:44Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/",
+     "title": "Barnes & Noble warns customers of data breach",
+     "published": "2026-12-15T01:08:44Z"
+    }
+   ]
+  },
+  {
+   "id": "44d4ce5377",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T12:11:38Z",
+   "last_seen": "2026-12-14T20:59:49Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/zotero-mcp-server/",
+     "title": "Hackers Compromise Zotero MCP Server to Spread Malware Targeting Browser Data on Windows PCs",
+     "published": "2026-12-14T12:11:38Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+     "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+     "published": "2026-12-14T13:16:08Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+     "title": "Official Windows Mailbird installer compromised to push malware",
+     "published": "2026-12-14T20:59:49Z"
+    }
+   ]
+  },
+  {
+   "id": "a3119d4d34",
+   "victim": "AI-Powered Hackers",
+   "victim_key": "aipowered hackers",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T17:35:28Z",
+   "last_seen": "2026-12-14T17:35:28Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/",
+     "title": "AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw",
+     "published": "2026-12-14T17:35:28Z"
+    }
+   ]
+  },
+  {
+   "id": "14ce07b224",
+   "victim": "AI",
+   "victim_key": "ai",
+   "sector": "Technology",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-14T17:07:11Z",
+   "last_seen": "2026-12-14T17:07:11Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/ai-cyberattack-warning/",
+     "title": "AI Cyberattack Warning as Hackers Steal Data and Rotate Infrastructure Within Days",
+     "published": "2026-12-14T17:07:11Z"
+    }
+   ]
+  },
+  {
+   "id": "9107a63fa1",
+   "victim": "RevSpring",
+   "victim_key": "revspring",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "source",
+   "type": "data_breach",
+   "records": "2.2 Million Patients",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T16:22:43Z",
+   "last_seen": "2026-12-14T16:22:43Z",
+   "sources": [
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/revspring-data-breach/",
+     "title": "RevSpring Data Breach Affects 2.2 Million Patients",
+     "published": "2026-12-14T16:22:43Z"
+    }
+   ]
+  },
+  {
+   "id": "3992292084",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Crypto & digital assets",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T15:37:39Z",
+   "last_seen": "2026-12-14T15:37:39Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+     "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+     "published": "2026-12-14T15:37:39Z"
+    }
+   ]
+  },
+  {
+   "id": "79b7166fde",
+   "victim": "Principal Financial Group",
+   "victim_key": "principal financial",
+   "sector": "Banking & finance",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-06T18:36:49Z",
+   "last_seen": "2026-12-14T15:13:15Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+     "published": "2026-12-06T18:36:49Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/06/principal-financial-group-hit-by-cyberattack-takes-systems-offline/",
+     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+     "published": "2026-12-06T23:11:53Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/principal-financial-group-addresses-security-incident",
+     "title": "Principal Financial Group addresses security incident",
+     "published": "2026-12-07T13:52:36Z"
+    },
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/principal-financial-cyberattack-second-week-401k/877211/",
+     "title": "Principal Financial cyberattack aftermath drags into second week",
+     "published": "2026-12-14T15:13:15Z"
+    }
+   ]
+  },
+  {
+   "id": "4939b72162",
+   "victim": "Avant",
+   "victim_key": "avant",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "11 Million People",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-11T11:54:55Z",
+   "last_seen": "2026-12-14T14:37:11Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+     "title": "Avant Data Breach Impacts Close to 11 Million People",
+     "published": "2026-12-11T11:54:55Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/data-breach-at-avant-exposes-personal-information-of-11-million-people",
+     "title": "Data breach at Avant exposes personal information of 11 million people",
+     "published": "2026-12-12T20:32:47Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/",
+     "title": "Avant breach exposes identity data on nearly 11 million people",
+     "published": "2026-12-14T14:37:11Z"
+    }
+   ]
+  },
+  {
+   "id": "70e0b8bf0d",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T14:12:50Z",
+   "last_seen": "2026-12-14T14:12:50Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
+     "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
+     "published": "2026-12-14T14:12:50Z"
+    }
+   ]
+  },
+  {
+   "id": "a6660df28e",
+   "victim": "SinCity Hosting",
+   "victim_key": "sincity hosting",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T13:32:22Z",
+   "last_seen": "2026-12-14T13:32:22Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/14/sincity-hosting-breach-update-unsubstantiated-claims-and-a-disputed-accusation/",
+     "title": "SinCity Hosting breach update: Unsubstantiated claims and a disputed accusation",
+     "published": "2026-12-14T13:32:22Z"
+    }
+   ]
+  },
+  {
+   "id": "3c502d57a0",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T12:53:15Z",
+   "last_seen": "2026-12-14T12:53:15Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+     "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+     "published": "2026-12-14T12:53:15Z"
+    }
+   ]
+  },
+  {
+   "id": "1ac1c1c88c",
+   "victim": "MedCom Solutions",
+   "victim_key": "medcom solutions",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "500,000 People",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T12:19:01Z",
+   "last_seen": "2026-12-14T12:19:01Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+     "title": "MedCom Solutions Data Breach Affects 500,000 People",
+     "published": "2026-12-14T12:19:01Z"
+    }
+   ]
+  },
+  {
+   "id": "5ff47bf485",
+   "victim": "US Government Servers",
+   "victim_key": "us government servers",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T11:03:06Z",
+   "last_seen": "2026-12-14T11:03:06Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+     "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+     "published": "2026-12-14T11:03:06Z"
+    }
+   ]
+  },
+  {
+   "id": "7ee9d368aa",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Energy & utilities",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T11:00:00Z",
+   "last_seen": "2026-12-14T11:00:00Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+     "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+     "published": "2026-12-14T11:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "e783a32bf3",
+   "victim": "Etherscan",
+   "victim_key": "etherscan",
+   "sector": "Crypto & digital assets",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T10:03:00Z",
+   "last_seen": "2026-12-14T10:03:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+     "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+     "published": "2026-12-14T10:03:00Z"
+    }
+   ]
+  },
+  {
+   "id": "4bc6c8e881",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Energy & utilities",
+   "country": "Russia",
+   "country_key": "Russia",
+   "city": null,
+   "lat": 60.0,
+   "lon": 95.0,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T09:27:44Z",
+   "last_seen": "2026-12-14T09:27:44Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/russian-fsb-cyberattack/",
+     "title": "Russian FSB Hackers Target UK Energy Infrastructure in First State-Backed Cyberattack",
+     "published": "2026-12-14T09:27:44Z"
+    }
+   ]
+  },
+  {
+   "id": "0d972e5b30",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Transport & logistics",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T09:02:47Z",
+   "last_seen": "2026-12-14T09:02:47Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+     "title": "Five European Airlines Disclose Customer Data Breaches",
+     "published": "2026-12-14T09:02:47Z"
+    }
+   ]
+  },
+  {
+   "id": "852eb693f2",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": "$180 Million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T08:57:55Z",
+   "last_seen": "2026-12-14T08:57:55Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205481/hacking/woolworths-puts-a-a180-million-price-on-a-week-of-cyber-attacks.html",
+     "title": "Woolworths Puts a A$180 Million Price on a Week of Cyber Attacks",
+     "published": "2026-12-14T08:57:55Z"
+    }
+   ]
+  },
+  {
+   "id": "705f0e959d",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T08:57:00Z",
+   "last_seen": "2026-12-14T08:57:00Z",
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/",
+     "title": "Scores of US Government Sites Compromised by NemesIIS and ARTEX",
+     "published": "2026-12-14T08:57:00Z"
+    }
+   ]
+  },
   {
    "id": "a3bcb8bac8",
    "victim": "Nigeria Immigration",
@@ -328,44 +1130,6 @@
    ]
   },
   {
-   "id": "4939b72162",
-   "victim": "Avant",
-   "victim_key": "avant",
-   "sector": null,
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "11 Million People",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-11T11:54:55Z",
-   "last_seen": "2026-12-12T20:32:47Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-     "title": "Avant Data Breach Impacts Close to 11 Million People",
-     "published": "2026-12-11T11:54:55Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/data-breach-at-avant-exposes-personal-information-of-11-million-people",
-     "title": "Data breach at Avant exposes personal information of 11 million people",
-     "published": "2026-12-12T20:32:47Z"
-    }
-   ]
-  },
-  {
    "id": "911cd0e7f6",
    "victim": null,
    "victim_key": "",
@@ -552,38 +1316,6 @@
      "url": "https://cybersecuritynews.com/ryanair-confirms-data-breach/",
      "title": "Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers",
      "published": "2026-12-12T04:32:40Z"
-    }
-   ]
-  },
-  {
-   "id": "d859f29baa",
-   "victim": "Deloitte",
-   "victim_key": "deloitte",
-   "sector": "Legal & professional services",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-12T03:42:18Z",
-   "last_seen": "2026-12-12T03:42:18Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
-     "title": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
-     "published": "2026-12-12T03:42:18Z"
     }
    ]
   },
@@ -3092,50 +3824,6 @@
      "url": "https://www.scworld.com/brief/monash-ivf-group-reports-data-breach-involving-patient-health-information",
      "title": "Monash IVF Group reports data breach involving patient health information",
      "published": "2026-12-07T14:05:32Z"
-    }
-   ]
-  },
-  {
-   "id": "79b7166fde",
-   "victim": "Principal Financial Group",
-   "victim_key": "principal financial",
-   "sector": "Banking & finance",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-06T18:36:49Z",
-   "last_seen": "2026-12-07T13:52:36Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-     "published": "2026-12-06T18:36:49Z"
-    },
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/06/principal-financial-group-hit-by-cyberattack-takes-systems-offline/",
-     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-     "published": "2026-12-06T23:11:53Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/principal-financial-group-addresses-security-incident",
-     "title": "Principal Financial Group addresses security incident",
-     "published": "2026-12-07T13:52:36Z"
     }
    ]
   },
@@ -15324,40 +16012,6 @@
      "url": "https://www.infosecurity-magazine.com/news/connectwise-shuts-off-cloud/",
      "title": "ConnectWise Shuts Off Cloud Services After ‘Unauthorized Access’ to Microsoft 365 Tenants",
      "published": "2026-10-19T10:30:00Z"
-    }
-   ]
-  },
-  {
-   "date_precision": "month",
-   "id": "a69d1ce6d8",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Crypto & digital assets",
-   "country": "South Korea",
-   "country_key": "South Korea",
-   "city": null,
-   "lat": 36.43,
-   "lon": 127.82,
-   "precision": "country",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-15T12:00:00Z",
-   "last_seen": "2026-10-15T12:00:00Z",
-   "sources": [
-    {
-     "name": "CSIS",
-     "url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents#entry-f99302b98d04",
-     "title": "Cyber incident in South Korea (CSIS significant cyber incidents timeline)",
-     "published": "2026-10-15T12:00:00Z",
-     "date_precision": "month"
     }
    ]
   }

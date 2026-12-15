@@ -15,6 +15,9 @@
  "after n0n claims": {
   "checked": "2026-11-20"
  },
+ "ai-powered hackers": {
+  "checked": "2026-12-15"
+ },
  "air force cloud one": {
   "checked": "2026-11-27"
  },
@@ -118,6 +121,13 @@
  "decathlon": {
   "checked": "2026-11-30"
  },
+ "deloitte": {
+  "qid": "Q491748",
+  "label": "Deloitte",
+  "description": "multinational professional services network founded in 1845",
+  "country": "United States",
+  "checked": "2026-12-15"
+ },
  "doordash": {
   "qid": "Q20714323",
   "label": "DoorDash",
@@ -137,6 +147,9 @@
   "description": "French multinational energy company",
   "country": "France",
   "checked": "2026-11-18"
+ },
+ "etherscan": {
+  "checked": "2026-12-15"
  },
  "european commission": {
   "checked": "2026-11-19"
@@ -250,6 +263,9 @@
  "maileva": {
   "checked": "2026-11-18"
  },
+ "medcom solutions": {
+  "checked": "2026-12-15"
+ },
  "medical practice network": {
   "checked": "2026-12-06"
  },
@@ -322,6 +338,9 @@
  "powerschool": {
   "checked": "2026-12-05"
  },
+ "principal financial": {
+  "checked": "2026-12-15"
+ },
  "principal financial group": {
   "qid": "Q3403513",
   "label": "Principal Financial Group",
@@ -352,6 +371,9 @@
   "country": "Lithuania",
   "checked": "2026-11-18"
  },
+ "revspring": {
+  "checked": "2026-12-15"
+ },
  "roche": {
   "checked": "2026-12-08"
  },
@@ -368,11 +390,17 @@
  "sbc medical group": {
   "checked": "2026-11-20"
  },
+ "sincity hosting": {
+  "checked": "2026-12-15"
+ },
  "standard chartered’s zodia custody": {
   "checked": "2026-11-26"
  },
  "stockal": {
   "checked": "2026-11-18"
+ },
+ "suffered by health apps": {
+  "checked": "2026-12-15"
  },
  "suzlon energy": {
   "qid": "Q1402563",
@@ -413,6 +441,9 @@
   "description": "United Nations agency mandated to protect and support refugees",
   "country": "Germany",
   "checked": "2026-12-08"
+ },
+ "us government servers": {
+  "checked": "2026-12-15"
  },
  "us treasury": {
   "checked": "2026-11-25"
