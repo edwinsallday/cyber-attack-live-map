@@ -237,6 +237,9 @@
   "country": "United States",
   "checked": "2026-11-18"
  },
+ "insurance gaint metlife": {
+  "checked": "2026-12-16"
+ },
  "ipsos": {
   "qid": "Q1672300",
   "label": "Ipsos",
@@ -268,6 +271,13 @@
  },
  "medical practice network": {
   "checked": "2026-12-06"
+ },
+ "metlife": {
+  "qid": "Q607131",
+  "label": "MetLife",
+  "description": "American insurance holding company",
+  "country": "United States",
+  "checked": "2026-12-16"
  },
  "mixpanel": {
   "qid": "Q25048114",

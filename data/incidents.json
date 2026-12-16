@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:36:49Z",
+ "updated": "2026-12-16T01:32:57Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,516 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "0197306210",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": "Germany",
+   "country_key": "Germany",
+   "city": null,
+   "lat": 51.13,
+   "lon": 10.29,
+   "precision": "country",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T22:06:45Z",
+   "last_seen": "2026-12-15T22:06:45Z",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+     "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+     "published": "2026-12-15T22:06:45Z"
+    }
+   ]
+  },
+  {
+   "id": "6ffc6b38cf",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T20:53:52Z",
+   "last_seen": "2026-12-15T20:53:52Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+     "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+     "published": "2026-12-15T20:53:52Z"
+    }
+   ]
+  },
+  {
+   "id": "44d51d4265",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T20:00:03Z",
+   "last_seen": "2026-12-15T20:00:03Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+     "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+     "published": "2026-12-15T20:00:03Z"
+    }
+   ]
+  },
+  {
+   "id": "694b947b76",
+   "victim": "Insurance Gaint MetLife",
+   "victim_key": "insurance gaint metlife",
+   "sector": "Banking & finance",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": "United States",
+   "attacker_lat": 39.5,
+   "attacker_lon": -99.06,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T13:27:56Z",
+   "last_seen": "2026-12-15T18:26:00Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/metlife-data-breach/",
+     "title": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals",
+     "published": "2026-12-15T13:27:56Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+     "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+     "published": "2026-12-15T18:26:00Z"
+    }
+   ]
+  },
+  {
+   "id": "dd5fac5e07",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "source",
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T17:15:59Z",
+   "last_seen": "2026-12-15T17:15:59Z",
+   "sources": [
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/southwest-orthopedic-praxis-emr-green-clinic-greater-mental-health-ny-data-breaches/",
+     "title": "Praxis EMR Listed by Three Threat Groups; Three More Ransomware Attacks Confirmed",
+     "published": "2026-12-15T17:15:59Z"
+    }
+   ]
+  },
+  {
+   "id": "0175ddb643",
+   "victim": "Trezor",
+   "victim_key": "trezor",
+   "sector": "Crypto & digital assets",
+   "country": "Czechia",
+   "country_key": "Czechia",
+   "city": null,
+   "lat": 49.78,
+   "lon": 15.33,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "114,133 Customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-15T17:02:46Z",
+   "last_seen": "2026-12-15T17:02:46Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/trezor-shipping-data-breach/",
+     "title": "Trezor Confirms Shipping Partner Data Breach Exposed Personal Information of 114,133 Customers",
+     "published": "2026-12-15T17:02:46Z"
+    }
+   ]
+  },
+  {
+   "id": "5ba57fb401",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "phishing",
+   "records": "365 accounts",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T16:18:25Z",
+   "last_seen": "2026-12-15T16:18:25Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+     "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+     "published": "2026-12-15T16:18:25Z"
+    }
+   ]
+  },
+  {
+   "id": "e979a361d4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T13:49:30Z",
+   "last_seen": "2026-12-15T13:49:30Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/",
+     "title": "Insurance giants MetLife and Mutual of Omaha reveal breaches",
+     "published": "2026-12-15T13:49:30Z"
+    }
+   ]
+  },
+  {
+   "id": "179952f6fb",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T13:49:07Z",
+   "last_seen": "2026-12-15T13:49:07Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/15/nine-state-affordable-care-act-marketplaces-went-down-amid-possible-cyberattack/",
+     "title": "Nine state Affordable Care Act marketplaces went down amid possible cyberattack",
+     "published": "2026-12-15T13:49:07Z"
+    }
+   ]
+  },
+  {
+   "id": "ff24bd34db",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T01:08:44Z",
+   "last_seen": "2026-12-15T13:36:28Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/",
+     "title": "Barnes & Noble warns customers of data breach",
+     "published": "2026-12-15T01:08:44Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/barnes-noble-warns-customers-of-data-breach-via-third-party-provider",
+     "title": "Barnes & Noble warns customers of data breach via third-party provider",
+     "published": "2026-12-15T13:36:28Z"
+    }
+   ]
+  },
+  {
+   "id": "7b41a388b8",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T13:24:51Z",
+   "last_seen": "2026-12-15T13:24:51Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+     "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+     "published": "2026-12-15T13:24:51Z"
+    }
+   ]
+  },
+  {
+   "id": "c6540ec126",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": "$180 million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T11:14:19Z",
+   "last_seen": "2026-12-15T11:14:19Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+     "title": "Woolworths reports $180 million sales loss after cyberattacks",
+     "published": "2026-12-15T11:14:19Z"
+    }
+   ]
+  },
+  {
+   "id": "44d4ce5377",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T12:11:38Z",
+   "last_seen": "2026-12-15T09:15:52Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/zotero-mcp-server/",
+     "title": "Hackers Compromise Zotero MCP Server to Spread Malware Targeting Browser Data on Windows PCs",
+     "published": "2026-12-14T12:11:38Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+     "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+     "published": "2026-12-14T13:16:08Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+     "title": "Official Windows Mailbird installer compromised to push malware",
+     "published": "2026-12-14T20:59:49Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/mailbird-installers-compromised/",
+     "title": "Hackers Compromise Official Mailbird Installers and Updates to Spread Malware on Windows PCs",
+     "published": "2026-12-15T09:15:52Z"
+    }
+   ]
+  },
+  {
+   "id": "0a392af636",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T08:46:15Z",
+   "last_seen": "2026-12-15T08:46:15Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/cyberattacks-hit-australian-police/",
+     "title": "Cyberattacks Hit Australian Police, Legal Aid and TAFE, Exposing Details of 1,600 Students and Staff",
+     "published": "2026-12-15T08:46:15Z"
+    }
+   ]
+  },
+  {
+   "id": "4941ee6ec4",
+   "victim": "Barnes & Noble",
+   "victim_key": "barnes noble",
+   "sector": "Retail & e-commerce",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-15T07:29:12Z",
+   "last_seen": "2026-12-15T07:29:12Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+     "title": "Barnes & Noble discloses data breach exposing customer info",
+     "published": "2026-12-15T07:29:12Z"
+    }
+   ]
+  },
   {
    "id": "4c4474955f",
    "victim": null,
@@ -176,82 +686,6 @@
      "url": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/",
      "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
      "published": "2026-12-15T01:14:25Z"
-    }
-   ]
-  },
-  {
-   "id": "ff24bd34db",
-   "victim": null,
-   "victim_key": "",
-   "sector": null,
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-15T01:08:44Z",
-   "last_seen": "2026-12-15T01:08:44Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/",
-     "title": "Barnes & Noble warns customers of data breach",
-     "published": "2026-12-15T01:08:44Z"
-    }
-   ]
-  },
-  {
-   "id": "44d4ce5377",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-14T12:11:38Z",
-   "last_seen": "2026-12-14T20:59:49Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/zotero-mcp-server/",
-     "title": "Hackers Compromise Zotero MCP Server to Spread Malware Targeting Browser Data on Windows PCs",
-     "published": "2026-12-14T12:11:38Z"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-     "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-     "published": "2026-12-14T13:16:08Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-     "title": "Official Windows Mailbird installer compromised to push malware",
-     "published": "2026-12-14T20:59:49Z"
     }
    ]
   },
