@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:32:57Z",
+ "updated": "2026-12-16T12:52:19Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,8 +25,303 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Inside Higher Ed: undefined entity: line 153, column 142",
+  "DataBreaches.net: <urlopen error [Errno -2] Name or service not known>"
+ ],
  "incidents": [
+  {
+   "id": "c8ae270527",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "Israel",
+   "country_key": "Israel",
+   "city": null,
+   "lat": 31.49,
+   "lon": 35.0,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T07:00:00Z",
+   "last_seen": "2026-12-16T12:36:14Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+     "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+     "published": "2026-12-16T07:00:00Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+     "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+     "published": "2026-12-16T07:14:09Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/randreaper-uefi-wiper/",
+     "title": "Hackers Target Israeli Defense-Linked Firm With New RandReaper UEFI Wiper to Destroy Data",
+     "published": "2026-12-16T12:36:14Z"
+    }
+   ]
+  },
+  {
+   "id": "11857f534e",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T09:56:01Z",
+   "last_seen": "2026-12-16T11:31:30Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205689/data-breach/after-athene-and-principal-metlife-joins-the-list-of-insurers-hit-by-cyber-attacks.html",
+     "title": "After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks",
+     "published": "2026-12-16T09:56:01Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+     "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+     "published": "2026-12-16T11:31:30Z"
+    }
+   ]
+  },
+  {
+   "id": "55f7efff60",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T11:08:31Z",
+   "last_seen": "2026-12-16T11:08:31Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+     "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+     "published": "2026-12-16T11:08:31Z"
+    }
+   ]
+  },
+  {
+   "id": "c07aa2b5d4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "source",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T11:00:54Z",
+   "last_seen": "2026-12-16T11:00:54Z",
+   "sources": [
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/metrocare-services-allay-primary-care-northeastern-health-system-data-breaches/",
+     "title": "Metrocare Services, Allay Primary Care, and Northeastern Health System Announce Data Breaches",
+     "published": "2026-12-16T11:00:54Z"
+    }
+   ]
+  },
+  {
+   "id": "0d574bc684",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T10:00:00Z",
+   "last_seen": "2026-12-16T10:00:00Z",
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/nine-10-companies-report-printer/",
+     "title": "Nine in 10 Companies Report a Printer Compromise",
+     "published": "2026-12-16T10:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "a8fd15d0d4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T09:34:00Z",
+   "last_seen": "2026-12-16T09:45:54Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+     "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+     "published": "2026-12-16T09:34:00Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
+     "title": "Allstate blames AI-driven cyberattacks for widespread system outages",
+     "published": "2026-12-16T09:45:54Z"
+    }
+   ]
+  },
+  {
+   "id": "35b8f56598",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T09:02:56Z",
+   "last_seen": "2026-12-16T09:02:56Z",
+   "sources": [
+    {
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/booz-allen-warns-widening-gap-between-autonomous-ai-cyberattacks-and-enterprise-defense-readiness/",
+     "title": "Booz Allen warns widening gap between autonomous AI cyberattacks and enterprise defense readiness",
+     "published": "2026-12-16T09:02:56Z"
+    }
+   ]
+  },
+  {
+   "id": "694b947b76",
+   "victim": "Insurance Gaint MetLife",
+   "victim_key": "insurance gaint metlife",
+   "sector": "Banking & finance",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": "United States",
+   "attacker_lat": 39.5,
+   "attacker_lon": -99.06,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T13:27:56Z",
+   "last_seen": "2026-12-16T07:19:18Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/metlife-data-breach/",
+     "title": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals",
+     "published": "2026-12-15T13:27:56Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+     "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+     "published": "2026-12-15T18:26:00Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+     "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+     "published": "2026-12-16T07:19:18Z"
+    }
+   ]
+  },
   {
    "id": "0197306210",
    "victim": null,
@@ -124,44 +419,6 @@
    ]
   },
   {
-   "id": "694b947b76",
-   "victim": "Insurance Gaint MetLife",
-   "victim_key": "insurance gaint metlife",
-   "sector": "Banking & finance",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": "United States",
-   "attacker_lat": 39.5,
-   "attacker_lon": -99.06,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-15T13:27:56Z",
-   "last_seen": "2026-12-15T18:26:00Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/metlife-data-breach/",
-     "title": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals",
-     "published": "2026-12-15T13:27:56Z"
-    },
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-     "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-     "published": "2026-12-15T18:26:00Z"
-    }
-   ]
-  },
-  {
    "id": "dd5fac5e07",
    "victim": null,
    "victim_key": "",
@@ -252,6 +509,12 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+     "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+     "published": "2026-12-15T16:18:25Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
      "published": "2026-12-15T16:18:25Z"
     }
