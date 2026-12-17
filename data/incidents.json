@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:48:44Z",
+ "updated": "2026-12-17T15:45:13Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,512 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Inside Higher Ed: undefined entity: line 175, column 142"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "1ed2567a27",
+   "victim": "Poland’s Energy Sector Faces Another",
+   "victim_key": "polands energy sector faces another",
+   "sector": "Energy & utilities",
+   "country": "Poland",
+   "country_key": "Poland",
+   "city": null,
+   "lat": 52.15,
+   "lon": 19.31,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-17T15:01:28Z",
+   "last_seen": "2026-12-17T15:01:28Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html",
+     "title": "Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
+     "published": "2026-12-17T15:01:28Z"
+    }
+   ]
+  },
+  {
+   "id": "69666d6c63",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T14:53:41Z",
+   "last_seen": "2026-12-17T14:53:41Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/new-hashwhisker-windows-rat/",
+     "title": "New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft",
+     "published": "2026-12-17T14:53:41Z"
+    }
+   ]
+  },
+  {
+   "id": "8b06de2473",
+   "victim": "Redis Development Systems",
+   "victim_key": "redis development systems",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T14:41:17Z",
+   "last_seen": "2026-12-17T14:41:17Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+     "title": "Redis Development Systems Hacked, Customer Data Exposed",
+     "published": "2026-12-17T14:41:17Z"
+    }
+   ]
+  },
+  {
+   "id": "6bebadad41",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "Colombia",
+   "country_key": "Colombia",
+   "city": null,
+   "lat": 3.93,
+   "lon": -73.08,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T14:36:13Z",
+   "last_seen": "2026-12-17T14:36:13Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/whitearmor-hackers/",
+     "title": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
+     "published": "2026-12-17T14:36:13Z"
+    }
+   ]
+  },
+  {
+   "id": "0b7242f0dd",
+   "victim": "Booking.com",
+   "victim_key": "bookingcom",
+   "sector": "Travel & hospitality",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T14:01:04Z",
+   "last_seen": "2026-12-17T14:01:04Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
+     "title": "Booking.com Data Breach Exposes Travelers’ Passports and ID Card Details",
+     "published": "2026-12-17T14:01:04Z"
+    }
+   ]
+  },
+  {
+   "id": "a7bd7ed212",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": "South Korea",
+   "country_key": "South Korea",
+   "city": null,
+   "lat": 36.43,
+   "lon": 127.82,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T13:51:32Z",
+   "last_seen": "2026-12-17T13:51:32Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/",
+     "title": "KR: Wonju disability center hit by ransomware",
+     "published": "2026-12-17T13:51:32Z"
+    }
+   ]
+  },
+  {
+   "id": "12f843770a",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T13:50:33Z",
+   "last_seen": "2026-12-17T13:50:33Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/",
+     "title": "Alberta government hit by cyberattack, personal data accessed: minister",
+     "published": "2026-12-17T13:50:33Z"
+    }
+   ]
+  },
+  {
+   "id": "181cd30908",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T13:50:29Z",
+   "last_seen": "2026-12-17T13:50:29Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/",
+     "title": "OH: City of Moraine investigating claimed cyberattack",
+     "published": "2026-12-17T13:50:29Z"
+    }
+   ]
+  },
+  {
+   "id": "5fe838e881",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T13:49:58Z",
+   "last_seen": "2026-12-17T13:49:58Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/17/uk-alconbury-and-brampton-surgeries-statement-after-data-breach/",
+     "title": "UK: Alconbury and Brampton Surgeries statement after data breach",
+     "published": "2026-12-17T13:49:58Z"
+    }
+   ]
+  },
+  {
+   "id": "9aeecdebea",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Manufacturing & industry",
+   "country": "Germany",
+   "country_key": "Germany",
+   "city": null,
+   "lat": 51.13,
+   "lon": 10.29,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T17:00:55Z",
+   "last_seen": "2026-12-17T13:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+     "published": "2026-12-16T17:00:55Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html",
+     "title": "Germany warns Android users of Keenadu malware infections through device pop-ups",
+     "published": "2026-12-16T19:15:29Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/germany-android-malware-infection",
+     "title": "Germany commandeers Android malware to alert victims to device infections",
+     "published": "2026-12-17T13:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "b29649c124",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T12:47:58Z",
+   "last_seen": "2026-12-17T12:47:58Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/ai-enabled-oktos-backdoor/",
+     "title": "Hackers Deploy AI-Enabled Oktos Backdoor on Over 60 Compromised Websites",
+     "published": "2026-12-17T12:47:58Z"
+    }
+   ]
+  },
+  {
+   "id": "5dc6fe3886",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T22:01:39Z",
+   "last_seen": "2026-12-17T12:34:51Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
+     "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
+     "published": "2026-12-16T22:01:39Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+     "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+     "published": "2026-12-17T12:34:51Z"
+    }
+   ]
+  },
+  {
+   "id": "8d05e35d6b",
+   "victim": "Abbott",
+   "victim_key": "abbott",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "14.5 Million People",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T10:54:33Z",
+   "last_seen": "2026-12-17T10:54:33Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+     "published": "2026-12-17T10:54:33Z"
+    }
+   ]
+  },
+  {
+   "id": "a677751674",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Crypto & digital assets",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": "$10 Million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T09:30:05Z",
+   "last_seen": "2026-12-17T09:30:05Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/emperador-ransomware-gang/",
+     "title": "Emperador Ransomware Gang Demands $10 Million, Threatens Victims With Stolen Data Leaks",
+     "published": "2026-12-17T09:30:05Z"
+    }
+   ]
+  },
+  {
+   "id": "a3119d4d34",
+   "victim": "AI-Powered Hackers",
+   "victim_key": "aipowered hackers",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-14T17:35:28Z",
+   "last_seen": "2026-12-17T09:15:25Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/",
+     "title": "AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw",
+     "published": "2026-12-14T17:35:28Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/us-justice-department-alert-system-breach/",
+     "title": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw",
+     "published": "2026-12-17T09:15:25Z"
+    }
+   ]
+  },
   {
    "id": "13cb8a387c",
    "victim": null,
@@ -196,38 +698,6 @@
    ]
   },
   {
-   "id": "5dc6fe3886",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-16T22:01:39Z",
-   "last_seen": "2026-12-16T22:01:39Z",
-   "sources": [
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
-     "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
-     "published": "2026-12-16T22:01:39Z"
-    }
-   ]
-  },
-  {
    "id": "0e570f4b2e",
    "victim": "Hostelworld",
    "victim_key": "hostelworld",
@@ -376,44 +846,6 @@
      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
      "published": "2026-12-16T20:38:20Z"
-    }
-   ]
-  },
-  {
-   "id": "9aeecdebea",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Manufacturing & industry",
-   "country": "Germany",
-   "country_key": "Germany",
-   "city": null,
-   "lat": 51.13,
-   "lon": 10.29,
-   "precision": "country",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-16T17:00:55Z",
-   "last_seen": "2026-12-16T19:15:29Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-     "published": "2026-12-16T17:00:55Z"
-    },
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html",
-     "title": "Germany warns Android users of Keenadu malware infections through device pop-ups",
-     "published": "2026-12-16T19:15:29Z"
     }
    ]
   },
@@ -1612,38 +2044,6 @@
      "url": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/",
      "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
      "published": "2026-12-15T01:14:25Z"
-    }
-   ]
-  },
-  {
-   "id": "a3119d4d34",
-   "victim": "AI-Powered Hackers",
-   "victim_key": "aipowered hackers",
-   "sector": "Government & defence",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-14T17:35:28Z",
-   "last_seen": "2026-12-14T17:35:28Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/",
-     "title": "AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw",
-     "published": "2026-12-14T17:35:28Z"
     }
    ]
   },

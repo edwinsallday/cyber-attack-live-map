@@ -1,4 +1,7 @@
 {
+ "abbott": {
+  "checked": "2026-12-17"
+ },
  "access dental management": {
   "checked": "2026-11-18"
  },
@@ -56,6 +59,13 @@
   "description": "bitcoin exchange based in South Korea",
   "country": "South Korea",
   "checked": "2026-11-26"
+ },
+ "booking.com": {
+  "qid": "Q4035313",
+  "label": "booking.com",
+  "description": "website and mobile apps for booking accommodation",
+  "country": "United Kingdom",
+  "checked": "2026-12-17"
  },
  "boston scientific": {
   "qid": "Q894585",
@@ -377,6 +387,9 @@
   "country": "Israel",
   "checked": "2026-11-24"
  },
+ "redis development systems": {
+  "checked": "2026-12-17"
+ },
  "revolut": {
   "qid": "Q22908307",
   "label": "Revolut",
@@ -459,6 +472,9 @@
   "checked": "2026-12-15"
  },
  "us justice department": {
+  "checked": "2026-12-17"
+ },
+ "us justice department reportedly": {
   "checked": "2026-12-17"
  },
  "us treasury": {
