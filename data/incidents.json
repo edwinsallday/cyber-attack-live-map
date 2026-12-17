@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:16:52Z",
+ "updated": "2026-12-17T08:48:44Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -26,11 +26,79 @@
   "CSIS"
  ],
  "feed_errors": [
-  "Krebs on Security: robots.txt does not allow this feed",
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119",
   "Inside Higher Ed: undefined entity: line 175, column 142"
  ],
  "incidents": [
+  {
+   "id": "13cb8a387c",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T08:01:26Z",
+   "last_seen": "2026-12-17T08:01:26Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+     "published": "2026-12-17T08:01:26Z"
+    }
+   ]
+  },
+  {
+   "id": "d0b6930b62",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T12:54:08Z",
+   "last_seen": "2026-12-17T03:04:29Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+     "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+     "published": "2026-12-16T12:54:08Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/redis-github-accounts-compromised/",
+     "title": "Hackers Compromise Two Redis GitHub Accounts to Target CI/CD Secrets Across Nine Repositories",
+     "published": "2026-12-17T03:04:29Z"
+    }
+   ]
+  },
   {
    "id": "25817a02b5",
    "victim": "US Justice Department",
@@ -666,38 +734,6 @@
      "url": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
      "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
      "published": "2026-12-16T13:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "d0b6930b62",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "supply_chain",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-16T12:54:08Z",
-   "last_seen": "2026-12-16T12:54:08Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-     "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-     "published": "2026-12-16T12:54:08Z"
     }
    ]
   },
