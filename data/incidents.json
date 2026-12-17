@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:31:05Z",
+ "updated": "2026-12-17T23:51:20Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -26,9 +26,92 @@
   "CSIS"
  ],
  "feed_errors": [
+  "Krebs on Security: robots.txt does not allow this feed",
   "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
  ],
  "incidents": [
+  {
+   "id": "8d05e35d6b",
+   "victim": "Abbott",
+   "victim_key": "abbott",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "14.5 Million People",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T10:54:33Z",
+   "last_seen": "2026-12-17T22:35:32Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+     "published": "2026-12-17T10:54:33Z"
+    },
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+     "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+     "published": "2026-12-17T22:35:32Z"
+    }
+   ]
+  },
+  {
+   "id": "5dc6fe3886",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T22:01:39Z",
+   "last_seen": "2026-12-17T21:58:19Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
+     "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
+     "published": "2026-12-16T22:01:39Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+     "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+     "published": "2026-12-17T12:34:51Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/news/justice-department-confirms-cyberattack-amid-nemesiis-exploit-wave",
+     "title": "Justice Department confirms cyberattack amid NemesIIS exploit wave",
+     "published": "2026-12-17T21:58:19Z"
+    }
+   ]
+  },
   {
    "id": "2dd4c3192c",
    "victim": "Redis",
@@ -600,76 +683,6 @@
      "url": "https://cybersecuritynews.com/ai-enabled-oktos-backdoor/",
      "title": "Hackers Deploy AI-Enabled Oktos Backdoor on Over 60 Compromised Websites",
      "published": "2026-12-17T12:47:58Z"
-    }
-   ]
-  },
-  {
-   "id": "5dc6fe3886",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-16T22:01:39Z",
-   "last_seen": "2026-12-17T12:34:51Z",
-   "sources": [
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
-     "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
-     "published": "2026-12-16T22:01:39Z"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-     "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-     "published": "2026-12-17T12:34:51Z"
-    }
-   ]
-  },
-  {
-   "id": "8d05e35d6b",
-   "victim": "Abbott",
-   "victim_key": "abbott",
-   "sector": null,
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "14.5 Million People",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-17T10:54:33Z",
-   "last_seen": "2026-12-17T10:54:33Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-     "published": "2026-12-17T10:54:33Z"
     }
    ]
   },

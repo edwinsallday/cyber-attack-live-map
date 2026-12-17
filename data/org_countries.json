@@ -263,6 +263,13 @@
  "it": {
   "checked": "2026-11-24"
  },
+ "justice department": {
+  "qid": "Q12734436",
+  "label": "Logofeția Dreptății",
+  "description": "historic ministry of the Danubian Principalities",
+  "country": "Principality of Wallachia",
+  "checked": "2026-12-17"
+ },
  "laliga": {
   "qid": "Q4453842",
   "label": "Liga Nacional de Fútbol Profesional",
