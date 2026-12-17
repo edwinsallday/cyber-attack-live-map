@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:40:07Z",
+ "updated": "2026-12-17T02:16:52Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -26,9 +26,139 @@
   "CSIS"
  ],
  "feed_errors": [
-  "Inside Higher Ed: undefined entity: line 153, column 142"
+  "Krebs on Security: robots.txt does not allow this feed",
+  "Cybersecurity News: not well-formed (invalid token): line 1, column 119",
+  "Inside Higher Ed: undefined entity: line 175, column 142"
  ],
  "incidents": [
+  {
+   "id": "25817a02b5",
+   "victim": "US Justice Department",
+   "victim_key": "us justice department",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T01:34:34Z",
+   "last_seen": "2026-12-17T01:34:34Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+     "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+     "published": "2026-12-17T01:34:34Z"
+    }
+   ]
+  },
+  {
+   "id": "47bd769b29",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T22:54:34Z",
+   "last_seen": "2026-12-16T22:54:34Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
+     "title": "Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs",
+     "published": "2026-12-16T22:54:34Z"
+    }
+   ]
+  },
+  {
+   "id": "fe64bcefc2",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T22:32:21Z",
+   "last_seen": "2026-12-16T22:32:21Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+     "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+     "published": "2026-12-16T22:32:21Z"
+    }
+   ]
+  },
+  {
+   "id": "5dc6fe3886",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T22:01:39Z",
+   "last_seen": "2026-12-16T22:01:39Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
+     "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
+     "published": "2026-12-16T22:01:39Z"
+    }
+   ]
+  },
   {
    "id": "0e570f4b2e",
    "victim": "Hostelworld",
