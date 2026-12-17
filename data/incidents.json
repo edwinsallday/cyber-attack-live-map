@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:45:13Z",
+ "updated": "2026-12-17T20:31:05Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,8 +25,220 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
+ ],
  "incidents": [
+  {
+   "id": "2dd4c3192c",
+   "victim": "Redis",
+   "victim_key": "redis",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T19:24:00Z",
+   "last_seen": "2026-12-17T19:24:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+     "title": "Redis suffers security breach exposing customer database backups",
+     "published": "2026-12-17T19:24:00Z"
+    }
+   ]
+  },
+  {
+   "id": "1fb003b9e7",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "Canada",
+   "country_key": "Canada",
+   "city": null,
+   "lat": 57.75,
+   "lon": -101.57,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T17:45:00Z",
+   "last_seen": "2026-12-17T17:45:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/canada-alberta-cyberattack-data",
+     "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+     "published": "2026-12-17T17:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": "d0b6930b62",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T12:54:08Z",
+   "last_seen": "2026-12-17T17:40:51Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+     "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+     "published": "2026-12-16T12:54:08Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/redis-github-accounts-compromised/",
+     "title": "Hackers Compromise Two Redis GitHub Accounts to Target CI/CD Secrets Across Nine Repositories",
+     "published": "2026-12-17T03:04:29Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/redis-reports-security-breach-involving-github-repositories-and-backup-data",
+     "title": "Redis reports security breach involving GitHub repositories and backup data",
+     "published": "2026-12-17T17:40:51Z"
+    }
+   ]
+  },
+  {
+   "id": "0e570f4b2e",
+   "victim": "Hostelworld",
+   "victim_key": "hostelworld",
+   "sector": "Travel & hospitality",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-16T21:37:40Z",
+   "last_seen": "2026-12-17T17:11:30Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+     "title": "Hostelworld data breach exposes guest bookings, contact details",
+     "published": "2026-12-16T21:37:40Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/hostelworld-confirms-data-breach-exposing-guest-booking-information",
+     "title": "Hostelworld confirms data breach exposing guest booking information",
+     "published": "2026-12-17T17:11:30Z"
+    }
+   ]
+  },
+  {
+   "id": "04718b78b3",
+   "victim": "Omega",
+   "victim_key": "omega",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T17:11:21Z",
+   "last_seen": "2026-12-17T17:11:21Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/omega-discloses-data-breach-involving-third-party-component",
+     "title": "Omega discloses data breach involving third-party component",
+     "published": "2026-12-17T17:11:21Z"
+    }
+   ]
+  },
+  {
+   "id": "74974631f6",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T16:44:00Z",
+   "last_seen": "2026-12-17T16:44:00Z",
+   "sources": [
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/",
+     "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
+     "published": "2026-12-17T16:44:00Z"
+    }
+   ]
+  },
   {
    "id": "1ed2567a27",
    "victim": "Poland’s Energy Sector Faces Another",
@@ -564,44 +776,6 @@
    ]
   },
   {
-   "id": "d0b6930b62",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "supply_chain",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-16T12:54:08Z",
-   "last_seen": "2026-12-17T03:04:29Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-     "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-     "published": "2026-12-16T12:54:08Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/redis-github-accounts-compromised/",
-     "title": "Hackers Compromise Two Redis GitHub Accounts to Target CI/CD Secrets Across Nine Repositories",
-     "published": "2026-12-17T03:04:29Z"
-    }
-   ]
-  },
-  {
    "id": "25817a02b5",
    "victim": "US Justice Department",
    "victim_key": "us justice department",
@@ -694,38 +868,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
      "published": "2026-12-16T22:32:21Z"
-    }
-   ]
-  },
-  {
-   "id": "0e570f4b2e",
-   "victim": "Hostelworld",
-   "victim_key": "hostelworld",
-   "sector": "Travel & hospitality",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-16T21:37:40Z",
-   "last_seen": "2026-12-16T21:37:40Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-     "title": "Hostelworld data breach exposes guest bookings, contact details",
-     "published": "2026-12-16T21:37:40Z"
     }
    ]
   },

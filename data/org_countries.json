@@ -332,6 +332,9 @@
   "country": "United States",
   "checked": "2026-11-19"
  },
+ "omega": {
+  "checked": "2026-12-17"
+ },
  "optimizely": {
   "qid": "Q17073302",
   "label": "Optimizely",
@@ -386,6 +389,9 @@
   "description": "Israeli cybersecurity company",
   "country": "Israel",
   "checked": "2026-11-24"
+ },
+ "redis": {
+  "checked": "2026-12-17"
  },
  "redis development systems": {
   "checked": "2026-12-17"
