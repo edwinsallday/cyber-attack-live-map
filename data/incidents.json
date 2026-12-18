@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:51:20Z",
+ "updated": "2026-12-18T05:06:29Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,11 +25,40 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Krebs on Security: robots.txt does not allow this feed",
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "2dc7aa6bb1",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T04:40:41Z",
+   "last_seen": "2026-12-18T04:40:41Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/1password-breach/",
+     "title": "1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details",
+     "published": "2026-12-18T04:40:41Z"
+    }
+   ]
+  },
   {
    "id": "8d05e35d6b",
    "victim": "Abbott",
@@ -319,6 +348,38 @@
      "url": "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/",
      "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
      "published": "2026-12-17T16:44:00Z"
+    }
+   ]
+  },
+  {
+   "id": "f5677f8d84",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "espionage",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T16:33:24Z",
+   "last_seen": "2026-12-17T16:33:24Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/hackers-for-hire/",
+     "title": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
+     "published": "2026-12-17T16:33:24Z"
     }
    ]
   },
