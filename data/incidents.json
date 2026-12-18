@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:54:38Z",
+ "updated": "2026-12-18T21:04:40Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,7 +25,9 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
+ ],
  "incidents": [
   {
    "id": "0bd16353b5",
@@ -49,13 +51,115 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-18T16:32:50Z",
-   "last_seen": "2026-12-18T16:32:50Z",
+   "last_seen": "2026-12-18T20:12:09Z",
    "sources": [
     {
      "name": "SC Media",
      "url": "https://www.scworld.com/brief/polish-energy-giant-orlen-hit-by-cyberattack",
      "title": "Polish energy giant Orlen hit by cyberattack",
      "published": "2026-12-18T16:32:50Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+     "published": "2026-12-18T20:12:09Z"
+    }
+   ]
+  },
+  {
+   "id": "c91cade684",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T18:29:38Z",
+   "last_seen": "2026-12-18T18:29:38Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/resource/help-ive-been-hacked-when-to-call-a-ransomware-negotiator",
+     "title": "Help, I've been hacked! When to call a ransomware negotiator",
+     "published": "2026-12-18T18:29:38Z"
+    }
+   ]
+  },
+  {
+   "id": "f800118080",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T17:10:50Z",
+   "last_seen": "2026-12-18T17:10:50Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/british-shoppers-report-missing-funds-following-gift-card-cyberattacks",
+     "title": "British shoppers report missing funds following gift card cyberattacks",
+     "published": "2026-12-18T17:10:50Z"
+    }
+   ]
+  },
+  {
+   "id": "3b332eeda1",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T17:08:20Z",
+   "last_seen": "2026-12-18T17:08:20Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/liverpool-fc-and-wimbledon-among-entities-impacted-by-yotpo-data-breach",
+     "title": "Liverpool FC and Wimbledon among entities impacted by Yotpo data breach",
+     "published": "2026-12-18T17:08:20Z"
     }
    ]
   },
