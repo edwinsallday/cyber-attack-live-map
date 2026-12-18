@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:14:11Z",
+ "updated": "2026-12-18T16:54:38Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -28,6 +28,216 @@
  "feed_errors": [],
  "incidents": [
   {
+   "id": "0bd16353b5",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Energy & utilities",
+   "country": "Poland",
+   "country_key": "Poland",
+   "city": null,
+   "lat": 52.15,
+   "lon": 19.31,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T16:32:50Z",
+   "last_seen": "2026-12-18T16:32:50Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/polish-energy-giant-orlen-hit-by-cyberattack",
+     "title": "Polish energy giant Orlen hit by cyberattack",
+     "published": "2026-12-18T16:32:50Z"
+    }
+   ]
+  },
+  {
+   "id": "63cbc29cb5",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Travel & hospitality",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T16:30:35Z",
+   "last_seen": "2026-12-18T16:30:35Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/booking-com-reports-data-breach-at-third-party-identity-verification-provider",
+     "title": "Booking.com reports data breach at third-party identity verification provider",
+     "published": "2026-12-18T16:30:35Z"
+    }
+   ]
+  },
+  {
+   "id": "92642746f4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "8.5 million people",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T15:22:00Z",
+   "last_seen": "2026-12-18T15:22:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+     "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+     "published": "2026-12-18T15:22:00Z"
+    }
+   ]
+  },
+  {
+   "id": "cd999295a3",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Energy & utilities",
+   "country": "Poland",
+   "country_key": "Poland",
+   "city": null,
+   "lat": 52.15,
+   "lon": 19.31,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T15:21:00Z",
+   "last_seen": "2026-12-18T15:21:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+     "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+     "published": "2026-12-18T15:21:00Z"
+    }
+   ]
+  },
+  {
+   "id": "2dc7aa6bb1",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T04:40:41Z",
+   "last_seen": "2026-12-18T14:31:09Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/1password-breach/",
+     "title": "1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details",
+     "published": "2026-12-18T04:40:41Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+     "published": "2026-12-18T06:04:58Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+     "title": "1Password links November security breach to fake job interview",
+     "published": "2026-12-18T08:13:51Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+     "title": "Fake Job Interview Led to 1Password Data Breach",
+     "published": "2026-12-18T14:31:09Z"
+    }
+   ]
+  },
+  {
+   "id": "f7967b2685",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T14:26:44Z",
+   "last_seen": "2026-12-18T14:26:44Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",
+     "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
+     "published": "2026-12-18T14:26:44Z"
+    }
+   ]
+  },
+  {
    "id": "d859f29baa",
    "victim": "Deloitte",
    "victim_key": "deloitte",
@@ -49,7 +259,7 @@
    "summary": null,
    "confidence": "medium",
    "first_seen": "2026-12-12T03:42:18Z",
-   "last_seen": "2026-12-18T10:20:40Z",
+   "last_seen": "2026-12-18T14:01:53Z",
    "sources": [
     {
      "name": "Cybersecurity News",
@@ -86,6 +296,114 @@
      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
      "published": "2026-12-18T10:20:40Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
+     "title": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People",
+     "published": "2026-12-18T14:01:53Z"
+    }
+   ]
+  },
+  {
+   "id": "7b41a388b8",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "$180 million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-15T13:24:51Z",
+   "last_seen": "2026-12-18T13:12:18Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+     "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+     "published": "2026-12-15T13:24:51Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/",
+     "title": "Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit",
+     "published": "2026-12-18T13:12:18Z"
+    }
+   ]
+  },
+  {
+   "id": "c5f97bd2bd",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "phishing",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T12:52:08Z",
+   "last_seen": "2026-12-18T12:52:08Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/pointe-fisher/",
+     "title": "Pointe Fisher WhatsApp Scam Hijacks Accounts Through Fake Ballet Voting Pages",
+     "published": "2026-12-18T12:52:08Z"
+    }
+   ]
+  },
+  {
+   "id": "da5dc26b98",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T11:26:00Z",
+   "last_seen": "2026-12-18T11:26:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+     "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+     "published": "2026-12-18T11:26:00Z"
     }
    ]
   },
@@ -194,50 +512,6 @@
      "url": "https://cybersecuritynews.com/redis-development-systems-breached/",
      "title": "Redis Development Systems Breached, Exposing Internal Credentials and Customer Database Backups",
      "published": "2026-12-18T08:29:09Z"
-    }
-   ]
-  },
-  {
-   "id": "2dc7aa6bb1",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-18T04:40:41Z",
-   "last_seen": "2026-12-18T08:13:51Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/1password-breach/",
-     "title": "1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details",
-     "published": "2026-12-18T04:40:41Z"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-     "published": "2026-12-18T06:04:58Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-     "title": "1Password links November security breach to fake job interview",
-     "published": "2026-12-18T08:13:51Z"
     }
    ]
   },
@@ -562,6 +836,38 @@
      "url": "https://cybersecuritynews.com/hackers-for-hire/",
      "title": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
      "published": "2026-12-17T16:33:24Z"
+    }
+   ]
+  },
+  {
+   "id": "d8342b3d9e",
+   "victim": "Cisco",
+   "victim_key": "cisco",
+   "sector": null,
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "ddos",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-17T15:35:06Z",
+   "last_seen": "2026-12-17T15:35:06Z",
+   "sources": [
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/cisco-attackers-exploiting-max-severity-defect-firewalls/886169/",
+     "title": "Cisco confirms attackers are actively exploiting a max-severity defect in firewalls",
+     "published": "2026-12-17T15:35:06Z"
     }
    ]
   },
@@ -2048,38 +2354,6 @@
      "url": "https://www.scworld.com/brief/barnes-noble-warns-customers-of-data-breach-via-third-party-provider",
      "title": "Barnes & Noble warns customers of data breach via third-party provider",
      "published": "2026-12-15T13:36:28Z"
-    }
-   ]
-  },
-  {
-   "id": "7b41a388b8",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Retail & e-commerce",
-   "country": "Australia",
-   "country_key": "Australia",
-   "city": null,
-   "lat": -25.56,
-   "lon": 134.38,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-15T13:24:51Z",
-   "last_seen": "2026-12-15T13:24:51Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-     "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-     "published": "2026-12-15T13:24:51Z"
     }
    ]
   },
