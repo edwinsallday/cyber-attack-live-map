@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:06:29Z",
+ "updated": "2026-12-18T11:14:11Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -28,10 +28,180 @@
  "feed_errors": [],
  "incidents": [
   {
+   "id": "d859f29baa",
+   "victim": "Deloitte",
+   "victim_key": "deloitte",
+   "sector": "Legal & professional services",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "nearly 390,000 employees",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-12T03:42:18Z",
+   "last_seen": "2026-12-18T10:20:40Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+     "title": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
+     "published": "2026-12-12T03:42:18Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+     "title": "Deloitte discloses data breach affecting employee payroll info",
+     "published": "2026-12-14T10:40:07Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+     "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+     "published": "2026-12-14T12:06:52Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
+     "title": "Deloitte breach exposes employees’ bank account numbers, compensation details",
+     "published": "2026-12-14T14:12:04Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/deloitte-reports-data-breach-involving-employee-payroll-records",
+     "title": "Deloitte reports data breach involving employee payroll records",
+     "published": "2026-12-15T02:07:40Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+     "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+     "published": "2026-12-18T10:20:40Z"
+    }
+   ]
+  },
+  {
+   "id": "0b7242f0dd",
+   "victim": "Booking.com",
+   "victim_key": "bookingcom",
+   "sector": "Travel & hospitality",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": ", customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T14:01:04Z",
+   "last_seen": "2026-12-18T09:46:05Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
+     "title": "Booking.com Data Breach Exposes Travelers’ Passports and ID Card Details",
+     "published": "2026-12-17T14:01:04Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+     "title": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
+     "published": "2026-12-18T09:46:05Z"
+    }
+   ]
+  },
+  {
+   "id": "d95ad84a7d",
+   "victim": "Abbott Cancer Diagnostics",
+   "victim_key": "abbott cancer diagnostics",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "14.5 Million People",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T09:12:18Z",
+   "last_seen": "2026-12-18T09:12:18Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/abbott-cancer-diagnostics-breach/",
+     "title": "Abbott Cancer Diagnostics Breach Reportedly Affects 14.5 Million People",
+     "published": "2026-12-18T09:12:18Z"
+    }
+   ]
+  },
+  {
+   "id": "8b06de2473",
+   "victim": "Redis Development Systems",
+   "victim_key": "redis development systems",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T14:41:17Z",
+   "last_seen": "2026-12-18T08:29:09Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+     "title": "Redis Development Systems Hacked, Customer Data Exposed",
+     "published": "2026-12-17T14:41:17Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/redis-development-systems-breached/",
+     "title": "Redis Development Systems Breached, Exposing Internal Credentials and Customer Database Backups",
+     "published": "2026-12-18T08:29:09Z"
+    }
+   ]
+  },
+  {
    "id": "2dc7aa6bb1",
    "victim": null,
    "victim_key": "",
-   "sector": null,
+   "sector": "Technology",
    "country": null,
    "country_key": null,
    "city": null,
@@ -49,13 +219,25 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-18T04:40:41Z",
-   "last_seen": "2026-12-18T04:40:41Z",
+   "last_seen": "2026-12-18T08:13:51Z",
    "sources": [
     {
      "name": "Cybersecurity News",
      "url": "https://cybersecuritynews.com/1password-breach/",
      "title": "1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details",
      "published": "2026-12-18T04:40:41Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+     "published": "2026-12-18T06:04:58Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+     "title": "1Password links November security breach to fake job interview",
+     "published": "2026-12-18T08:13:51Z"
     }
    ]
   },
@@ -448,38 +630,6 @@
    ]
   },
   {
-   "id": "8b06de2473",
-   "victim": "Redis Development Systems",
-   "victim_key": "redis development systems",
-   "sector": null,
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "supply_chain",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-17T14:41:17Z",
-   "last_seen": "2026-12-17T14:41:17Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-     "title": "Redis Development Systems Hacked, Customer Data Exposed",
-     "published": "2026-12-17T14:41:17Z"
-    }
-   ]
-  },
-  {
    "id": "6bebadad41",
    "victim": null,
    "victim_key": "",
@@ -508,38 +658,6 @@
      "url": "https://cybersecuritynews.com/whitearmor-hackers/",
      "title": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
      "published": "2026-12-17T14:36:13Z"
-    }
-   ]
-  },
-  {
-   "id": "0b7242f0dd",
-   "victim": "Booking.com",
-   "victim_key": "bookingcom",
-   "sector": "Travel & hospitality",
-   "country": "United Kingdom",
-   "country_key": "United Kingdom",
-   "city": null,
-   "lat": 53.88,
-   "lon": -2.66,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-17T14:01:04Z",
-   "last_seen": "2026-12-17T14:01:04Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
-     "title": "Booking.com Data Breach Exposes Travelers’ Passports and ID Card Details",
-     "published": "2026-12-17T14:01:04Z"
     }
    ]
   },
@@ -2140,62 +2258,6 @@
      "url": "https://thecyberexpress.com/maryland-beacon-cybersecurity-incident/",
      "title": "Maryland Shuts Down Its Unemployment Portal After Cyber Incident",
      "published": "2026-12-15T05:20:37Z"
-    }
-   ]
-  },
-  {
-   "id": "d859f29baa",
-   "victim": "Deloitte",
-   "victim_key": "deloitte",
-   "sector": "Legal & professional services",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-12T03:42:18Z",
-   "last_seen": "2026-12-15T02:07:40Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
-     "title": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
-     "published": "2026-12-12T03:42:18Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-     "title": "Deloitte discloses data breach affecting employee payroll info",
-     "published": "2026-12-14T10:40:07Z"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
-     "title": "Deloitte Notifies US Employees of Payroll Data Breach",
-     "published": "2026-12-14T12:06:52Z"
-    },
-    {
-     "name": "Help Net Security",
-     "url": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
-     "title": "Deloitte breach exposes employees’ bank account numbers, compensation details",
-     "published": "2026-12-14T14:12:04Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/deloitte-reports-data-breach-involving-employee-payroll-records",
-     "title": "Deloitte reports data breach involving employee payroll records",
-     "published": "2026-12-15T02:07:40Z"
     }
    ]
   },
@@ -17956,38 +18018,6 @@
      "url": "https://www.infosecurity-magazine.com/news/children-data-stolen-password1/",
      "title": "Children’s Data Stolen After Ransomware Attack Compromises ‘Password1’ Account",
      "published": "2026-10-21T09:05:00Z"
-    }
-   ]
-  },
-  {
-   "id": "b759e1c499",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-19T10:30:00Z",
-   "last_seen": "2026-10-19T10:30:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/connectwise-shuts-off-cloud/",
-     "title": "ConnectWise Shuts Off Cloud Services After ‘Unauthorized Access’ to Microsoft 365 Tenants",
-     "published": "2026-10-19T10:30:00Z"
     }
    ]
   }
