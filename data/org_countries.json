@@ -276,6 +276,13 @@
   "country": "Principality of Wallachia",
   "checked": "2026-12-17"
  },
+ "konami": {
+  "qid": "Q45700",
+  "label": "Konami",
+  "description": "Japanese entertainment and video game company",
+  "country": "Japan",
+  "checked": "2026-12-19"
+ },
  "laliga": {
   "qid": "Q4453842",
   "label": "Liga Nacional de Fútbol Profesional",
@@ -357,6 +364,9 @@
  },
  "osaic wealth": {
   "checked": "2026-12-03"
+ },
+ "oxnard union": {
+  "checked": "2026-12-19"
  },
  "pacific blue cross": {
   "qid": "Q24965390",

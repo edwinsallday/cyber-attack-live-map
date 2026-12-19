@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:53:47Z",
+ "updated": "2026-12-19T16:56:11Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,21 +25,24 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Krebs on Security: robots.txt does not allow this feed",
+  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
+ ],
  "incidents": [
   {
-   "id": "ed5014fcc4",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Government & defence",
-   "country": "New Zealand",
-   "country_key": "New Zealand",
+   "id": "138fd12c72",
+   "victim": "Oxnard Union",
+   "victim_key": "oxnard union",
+   "sector": "Education",
+   "country": null,
+   "country_key": null,
    "city": null,
-   "lat": -43.99,
-   "lon": 170.51,
-   "precision": "country",
+   "lat": null,
+   "lon": null,
+   "precision": "none",
    "country_source": null,
-   "type": "other",
+   "type": "data_breach",
    "records": null,
    "actor": null,
    "attacker_country": null,
@@ -48,14 +51,46 @@
    "critical": false,
    "summary": null,
    "confidence": "low",
-   "first_seen": "2026-12-19T02:40:45Z",
-   "last_seen": "2026-12-19T02:40:45Z",
+   "first_seen": "2026-12-19T16:15:43Z",
+   "last_seen": "2026-12-19T16:15:43Z",
    "sources": [
     {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
-     "title": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
-     "published": "2026-12-19T02:40:45Z"
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
+     "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+     "published": "2026-12-19T16:15:43Z"
+    }
+   ]
+  },
+  {
+   "id": "dd53c142f6",
+   "victim": "Konami",
+   "victim_key": "konami",
+   "sector": "Retail & e-commerce",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": "2.24 million accounts",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-19T15:17:34Z",
+   "last_seen": "2026-12-19T15:17:34Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+     "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+     "published": "2026-12-19T15:17:34Z"
     }
    ]
   },
@@ -81,7 +116,7 @@
    "summary": null,
    "confidence": "medium",
    "first_seen": "2026-12-12T03:42:18Z",
-   "last_seen": "2026-12-19T01:49:25Z",
+   "last_seen": "2026-12-19T13:11:13Z",
    "sources": [
     {
      "name": "Cybersecurity News",
@@ -130,6 +165,44 @@
      "url": "https://www.scworld.com/brief/deloitte-discloses-data-breach-impacting-employee-payroll-records",
      "title": "Deloitte discloses data breach impacting employee payroll records",
      "published": "2026-12-19T01:49:25Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
+     "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+     "published": "2026-12-19T13:11:13Z"
+    }
+   ]
+  },
+  {
+   "id": "ed5014fcc4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "New Zealand",
+   "country_key": "New Zealand",
+   "city": null,
+   "lat": -43.99,
+   "lon": 170.51,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-19T02:40:45Z",
+   "last_seen": "2026-12-19T02:40:45Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
+     "title": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
+     "published": "2026-12-19T02:40:45Z"
     }
    ]
   },
