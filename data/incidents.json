@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:04:40Z",
+ "updated": "2026-12-19T00:23:30Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,72 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "f2bf7c7ca8",
+   "victim": "Quest Diagnostics",
+   "victim_key": "quest diagnostics",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": "2.45 million patients",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T22:41:27Z",
+   "last_seen": "2026-12-18T22:41:27Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+     "published": "2026-12-18T22:41:27Z"
+    }
+   ]
+  },
+  {
+   "id": "f9275b8008",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T22:40:03Z",
+   "last_seen": "2026-12-18T22:40:03Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/news/cyberattacks-on-major-insurers-highlight-growing-ai-threats",
+     "title": "Cyberattacks on major insurers highlight growing AI threats",
+     "published": "2026-12-18T22:40:03Z"
+    }
+   ]
+  },
   {
    "id": "0bd16353b5",
    "victim": null,

@@ -393,6 +393,13 @@
  "proliance surgeons": {
   "checked": "2026-12-03"
  },
+ "quest diagnostics": {
+  "qid": "Q7271456",
+  "label": "Quest Diagnostics",
+  "description": "medical research company",
+  "country": "United States",
+  "checked": "2026-12-19"
+ },
  "rackspace": {
   "checked": "2026-11-23"
  },
