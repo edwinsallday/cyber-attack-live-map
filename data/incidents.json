@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:23:30Z",
+ "updated": "2026-12-19T05:41:05Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,144 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "ed5014fcc4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "New Zealand",
+   "country_key": "New Zealand",
+   "city": null,
+   "lat": -43.99,
+   "lon": 170.51,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-19T02:40:45Z",
+   "last_seen": "2026-12-19T02:40:45Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
+     "title": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
+     "published": "2026-12-19T02:40:45Z"
+    }
+   ]
+  },
+  {
+   "id": "d859f29baa",
+   "victim": "Deloitte",
+   "victim_key": "deloitte",
+   "sector": "Legal & professional services",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "nearly 390,000 employees",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-12T03:42:18Z",
+   "last_seen": "2026-12-19T01:49:25Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+     "title": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
+     "published": "2026-12-12T03:42:18Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+     "title": "Deloitte discloses data breach affecting employee payroll info",
+     "published": "2026-12-14T10:40:07Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+     "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+     "published": "2026-12-14T12:06:52Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
+     "title": "Deloitte breach exposes employees’ bank account numbers, compensation details",
+     "published": "2026-12-14T14:12:04Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/deloitte-reports-data-breach-involving-employee-payroll-records",
+     "title": "Deloitte reports data breach involving employee payroll records",
+     "published": "2026-12-15T02:07:40Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+     "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+     "published": "2026-12-18T10:20:40Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
+     "title": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People",
+     "published": "2026-12-18T14:01:53Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/deloitte-discloses-data-breach-impacting-employee-payroll-records",
+     "title": "Deloitte discloses data breach impacting employee payroll records",
+     "published": "2026-12-19T01:49:25Z"
+    }
+   ]
+  },
+  {
+   "id": "1a15d66892",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-19T01:45:25Z",
+   "last_seen": "2026-12-19T01:45:25Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/advancedmd-experiences-widespread-system-outage-amid-rising-cyberattacks",
+     "title": "AdvancedMD experiences widespread system outage amid rising cyberattacks",
+     "published": "2026-12-19T01:45:25Z"
+    }
+   ]
+  },
   {
    "id": "f2bf7c7ca8",
    "victim": "Quest Diagnostics",
@@ -400,74 +538,6 @@
      "url": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",
      "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
      "published": "2026-12-18T14:26:44Z"
-    }
-   ]
-  },
-  {
-   "id": "d859f29baa",
-   "victim": "Deloitte",
-   "victim_key": "deloitte",
-   "sector": "Legal & professional services",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "nearly 390,000 employees",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-12T03:42:18Z",
-   "last_seen": "2026-12-18T14:01:53Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
-     "title": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
-     "published": "2026-12-12T03:42:18Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-     "title": "Deloitte discloses data breach affecting employee payroll info",
-     "published": "2026-12-14T10:40:07Z"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
-     "title": "Deloitte Notifies US Employees of Payroll Data Breach",
-     "published": "2026-12-14T12:06:52Z"
-    },
-    {
-     "name": "Help Net Security",
-     "url": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
-     "title": "Deloitte breach exposes employees’ bank account numbers, compensation details",
-     "published": "2026-12-14T14:12:04Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/deloitte-reports-data-breach-involving-employee-payroll-records",
-     "title": "Deloitte reports data breach involving employee payroll records",
-     "published": "2026-12-15T02:07:40Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-     "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-     "published": "2026-12-18T10:20:40Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
-     "title": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People",
-     "published": "2026-12-18T14:01:53Z"
     }
    ]
   },
