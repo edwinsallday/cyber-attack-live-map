@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:56:11Z",
+ "updated": "2026-12-19T20:12:48Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,7 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Krebs on Security: robots.txt does not allow this feed",
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
- ],
+ "feed_errors": [],
  "incidents": [
   {
    "id": "138fd12c72",
