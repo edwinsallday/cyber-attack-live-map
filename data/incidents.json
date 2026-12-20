@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:27:20Z",
+ "updated": "2026-12-20T02:19:11Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,38 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "39d76c4d1a",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "$1.1 Million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-20T01:39:54Z",
+   "last_seen": "2026-12-20T01:39:54Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+     "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+     "published": "2026-12-20T01:39:54Z"
+    }
+   ]
+  },
   {
    "id": "138fd12c72",
    "victim": "Oxnard Union",
