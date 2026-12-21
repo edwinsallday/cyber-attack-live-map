@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:58:28Z",
+ "updated": "2026-12-21T08:45:37Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,8 +25,170 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "SC Media: HTTP 500"
+ ],
  "incidents": [
+  {
+   "id": "2bf8e3b809",
+   "victim": "Native Instruments",
+   "victim_key": "native instruments",
+   "sector": null,
+   "country": "Germany",
+   "country_key": "Germany",
+   "city": null,
+   "lat": 51.13,
+   "lon": 10.29,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T08:28:26Z",
+   "last_seen": "2026-12-21T08:28:26Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+     "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+     "published": "2026-12-21T08:28:26Z"
+    }
+   ]
+  },
+  {
+   "id": "3a7c028808",
+   "victim": "Samba",
+   "victim_key": "samba",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T08:17:22Z",
+   "last_seen": "2026-12-21T08:17:22Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+     "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+     "published": "2026-12-21T08:17:22Z"
+    }
+   ]
+  },
+  {
+   "id": "f22b26f961",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Crypto & digital assets",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "financial_theft",
+   "records": "$6.3 Billion",
+   "actor": "UNC4899",
+   "attacker_country": "North Korea",
+   "attacker_lat": 40.14,
+   "attacker_lon": 127.16,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T07:27:23Z",
+   "last_seen": "2026-12-21T07:27:23Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+     "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+     "published": "2026-12-21T07:27:23Z"
+    }
+   ]
+  },
+  {
+   "id": "71f0fbd7bb",
+   "victim": "Rolex Australia",
+   "victim_key": "rolex australia",
+   "sector": "Transport & logistics",
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "phishing",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-21T04:15:02Z",
+   "last_seen": "2026-12-21T04:15:02Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/rolex-australia-data-breach/",
+     "title": "Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks",
+     "published": "2026-12-21T04:15:02Z"
+    }
+   ]
+  },
+  {
+   "id": "7fa0a097fa",
+   "victim": "Eurostar",
+   "victim_key": "eurostar",
+   "sector": "Transport & logistics",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T02:46:45Z",
+   "last_seen": "2026-12-21T02:46:45Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/eurostar-hacked/",
+     "title": "Eurostar Hacked: Customer’s Personal Data Exposed in Cyber Attack",
+     "published": "2026-12-21T02:46:45Z"
+    }
+   ]
+  },
   {
    "id": "8abba7cb82",
    "victim": null,

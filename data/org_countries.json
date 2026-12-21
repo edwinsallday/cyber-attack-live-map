@@ -173,6 +173,13 @@
  "european commission uncovers": {
   "checked": "2026-11-24"
  },
+ "eurostar": {
+  "qid": "Q156013",
+  "label": "Eurostar",
+  "description": "Train company operating high-speed passenger services through the Channel Tunnel from England to France, Belgium, the Netherlands, and Germany.",
+  "country": "United Kingdom",
+  "checked": "2026-12-21"
+ },
  "eve online": {
   "checked": "2026-12-13"
  },
@@ -322,6 +329,13 @@
  "msi": {
   "checked": "2026-12-10"
  },
+ "native instruments": {
+  "qid": "Q652569",
+  "label": "Native Instruments",
+  "description": "German software company",
+  "country": "Germany",
+  "checked": "2026-12-21"
+ },
  "nestle": {
   "checked": "2026-12-08"
  },
@@ -445,6 +459,9 @@
   "description": "low-cost airline of Ireland",
   "country": "Ireland",
   "checked": "2026-12-12"
+ },
+ "samba": {
+  "checked": "2026-12-21"
  },
  "sat administrator college board": {
   "checked": "2026-12-01"
