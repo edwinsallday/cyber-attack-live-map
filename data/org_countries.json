@@ -336,6 +336,9 @@
   "country": "Germany",
   "checked": "2026-12-21"
  },
+ "nearly": {
+  "checked": "2026-12-21"
+ },
  "nestle": {
   "checked": "2026-12-08"
  },
@@ -439,6 +442,9 @@
  },
  "redis development systems": {
   "checked": "2026-12-17"
+ },
+ "review partner": {
+  "checked": "2026-12-21"
  },
  "revolut": {
   "qid": "Q22908307",

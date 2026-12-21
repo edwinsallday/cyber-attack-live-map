@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:45:37Z",
+ "updated": "2026-12-21T18:51:25Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,546 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "SC Media: HTTP 500"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "95a1bbfcfc",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T17:06:00Z",
+   "last_seen": "2026-12-21T17:06:00Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/",
+     "title": "Ivanti Suspends Cloud IT Service Management After Security Incident",
+     "published": "2026-12-21T17:06:00Z"
+    }
+   ]
+  },
+  {
+   "id": "b91f911b5f",
+   "victim": "Review Partner",
+   "victim_key": "review partner",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T16:41:48Z",
+   "last_seen": "2026-12-21T16:41:48Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/ikea-customer-data-breach/",
+     "title": "IKEA Data Breach Exposes Customers’ Names and Emails in Hack of Review Partner",
+     "published": "2026-12-21T16:41:48Z"
+    }
+   ]
+  },
+  {
+   "id": "f2bf7c7ca8",
+   "victim": "Quest Diagnostics",
+   "victim_key": "quest diagnostics",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": "2.45 million patients",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T22:41:27Z",
+   "last_seen": "2026-12-21T16:15:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+     "published": "2026-12-18T22:41:27Z"
+    },
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/quest-diagnostics-october-2026-data-breach/",
+     "title": "Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident",
+     "published": "2026-12-21T13:15:42Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+     "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+     "published": "2026-12-21T13:45:35Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/quest-cyberattack-data-sec",
+     "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+     "published": "2026-12-21T16:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": "cee293d629",
+   "victim": "Coinbase",
+   "victim_key": "coinbase",
+   "sector": "Crypto & digital assets",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-21T15:26:55Z",
+   "last_seen": "2026-12-21T15:26:55Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+     "title": "Coinbase data breach exposes customer KYC verification information",
+     "published": "2026-12-21T15:26:55Z"
+    }
+   ]
+  },
+  {
+   "id": "1ae001e458",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "phishing",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T13:38:07Z",
+   "last_seen": "2026-12-21T13:38:07Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/compromised-website/",
+     "title": "Hackers Target iPhone and Windows Users Through Compromised Website Hosting Malicious Code",
+     "published": "2026-12-21T13:38:07Z"
+    }
+   ]
+  },
+  {
+   "id": "4607a28f0d",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Transport & logistics",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T13:15:00Z",
+   "last_seen": "2026-12-21T13:15:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+     "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+     "published": "2026-12-21T13:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": "2063cec95c",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "Switzerland",
+   "country_key": "Switzerland",
+   "city": null,
+   "lat": 46.79,
+   "lon": 8.12,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T13:07:07Z",
+   "last_seen": "2026-12-21T13:07:07Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/21/ch-hackers-posted-police-and-judges-data-stolen-from-a-swiss-cantons-staff-database/",
+     "title": "CH: Hackers posted police and judges’ data stolen from a Swiss canton’s staff database",
+     "published": "2026-12-21T13:07:07Z"
+    }
+   ]
+  },
+  {
+   "id": "39d76c4d1a",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "$1.1 Million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-20T01:39:54Z",
+   "last_seen": "2026-12-21T13:06:52Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+     "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+     "published": "2026-12-20T01:39:54Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/",
+     "title": "Attorney General James Secures $59 Million from AT&T for Failing to Protect Customers from Two Major Data Breaches",
+     "published": "2026-12-21T13:06:52Z"
+    }
+   ]
+  },
+  {
+   "id": "cd999295a3",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Energy & utilities",
+   "country": "Poland",
+   "country_key": "Poland",
+   "city": null,
+   "lat": 52.15,
+   "lon": 19.31,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T15:21:00Z",
+   "last_seen": "2026-12-21T12:59:31Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+     "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+     "published": "2026-12-18T15:21:00Z"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
+     "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
+     "published": "2026-12-21T12:59:31Z"
+    }
+   ]
+  },
+  {
+   "id": "407d6a8f7e",
+   "victim": "Nestlé",
+   "victim_key": "nestl",
+   "sector": "Crypto & digital assets",
+   "country": "Switzerland",
+   "country_key": "Switzerland",
+   "city": null,
+   "lat": 46.79,
+   "lon": 8.12,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "ransomware",
+   "records": "$80 Million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-08T02:37:24Z",
+   "last_seen": "2026-12-21T12:56:24Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
+     "title": "Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom",
+     "published": "2026-12-08T02:37:24Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+     "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+     "published": "2026-12-08T16:41:24Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html",
+     "title": "Two hacking groups claim to have stolen nearly one million Nestlé records",
+     "published": "2026-12-08T18:26:34Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/nestle-investigates-cybersecurity-incident-following-data-theft-claims",
+     "title": "Nestlé investigates cybersecurity incident following data theft claims",
+     "published": "2026-12-09T01:39:07Z"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
+     "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
+     "published": "2026-12-10T10:51:00Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+     "title": "Nestlé confirms cyberattack impacting customer, partner data",
+     "published": "2026-12-10T14:04:41Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+     "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+     "published": "2026-12-10T14:21:00Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/nestle-data-breach/",
+     "title": "Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records",
+     "published": "2026-12-10T14:51:16Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205204/data-breach/nestle-confirms-data-breach-after-two-hacking-groups-claim-to-have-stolen-nearly-one-million-records.html",
+     "title": "Nestlé confirms data breach after two hacking groups claim to have stolen nearly one million records",
+     "published": "2026-12-10T21:30:07Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+     "title": "Nestlé data breach exposed information of 1 million accounts",
+     "published": "2026-12-21T12:56:24Z"
+    }
+   ]
+  },
+  {
+   "id": "3be4202b51",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Transport & logistics",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T11:38:02Z",
+   "last_seen": "2026-12-21T11:38:02Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+     "title": "European railway operator Eurostar discloses data breach",
+     "published": "2026-12-21T11:38:02Z"
+    }
+   ]
+  },
+  {
+   "id": "92642746f4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "8.5 million people",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T15:22:00Z",
+   "last_seen": "2026-12-21T10:40:10Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+     "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+     "published": "2026-12-18T15:22:00Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+     "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+     "published": "2026-12-21T10:40:10Z"
+    }
+   ]
+  },
+  {
+   "id": "88d94b66b7",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T10:10:00Z",
+   "last_seen": "2026-12-21T10:10:00Z",
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/",
+     "title": "Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records",
+     "published": "2026-12-21T10:10:00Z"
+    }
+   ]
+  },
+  {
+   "id": "87a8c49ee2",
+   "victim": "Nearly",
+   "victim_key": "nearly",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "Nearly 4.4 Million People",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T09:50:31Z",
+   "last_seen": "2026-12-21T09:50:31Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+     "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+     "published": "2026-12-21T09:50:31Z"
+    }
+   ]
+  },
   {
    "id": "2bf8e3b809",
    "victim": "Native Instruments",
@@ -190,6 +726,38 @@
    ]
   },
   {
+   "id": "ac86e4b6ba",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T02:38:04Z",
+   "last_seen": "2026-12-21T02:38:04Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/investor-martin-casado-downplays-risks-of-ai-powered-cyberattacks",
+     "title": "Investor Martin Casado downplays risks of AI-powered cyberattacks",
+     "published": "2026-12-21T02:38:04Z"
+    }
+   ]
+  },
+  {
    "id": "8abba7cb82",
    "victim": null,
    "victim_key": "",
@@ -218,38 +786,6 @@
      "url": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
      "title": "Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks",
      "published": "2026-12-20T07:30:11Z"
-    }
-   ]
-  },
-  {
-   "id": "39d76c4d1a",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Banking & finance",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "$1.1 Million",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-20T01:39:54Z",
-   "last_seen": "2026-12-20T01:39:54Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
-     "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
-     "published": "2026-12-20T01:39:54Z"
     }
    ]
   },
@@ -462,38 +998,6 @@
    ]
   },
   {
-   "id": "f2bf7c7ca8",
-   "victim": "Quest Diagnostics",
-   "victim_key": "quest diagnostics",
-   "sector": "Healthcare",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": "2.45 million patients",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-18T22:41:27Z",
-   "last_seen": "2026-12-18T22:41:27Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-     "published": "2026-12-18T22:41:27Z"
-    }
-   ]
-  },
-  {
    "id": "f9275b8008",
    "victim": null,
    "victim_key": "",
@@ -688,70 +1192,6 @@
      "url": "https://www.scworld.com/brief/booking-com-reports-data-breach-at-third-party-identity-verification-provider",
      "title": "Booking.com reports data breach at third-party identity verification provider",
      "published": "2026-12-18T16:30:35Z"
-    }
-   ]
-  },
-  {
-   "id": "92642746f4",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Government & defence",
-   "country": "United Kingdom",
-   "country_key": "United Kingdom",
-   "city": null,
-   "lat": 53.88,
-   "lon": -2.66,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "8.5 million people",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-18T15:22:00Z",
-   "last_seen": "2026-12-18T15:22:00Z",
-   "sources": [
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-     "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-     "published": "2026-12-18T15:22:00Z"
-    }
-   ]
-  },
-  {
-   "id": "cd999295a3",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Energy & utilities",
-   "country": "Poland",
-   "country_key": "Poland",
-   "city": null,
-   "lat": 52.15,
-   "lon": 19.31,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-18T15:21:00Z",
-   "last_seen": "2026-12-18T15:21:00Z",
-   "sources": [
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-     "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-     "published": "2026-12-18T15:21:00Z"
     }
    ]
   },
@@ -4708,86 +5148,6 @@
      "url": "https://www.scworld.com/brief/fbi-faces-congressional-scrutiny-over-major-data-breaches",
      "title": "FBI faces congressional scrutiny over major data breaches",
      "published": "2026-12-10T22:43:03Z"
-    }
-   ]
-  },
-  {
-   "id": "407d6a8f7e",
-   "victim": "Nestlé",
-   "victim_key": "nestl",
-   "sector": "Crypto & digital assets",
-   "country": "Switzerland",
-   "country_key": "Switzerland",
-   "city": null,
-   "lat": 46.79,
-   "lon": 8.12,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "ransomware",
-   "records": "$80 Million",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-08T02:37:24Z",
-   "last_seen": "2026-12-10T21:30:07Z",
-   "sources": [
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
-     "title": "Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom",
-     "published": "2026-12-08T02:37:24Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-     "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-     "published": "2026-12-08T16:41:24Z"
-    },
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html",
-     "title": "Two hacking groups claim to have stolen nearly one million Nestlé records",
-     "published": "2026-12-08T18:26:34Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/nestle-investigates-cybersecurity-incident-following-data-theft-claims",
-     "title": "Nestlé investigates cybersecurity incident following data theft claims",
-     "published": "2026-12-09T01:39:07Z"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
-     "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
-     "published": "2026-12-10T10:51:00Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-     "title": "Nestlé confirms cyberattack impacting customer, partner data",
-     "published": "2026-12-10T14:04:41Z"
-    },
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-     "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-     "published": "2026-12-10T14:21:00Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/nestle-data-breach/",
-     "title": "Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records",
-     "published": "2026-12-10T14:51:16Z"
-    },
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/205204/data-breach/nestle-confirms-data-breach-after-two-hacking-groups-claim-to-have-stolen-nearly-one-million-records.html",
-     "title": "Nestlé confirms data breach after two hacking groups claim to have stolen nearly one million records",
-     "published": "2026-12-10T21:30:07Z"
     }
    ]
   },
@@ -18728,38 +19088,6 @@
      "url": "https://thecyberexpress.com/japan-ai-cyberattack-simulations/",
      "title": "Japan AI Cyberattack Simulations Planned as PHP Flaws Disrupt Services",
      "published": "2026-10-23T07:19:36Z"
-    }
-   ]
-  },
-  {
-   "id": "87127edd32",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": "China",
-   "attacker_lat": 36.61,
-   "attacker_lon": 103.87,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-22T11:00:00Z",
-   "last_seen": "2026-10-22T11:00:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/microsoft-chinese-ai-connectwise/",
-     "title": "Microsoft: Chinese State Actor Used AI to Compromise ConnectWise Tenants",
-     "published": "2026-10-22T11:00:00Z"
     }
    ]
   }
