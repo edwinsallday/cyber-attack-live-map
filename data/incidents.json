@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:19:34Z",
+ "updated": "2026-12-22T07:54:58Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,46 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "dfc95b7439",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T18:53:31Z",
+   "last_seen": "2026-12-22T02:34:56Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+     "published": "2026-12-21T18:53:31Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
+     "title": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
+     "published": "2026-12-22T02:34:56Z"
+    }
+   ]
+  },
   {
    "id": "3b27e6fce4",
    "victim": "Yazio",
@@ -198,38 +234,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
      "published": "2026-12-21T19:02:59Z"
-    }
-   ]
-  },
-  {
-   "id": "dfc95b7439",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-21T18:53:31Z",
-   "last_seen": "2026-12-21T18:53:31Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-     "published": "2026-12-21T18:53:31Z"
     }
    ]
   },
@@ -19230,38 +19234,6 @@
      "url": "https://www.infosecurity-magazine.com/news/tokenspraying-attacks-target/",
      "title": "Widespread Token-Spraying Attacks Target Microsoft 365 Accounts For Email Compromise",
      "published": "2026-10-23T10:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "ef3b931943",
-   "victim": "Japan AI",
-   "victim_key": "japan ai",
-   "sector": "Technology",
-   "country": "Japan",
-   "country_key": "Japan",
-   "city": null,
-   "lat": 36.02,
-   "lon": 136.88,
-   "precision": "country",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-10-23T07:19:36Z",
-   "last_seen": "2026-10-23T07:19:36Z",
-   "sources": [
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/japan-ai-cyberattack-simulations/",
-     "title": "Japan AI Cyberattack Simulations Planned as PHP Flaws Disrupt Services",
-     "published": "2026-10-23T07:19:36Z"
     }
    ]
   }
