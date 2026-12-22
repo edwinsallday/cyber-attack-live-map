@@ -237,6 +237,13 @@
  "globetopper": {
   "checked": "2026-11-24"
  },
+ "guitar center": {
+  "qid": "Q3622794",
+  "label": "Guitar Center",
+  "description": "American music retailer chain",
+  "country": "United States",
+  "checked": "2026-12-22"
+ },
  "hashicorp": {
   "qid": "Q21463167",
   "label": "HashiCorp",
@@ -547,6 +554,9 @@
  },
  "vendor": {
   "checked": "2026-11-20"
+ },
+ "w3c": {
+  "checked": "2026-12-22"
  },
  "water plant": {
   "checked": "2026-11-28"

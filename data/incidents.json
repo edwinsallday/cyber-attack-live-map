@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:48:03Z",
+ "updated": "2026-12-22T21:24:15Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,8 +25,218 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
+ ],
  "incidents": [
+  {
+   "id": "3b27e6fce4",
+   "victim": "Yazio",
+   "victim_key": "yazio",
+   "sector": "Technology",
+   "country": "Germany",
+   "country_key": "Germany",
+   "city": null,
+   "lat": 51.13,
+   "lon": 10.29,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "26.5 million users",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T23:00:16Z",
+   "last_seen": "2026-12-22T20:33:51Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+     "title": "Yazio data breach exposes personal data of 26.5 million users",
+     "published": "2026-12-21T23:00:16Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
+     "title": "Yazio data breach exposes personal data of 26.5 million users",
+     "published": "2026-12-22T15:32:40Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/yazio-data-breach-exposes-information-of-26-million-users",
+     "title": "Yazio data breach exposes information of 26 million users",
+     "published": "2026-12-22T17:25:57Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
+     "title": "Yazio Data Breach Impacts 26.5 Million Users",
+     "published": "2026-12-22T20:33:51Z"
+    }
+   ]
+  },
+  {
+   "id": "dfc95b7439",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T18:53:31Z",
+   "last_seen": "2026-12-22T19:13:36Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+     "published": "2026-12-21T18:53:31Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
+     "title": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
+     "published": "2026-12-22T02:34:56Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+     "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+     "published": "2026-12-22T09:44:41Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+     "published": "2026-12-22T11:11:31Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/news/ivanti-suspends-itsm-help-desk-cloud-service-after-suspicious-activity",
+     "title": "Ivanti takes ITSM cloud offline following AI-assisted cyberattack",
+     "published": "2026-12-22T19:13:36Z"
+    }
+   ]
+  },
+  {
+   "id": "8f586e4934",
+   "victim": "Guitar Center",
+   "victim_key": "guitar center",
+   "sector": "Retail & e-commerce",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": "over 4 million customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T17:28:51Z",
+   "last_seen": "2026-12-22T18:51:00Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/guitar-center-discloses-data-breach-affecting-over-4-million-customers",
+     "title": "Guitar Center discloses data breach affecting over 4 million customers",
+     "published": "2026-12-22T17:28:51Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+     "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+     "published": "2026-12-22T18:51:00Z"
+    }
+   ]
+  },
+  {
+   "id": "b0131a4859",
+   "victim": "W3C",
+   "victim_key": "w3c",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T17:42:41Z",
+   "last_seen": "2026-12-22T17:42:41Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+     "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+     "published": "2026-12-22T17:42:41Z"
+    }
+   ]
+  },
+  {
+   "id": "3e9c6ee4d1",
+   "victim": "UK Labour Party",
+   "victim_key": "uk labour party",
+   "sector": "Media & entertainment",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-22T17:39:00Z",
+   "last_seen": "2026-12-22T17:39:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/uk-labor-party-data-breach",
+     "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+     "published": "2026-12-22T17:39:00Z"
+    }
+   ]
+  },
   {
    "id": "cd20216b17",
    "victim": "USPS",
@@ -49,7 +259,7 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-22T09:01:30Z",
-   "last_seen": "2026-12-22T15:36:47Z",
+   "last_seen": "2026-12-22T15:43:16Z",
    "sources": [
     {
      "name": "Cybersecurity News",
@@ -62,6 +272,12 @@
      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
      "published": "2026-12-22T15:36:47Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+     "title": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
+     "published": "2026-12-22T15:43:16Z"
     }
    ]
   },
@@ -94,44 +310,6 @@
      "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
      "title": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
      "published": "2026-12-22T15:32:48Z"
-    }
-   ]
-  },
-  {
-   "id": "3b27e6fce4",
-   "victim": "Yazio",
-   "victim_key": "yazio",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "26.5 million users",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-21T23:00:16Z",
-   "last_seen": "2026-12-22T15:32:40Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-     "title": "Yazio data breach exposes personal data of 26.5 million users",
-     "published": "2026-12-21T23:00:16Z"
-    },
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
-     "title": "Yazio data breach exposes personal data of 26.5 million users",
-     "published": "2026-12-22T15:32:40Z"
     }
    ]
   },
@@ -404,52 +582,46 @@
    ]
   },
   {
-   "id": "dfc95b7439",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
+   "id": "8d05e35d6b",
+   "victim": "Abbott",
+   "victim_key": "abbott",
+   "sector": "Healthcare",
    "country": "United States",
    "country_key": "United States of America",
    "city": null,
    "lat": 39.5,
    "lon": -99.06,
    "precision": "country",
-   "country_source": null,
+   "country_source": "source",
    "type": "data_breach",
-   "records": null,
-   "actor": null,
+   "records": "14.5 Million People",
+   "actor": "ShinyHunters",
    "attacker_country": null,
    "attacker_lat": null,
    "attacker_lon": null,
-   "critical": false,
+   "critical": true,
    "summary": null,
    "confidence": "low",
-   "first_seen": "2026-12-21T18:53:31Z",
-   "last_seen": "2026-12-22T11:11:31Z",
+   "first_seen": "2026-12-17T10:54:33Z",
+   "last_seen": "2026-12-22T11:00:00Z",
    "sources": [
     {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-     "published": "2026-12-21T18:53:31Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
-     "title": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
-     "published": "2026-12-22T02:34:56Z"
-    },
-    {
      "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-     "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-     "published": "2026-12-22T09:44:41Z"
+     "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+     "published": "2026-12-17T10:54:33Z"
     },
     {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-     "published": "2026-12-22T11:11:31Z"
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+     "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+     "published": "2026-12-17T22:35:32Z"
+    },
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/abbott-investigating-cyberattack-claims/",
+     "title": "Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach",
+     "published": "2026-12-22T11:00:00Z"
     }
    ]
   },
@@ -1980,44 +2152,6 @@
      "url": "https://cybersecuritynews.com/redis-development-systems-breached/",
      "title": "Redis Development Systems Breached, Exposing Internal Credentials and Customer Database Backups",
      "published": "2026-12-18T08:29:09Z"
-    }
-   ]
-  },
-  {
-   "id": "8d05e35d6b",
-   "victim": "Abbott",
-   "victim_key": "abbott",
-   "sector": "Healthcare",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "14.5 Million People",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-17T10:54:33Z",
-   "last_seen": "2026-12-17T22:35:32Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-     "published": "2026-12-17T10:54:33Z"
-    },
-    {
-     "name": "Dark Reading",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-     "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-     "published": "2026-12-17T22:35:32Z"
     }
    ]
   },
