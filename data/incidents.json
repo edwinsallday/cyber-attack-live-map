@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:54:58Z",
+ "updated": "2026-12-22T15:48:03Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -28,15 +28,53 @@
  "feed_errors": [],
  "incidents": [
   {
-   "id": "dfc95b7439",
+   "id": "cd20216b17",
+   "victim": "USPS",
+   "victim_key": "usps",
+   "sector": "Transport & logistics",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T09:01:30Z",
+   "last_seen": "2026-12-22T15:36:47Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/usps-cyberattack-data-breach/",
+     "title": "USPS Investigating Cyberattack After Hackers Claimed to Have Stolen Internal Databases",
+     "published": "2026-12-22T09:01:30Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+     "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+     "published": "2026-12-22T15:36:47Z"
+    }
+   ]
+  },
+  {
+   "id": "cc941b5564",
    "victim": null,
    "victim_key": "",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
+   "sector": "Government & defence",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
    "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
+   "lat": 53.88,
+   "lon": -2.66,
    "precision": "country",
    "country_source": null,
    "type": "data_breach",
@@ -48,20 +86,14 @@
    "critical": false,
    "summary": null,
    "confidence": "low",
-   "first_seen": "2026-12-21T18:53:31Z",
-   "last_seen": "2026-12-22T02:34:56Z",
+   "first_seen": "2026-12-22T15:32:48Z",
+   "last_seen": "2026-12-22T15:32:48Z",
    "sources": [
     {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-     "published": "2026-12-21T18:53:31Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
-     "title": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
-     "published": "2026-12-22T02:34:56Z"
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
+     "title": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
+     "published": "2026-12-22T15:32:48Z"
     }
    ]
   },
@@ -87,13 +119,337 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-21T23:00:16Z",
-   "last_seen": "2026-12-21T23:00:16Z",
+   "last_seen": "2026-12-22T15:32:40Z",
    "sources": [
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
      "title": "Yazio data breach exposes personal data of 26.5 million users",
      "published": "2026-12-21T23:00:16Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
+     "title": "Yazio data breach exposes personal data of 26.5 million users",
+     "published": "2026-12-22T15:32:40Z"
+    }
+   ]
+  },
+  {
+   "id": "e050070da7",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T15:32:12Z",
+   "last_seen": "2026-12-22T15:32:12Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+     "title": "AU: Queensland Health confirms data breach affecting nearly 29,000 individuals",
+     "published": "2026-12-22T15:32:12Z"
+    }
+   ]
+  },
+  {
+   "id": "e492fc310c",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T15:30:00Z",
+   "last_seen": "2026-12-22T15:30:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+     "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+     "published": "2026-12-22T15:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "dc3849c386",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T15:00:00Z",
+   "last_seen": "2026-12-22T15:00:00Z",
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/",
+     "title": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
+     "published": "2026-12-22T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "ed76901c7f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T13:48:11Z",
+   "last_seen": "2026-12-22T13:48:11Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+     "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+     "published": "2026-12-22T13:48:11Z"
+    }
+   ]
+  },
+  {
+   "id": "d9ba1ab2b7",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": "Australia",
+   "country_key": "Australia",
+   "city": null,
+   "lat": -25.56,
+   "lon": 134.38,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T13:33:46Z",
+   "last_seen": "2026-12-22T13:33:46Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+     "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+     "published": "2026-12-22T13:33:46Z"
+    }
+   ]
+  },
+  {
+   "id": "f8f3eb6190",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T13:13:23Z",
+   "last_seen": "2026-12-22T13:13:23Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/microsoft-and-ivanti-address-ai-assisted-cyberattack-campaign",
+     "title": "Microsoft and Ivanti address AI-assisted cyberattack campaign",
+     "published": "2026-12-22T13:13:23Z"
+    }
+   ]
+  },
+  {
+   "id": "fa2ba818e0",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T12:26:58Z",
+   "last_seen": "2026-12-22T12:26:58Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+     "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+     "published": "2026-12-22T12:26:58Z"
+    }
+   ]
+  },
+  {
+   "id": "92642746f4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "8.5 million people",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-18T15:22:00Z",
+   "last_seen": "2026-12-22T11:55:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+     "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+     "published": "2026-12-18T15:22:00Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+     "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+     "published": "2026-12-21T10:40:10Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+     "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+     "published": "2026-12-22T11:55:00Z"
+    }
+   ]
+  },
+  {
+   "id": "dfc95b7439",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T18:53:31Z",
+   "last_seen": "2026-12-22T11:11:31Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+     "published": "2026-12-21T18:53:31Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
+     "title": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
+     "published": "2026-12-22T02:34:56Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+     "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+     "published": "2026-12-22T09:44:41Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+     "published": "2026-12-22T11:11:31Z"
     }
    ]
   },
@@ -638,44 +994,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
      "title": "European railway operator Eurostar discloses data breach",
      "published": "2026-12-21T11:38:02Z"
-    }
-   ]
-  },
-  {
-   "id": "92642746f4",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Government & defence",
-   "country": "United Kingdom",
-   "country_key": "United Kingdom",
-   "city": null,
-   "lat": 53.88,
-   "lon": -2.66,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "8.5 million people",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-18T15:22:00Z",
-   "last_seen": "2026-12-21T10:40:10Z",
-   "sources": [
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-     "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-     "published": "2026-12-18T15:22:00Z"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-     "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-     "published": "2026-12-21T10:40:10Z"
     }
    ]
   },
@@ -19170,70 +19488,6 @@
      "url": "https://thecyberexpress.com/gmo-internet-japanese-companies/",
      "title": "GMO Internet Compensates Users as Cyberattacks Hit Japanese Companies",
      "published": "2026-10-26T10:36:24Z"
-    }
-   ]
-  },
-  {
-   "id": "b3389477b1",
-   "victim": "Capcom",
-   "victim_key": "capcom",
-   "sector": "Media & entertainment",
-   "country": "Japan",
-   "country_key": "Japan",
-   "city": null,
-   "lat": 36.02,
-   "lon": 136.88,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-23T11:45:00Z",
-   "last_seen": "2026-10-23T11:45:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/capcom-confirms-data-breach/",
-     "title": "Gaming Giant Capcom Confirms Data Breach Exposed Users’ Personal Information",
-     "published": "2026-10-23T11:45:00Z"
-    }
-   ]
-  },
-  {
-   "id": "3f86390cf9",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "phishing",
-   "records": "365 Accounts",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-23T10:30:00Z",
-   "last_seen": "2026-10-23T10:30:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/tokenspraying-attacks-target/",
-     "title": "Widespread Token-Spraying Attacks Target Microsoft 365 Accounts For Email Compromise",
-     "published": "2026-10-23T10:30:00Z"
     }
    ]
   }
