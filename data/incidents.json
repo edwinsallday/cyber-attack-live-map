@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:51:25Z",
+ "updated": "2026-12-22T01:19:34Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,8 +25,214 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
+ ],
  "incidents": [
+  {
+   "id": "3b27e6fce4",
+   "victim": "Yazio",
+   "victim_key": "yazio",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "26.5 million users",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T23:00:16Z",
+   "last_seen": "2026-12-21T23:00:16Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+     "title": "Yazio data breach exposes personal data of 26.5 million users",
+     "published": "2026-12-21T23:00:16Z"
+    }
+   ]
+  },
+  {
+   "id": "cee293d629",
+   "victim": "Coinbase",
+   "victim_key": "coinbase",
+   "sector": "Crypto & digital assets",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-21T15:26:55Z",
+   "last_seen": "2026-12-21T22:44:39Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+     "title": "Coinbase data breach exposes customer KYC verification information",
+     "published": "2026-12-21T15:26:55Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+     "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+     "published": "2026-12-21T15:26:55Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/coinbase-customer-data-exposed-in-third-party-identity-verification-breach",
+     "title": "Coinbase customer data exposed in third-party identity verification breach",
+     "published": "2026-12-21T22:44:39Z"
+    }
+   ]
+  },
+  {
+   "id": "2e9ec70cd2",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "France",
+   "country_key": "France",
+   "city": null,
+   "lat": 46.61,
+   "lon": 2.34,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T22:36:21Z",
+   "last_seen": "2026-12-21T22:36:21Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/french-investment-firm-ardian-reports-cybersecurity-breach",
+     "title": "French investment firm Ardian reports cybersecurity breach",
+     "published": "2026-12-21T22:36:21Z"
+    }
+   ]
+  },
+  {
+   "id": "0453a29bef",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T21:48:37Z",
+   "last_seen": "2026-12-21T21:48:37Z",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+     "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+     "published": "2026-12-21T21:48:37Z"
+    }
+   ]
+  },
+  {
+   "id": "58779bbaf7",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Manufacturing & industry",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T19:02:59Z",
+   "last_seen": "2026-12-21T19:02:59Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+     "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+     "published": "2026-12-21T19:02:59Z"
+    }
+   ]
+  },
+  {
+   "id": "dfc95b7439",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T18:53:31Z",
+   "last_seen": "2026-12-21T18:53:31Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+     "published": "2026-12-21T18:53:31Z"
+    }
+   ]
+  },
   {
    "id": "95a1bbfcfc",
    "victim": null,
@@ -138,38 +344,6 @@
      "url": "https://therecord.media/quest-cyberattack-data-sec",
      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
      "published": "2026-12-21T16:15:00Z"
-    }
-   ]
-  },
-  {
-   "id": "cee293d629",
-   "victim": "Coinbase",
-   "victim_key": "coinbase",
-   "sector": "Crypto & digital assets",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-21T15:26:55Z",
-   "last_seen": "2026-12-21T15:26:55Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-     "title": "Coinbase data breach exposes customer KYC verification information",
-     "published": "2026-12-21T15:26:55Z"
     }
    ]
   },
