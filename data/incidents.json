@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:29:35Z",
+ "updated": "2026-12-23T21:30:42Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,198 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "213f4ab6d7",
+   "victim": "Casio",
+   "victim_key": "casio",
+   "sector": null,
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T20:56:29Z",
+   "last_seen": "2026-12-23T20:56:29Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+     "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+     "published": "2026-12-23T20:56:29Z"
+    }
+   ]
+  },
+  {
+   "id": "5e71ec4805",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T20:00:16Z",
+   "last_seen": "2026-12-23T20:00:16Z",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+     "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+     "published": "2026-12-23T20:00:16Z"
+    }
+   ]
+  },
+  {
+   "id": "0754c25319",
+   "victim": "City of Omaha",
+   "victim_key": "city of omaha",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-23T20:00:00Z",
+   "last_seen": "2026-12-23T20:00:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+     "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+     "published": "2026-12-23T20:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "c14f20ea46",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T18:33:14Z",
+   "last_seen": "2026-12-23T18:33:14Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+     "title": "W3C resets all account passwords after hackers breach its systems",
+     "published": "2026-12-23T18:33:14Z"
+    }
+   ]
+  },
+  {
+   "id": "eddce57f8f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T17:40:49Z",
+   "last_seen": "2026-12-23T17:40:49Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+     "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+     "published": "2026-12-23T17:40:49Z"
+    }
+   ]
+  },
+  {
+   "id": "e893e1ee60",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T16:30:00Z",
+   "last_seen": "2026-12-23T16:30:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+     "title": "Fidelity becomes latest UK investment platform to report data breach",
+     "published": "2026-12-23T16:30:00Z"
+    }
+   ]
+  },
   {
    "id": "79b7bd5089",
    "victim": null,

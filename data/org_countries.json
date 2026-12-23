@@ -94,6 +94,13 @@
   "country": "Japan",
   "checked": "2026-11-18"
  },
+ "casio": {
+  "qid": "Q217338",
+  "label": "Casio",
+  "description": "multinational electronics manufacturing company",
+  "country": "Japan",
+  "checked": "2026-12-23"
+ },
  "cleverbridge": {
   "qid": "Q139579308",
   "label": "Cleverbridge",
