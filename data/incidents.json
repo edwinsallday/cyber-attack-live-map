@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:24:15Z",
+ "updated": "2026-12-23T01:42:28Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,102 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "9d9a4a2c33",
+   "victim": "Rethinking",
+   "victim_key": "rethinking",
+   "sector": "Legal & professional services",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T00:27:24Z",
+   "last_seen": "2026-12-23T00:27:24Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/",
+     "title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
+     "published": "2026-12-23T00:27:24Z"
+    }
+   ]
+  },
+  {
+   "id": "dfc95b7439",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T18:53:31Z",
+   "last_seen": "2026-12-22T21:25:12Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+     "published": "2026-12-21T18:53:31Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
+     "title": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
+     "published": "2026-12-22T02:34:56Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+     "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+     "published": "2026-12-22T09:44:41Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+     "published": "2026-12-22T11:11:31Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/news/ivanti-suspends-itsm-help-desk-cloud-service-after-suspicious-activity",
+     "title": "Ivanti takes ITSM cloud offline following AI-assisted cyberattack",
+     "published": "2026-12-22T19:13:36Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+     "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+     "published": "2026-12-22T21:25:12Z"
+    }
+   ]
+  },
   {
    "id": "3b27e6fce4",
    "victim": "Yazio",
@@ -76,62 +168,6 @@
      "url": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
      "title": "Yazio Data Breach Impacts 26.5 Million Users",
      "published": "2026-12-22T20:33:51Z"
-    }
-   ]
-  },
-  {
-   "id": "dfc95b7439",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-21T18:53:31Z",
-   "last_seen": "2026-12-22T19:13:36Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-     "published": "2026-12-21T18:53:31Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
-     "title": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
-     "published": "2026-12-22T02:34:56Z"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-     "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-     "published": "2026-12-22T09:44:41Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-     "published": "2026-12-22T11:11:31Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/news/ivanti-suspends-itsm-help-desk-cloud-service-after-suspicious-activity",
-     "title": "Ivanti takes ITSM cloud offline following AI-assisted cyberattack",
-     "published": "2026-12-22T19:13:36Z"
     }
    ]
   },
@@ -234,6 +270,70 @@
      "url": "https://therecord.media/uk-labor-party-data-breach",
      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
      "published": "2026-12-22T17:39:00Z"
+    }
+   ]
+  },
+  {
+   "id": "05c6d17ca5",
+   "victim": "Exposed Millions of Customers’ Information",
+   "victim_key": "exposed millions of customers information",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "$59 Million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T16:44:27Z",
+   "last_seen": "2026-12-22T16:44:27Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/att-59-million-settlement/",
+     "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers’ Information",
+     "published": "2026-12-22T16:44:27Z"
+    }
+   ]
+  },
+  {
+   "id": "b9f240c30a",
+   "victim": "Calorie-Counting App Yazio",
+   "victim_key": "caloriecounting app yazio",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "26.5 Million Users",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-22T16:00:29Z",
+   "last_seen": "2026-12-22T16:00:29Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
+     "title": "Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed",
+     "published": "2026-12-22T16:00:29Z"
     }
    ]
   },

@@ -84,6 +84,9 @@
   "country": "United States",
   "checked": "2026-12-04"
  },
+ "calorie-counting app yazio": {
+  "checked": "2026-12-23"
+ },
  "capcom": {
   "qid": "Q14428",
   "label": "Capcom",
@@ -182,6 +185,9 @@
  },
  "eve online": {
   "checked": "2026-12-13"
+ },
+ "exposed millions of customers’ information": {
+  "checked": "2026-12-23"
  },
  "f.b.i": {
   "checked": "2026-12-11"
@@ -449,6 +455,9 @@
  },
  "redis development systems": {
   "checked": "2026-12-17"
+ },
+ "rethinking": {
+  "checked": "2026-12-23"
  },
  "review partner": {
   "checked": "2026-12-21"
