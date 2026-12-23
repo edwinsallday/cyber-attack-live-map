@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:41:31Z",
+ "updated": "2026-12-23T16:29:35Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,142 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "SC Media: HTTP 500"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "79b7bd5089",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T16:00:00Z",
+   "last_seen": "2026-12-23T16:00:00Z",
+   "sources": [
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/",
+     "title": "Orlando Health reports cyber incident disrupting phones, IT systems",
+     "published": "2026-12-23T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "8601db45fc",
+   "victim": "French",
+   "victim_key": "french",
+   "sector": "Banking & finance",
+   "country": "France",
+   "country_key": "France",
+   "city": null,
+   "lat": 46.61,
+   "lon": 2.34,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-23T14:33:00Z",
+   "last_seen": "2026-12-23T14:33:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+     "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+     "published": "2026-12-23T14:33:00Z"
+    }
+   ]
+  },
+  {
+   "id": "b818d4dd14",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T13:54:39Z",
+   "last_seen": "2026-12-23T13:54:39Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+     "title": "Game marketplace itch.io discloses data breach affecting early users",
+     "published": "2026-12-23T13:54:39Z"
+    }
+   ]
+  },
+  {
+   "id": "4607a28f0d",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Transport & logistics",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-21T13:15:00Z",
+   "last_seen": "2026-12-23T13:40:41Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+     "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+     "published": "2026-12-21T13:15:00Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/sompo-japan-insurance-reports-massive-data-breach-involving-third-party-provider",
+     "title": "Sompo Japan Insurance reports massive data breach involving third-party provider",
+     "published": "2026-12-23T13:40:41Z"
+    }
+   ]
+  },
   {
    "id": "dfc95b7439",
    "victim": null,
@@ -51,7 +183,7 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-21T18:53:31Z",
-   "last_seen": "2026-12-23T08:06:55Z",
+   "last_seen": "2026-12-23T13:19:57Z",
    "sources": [
     {
      "name": "The Hacker News",
@@ -106,6 +238,568 @@
      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
      "published": "2026-12-23T08:06:55Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
+     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+     "published": "2026-12-23T12:29:14Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/dicker-data-reports-security-breach-affecting-microsoft-cloud-tenancies",
+     "title": "Dicker Data reports security breach affecting Microsoft cloud tenancies",
+     "published": "2026-12-23T13:19:57Z"
+    }
+   ]
+  },
+  {
+   "id": "c2e0a306e7",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "Belgium",
+   "country_key": "Belgium",
+   "city": null,
+   "lat": 50.65,
+   "lon": 4.58,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T12:56:50Z",
+   "last_seen": "2026-12-23T12:56:50Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
+     "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
+     "published": "2026-12-23T12:56:50Z"
+    }
+   ]
+  },
+  {
+   "id": "0f93ff0b82",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "Bangladesh",
+   "country_key": "Bangladesh",
+   "city": null,
+   "lat": 23.84,
+   "lon": 90.27,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T12:31:05Z",
+   "last_seen": "2026-12-23T12:31:05Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/",
+     "title": "Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
+     "published": "2026-12-23T12:31:05Z"
+    }
+   ]
+  },
+  {
+   "id": "437d6e28c4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T12:30:05Z",
+   "last_seen": "2026-12-23T12:30:05Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/23/cloudsek-allegedly-hit-by-cyberattack-whitearmor-hackers-claim-data-theft/",
+     "title": "CloudSEK allegedly hit by cyberattack, WhiteArmor hackers claim data theft",
+     "published": "2026-12-23T12:30:05Z"
+    }
+   ]
+  },
+  {
+   "id": "6d5d1490e4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T12:29:35Z",
+   "last_seen": "2026-12-23T12:29:35Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/",
+     "title": "Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack",
+     "published": "2026-12-23T12:29:35Z"
+    }
+   ]
+  },
+  {
+   "id": "334584b05a",
+   "victim": "Fidelity International",
+   "victim_key": "fidelity international",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T12:16:21Z",
+   "last_seen": "2026-12-23T12:16:21Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/fidelity-international-data-breach/",
+     "title": "Fidelity International Data Breach Exposes Personal Information Through Email Platform",
+     "published": "2026-12-23T12:16:21Z"
+    }
+   ]
+  },
+  {
+   "id": "2dd4c3192c",
+   "victim": "Redis",
+   "victim_key": "redis",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-17T19:24:00Z",
+   "last_seen": "2026-12-23T12:09:21Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+     "title": "Redis suffers security breach exposing customer database backups",
+     "published": "2026-12-17T19:24:00Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+     "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+     "published": "2026-12-23T12:09:21Z"
+    }
+   ]
+  },
+  {
+   "id": "9b0c765aee",
+   "victim": "Vendor",
+   "victim_key": "vendor",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T11:49:58Z",
+   "last_seen": "2026-12-23T11:49:58Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+     "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+     "published": "2026-12-23T11:49:58Z"
+    }
+   ]
+  },
+  {
+   "id": "b6d56ca4cc",
+   "victim": "Orlando Health",
+   "victim_key": "orlando health",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-23T11:00:21Z",
+   "last_seen": "2026-12-23T11:00:21Z",
+   "sources": [
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/",
+     "title": "Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals",
+     "published": "2026-12-23T11:00:21Z"
+    }
+   ]
+  },
+  {
+   "id": "5cd97bc7a4",
+   "victim": "IKEA",
+   "victim_key": "ikea",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T10:46:46Z",
+   "last_seen": "2026-12-23T10:46:46Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/ikea-data-breach-customer-reviews/",
+     "title": "IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack",
+     "published": "2026-12-23T10:46:46Z"
+    }
+   ]
+  },
+  {
+   "id": "6a2f2ad436",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T10:40:05Z",
+   "last_seen": "2026-12-23T10:40:05Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+     "title": "Financial services giant Voya discloses data breach affecting advisors",
+     "published": "2026-12-23T10:40:05Z"
+    }
+   ]
+  },
+  {
+   "id": "a6a7ee3ff3",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T10:00:46Z",
+   "last_seen": "2026-12-23T10:00:46Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+     "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+     "published": "2026-12-23T10:00:46Z"
+    }
+   ]
+  },
+  {
+   "id": "97dca84caa",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": "France",
+   "country_key": "France",
+   "city": null,
+   "lat": 46.61,
+   "lon": 2.34,
+   "precision": "country",
+   "country_source": null,
+   "type": "financial_theft",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T09:25:08Z",
+   "last_seen": "2026-12-23T09:25:08Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
+     "title": "Hackers Breach Crédit Mutuel Arkéa Through IT Provider in €220 Million Cyber Heist",
+     "published": "2026-12-23T09:25:08Z"
+    }
+   ]
+  },
+  {
+   "id": "00e330a8dc",
+   "victim": "Voya Financial",
+   "victim_key": "voya financial",
+   "sector": null,
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T09:15:10Z",
+   "last_seen": "2026-12-23T09:15:10Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+     "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+     "published": "2026-12-23T09:15:10Z"
+    }
+   ]
+  },
+  {
+   "id": "a23c65ab0d",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T08:49:57Z",
+   "last_seen": "2026-12-23T08:49:57Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/artex-credential-theft/",
+     "title": "Hackers Turn AI-Powered ARTEX Into a Credential Theft Assembly Line",
+     "published": "2026-12-23T08:49:57Z"
+    }
+   ]
+  },
+  {
+   "id": "ad2a6c920f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Travel & hospitality",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T03:57:28Z",
+   "last_seen": "2026-12-23T03:57:28Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/identity-verification-provider-au10tix-reports-data-breach",
+     "title": "Identity verification provider AU10TIX reports data breach",
+     "published": "2026-12-23T03:57:28Z"
+    }
+   ]
+  },
+  {
+   "id": "6e8f9ade9c",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T03:49:17Z",
+   "last_seen": "2026-12-23T03:49:17Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/abstract-security-launches-tools-to-counter-ai-driven-cyberattacks",
+     "title": "Abstract Security launches tools to counter AI-driven cyberattacks",
+     "published": "2026-12-23T03:49:17Z"
+    }
+   ]
+  },
+  {
+   "id": "9d91c415e6",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T03:46:48Z",
+   "last_seen": "2026-12-23T03:46:48Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/supply-chain-attacks-target-pymilvus-and-open-interpreter",
+     "title": "Supply chain attacks target PyMilvus and Open Interpreter",
+     "published": "2026-12-23T03:46:48Z"
     }
    ]
   },
@@ -1028,38 +1722,6 @@
      "url": "https://cybersecuritynews.com/compromised-website/",
      "title": "Hackers Target iPhone and Windows Users Through Compromised Website Hosting Malicious Code",
      "published": "2026-12-21T13:38:07Z"
-    }
-   ]
-  },
-  {
-   "id": "4607a28f0d",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Transport & logistics",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-21T13:15:00Z",
-   "last_seen": "2026-12-21T13:15:00Z",
-   "sources": [
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-     "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-     "published": "2026-12-21T13:15:00Z"
     }
    ]
   },
@@ -2316,38 +2978,6 @@
      "url": "https://www.scworld.com/news/justice-department-confirms-cyberattack-amid-nemesiis-exploit-wave",
      "title": "Justice Department confirms cyberattack amid NemesIIS exploit wave",
      "published": "2026-12-17T21:58:19Z"
-    }
-   ]
-  },
-  {
-   "id": "2dd4c3192c",
-   "victim": "Redis",
-   "victim_key": "redis",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-17T19:24:00Z",
-   "last_seen": "2026-12-17T19:24:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-     "title": "Redis suffers security breach exposing customer database backups",
-     "published": "2026-12-17T19:24:00Z"
     }
    ]
   },
