@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:49:48Z",
+ "updated": "2026-12-24T08:43:24Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,206 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "SC Media: HTTP 500"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "d9a7a86718",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-24T03:45:33Z",
+   "last_seen": "2026-12-24T03:45:33Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/",
+     "title": "Xerox Shares Jump 136% as AI Cyberattack Fears Bring Paper Back",
+     "published": "2026-12-24T03:45:33Z"
+    }
+   ]
+  },
+  {
+   "id": "c94378a3a1",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-24T02:53:01Z",
+   "last_seen": "2026-12-24T02:53:01Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/casio-yotpo-data-breach/",
+     "title": "1.35 Million Casio Customers Exposed in Third-Party Yotpo Data Breach",
+     "published": "2026-12-24T02:53:01Z"
+    }
+   ]
+  },
+  {
+   "id": "265470969a",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T23:52:15Z",
+   "last_seen": "2026-12-23T23:52:15Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/us-universities-restrict-network-access-following-ai-assisted-cyberattacks",
+     "title": "US universities restrict network access following AI-assisted cyberattacks",
+     "published": "2026-12-23T23:52:15Z"
+    }
+   ]
+  },
+  {
+   "id": "188eff11b6",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Retail & e-commerce",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T23:51:58Z",
+   "last_seen": "2026-12-23T23:51:58Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/quickfetch-supply-chain-attacks-compromise-major-retailers-and-service-providers",
+     "title": "QuickFetch supply chain attacks compromise major retailers and service providers",
+     "published": "2026-12-23T23:51:58Z"
+    }
+   ]
+  },
+  {
+   "id": "eef554750c",
+   "victim": "Itch.io",
+   "victim_key": "itchio",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T23:46:33Z",
+   "last_seen": "2026-12-23T23:46:33Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/itch-io-discloses-data-breach-affecting-accounts-from-2015",
+     "title": "Itch.io discloses data breach affecting accounts from 2015",
+     "published": "2026-12-23T23:46:33Z"
+    }
+   ]
+  },
+  {
+   "id": "00e330a8dc",
+   "victim": "Voya Financial",
+   "victim_key": "voya financial",
+   "sector": null,
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T09:15:10Z",
+   "last_seen": "2026-12-23T23:39:30Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+     "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+     "published": "2026-12-23T09:15:10Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/voya-financial-discloses-data-breach-affecting-thousands-of-advisors",
+     "title": "Voya Financial discloses data breach affecting thousands of advisors",
+     "published": "2026-12-23T23:39:30Z"
+    }
+   ]
+  },
   {
    "id": "213f4ab6d7",
    "victim": "Casio",
@@ -834,38 +1030,6 @@
      "url": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
      "title": "Hackers Breach Crédit Mutuel Arkéa Through IT Provider in €220 Million Cyber Heist",
      "published": "2026-12-23T09:25:08Z"
-    }
-   ]
-  },
-  {
-   "id": "00e330a8dc",
-   "victim": "Voya Financial",
-   "victim_key": "voya financial",
-   "sector": null,
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-23T09:15:10Z",
-   "last_seen": "2026-12-23T09:15:10Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-     "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-     "published": "2026-12-23T09:15:10Z"
     }
    ]
   },
