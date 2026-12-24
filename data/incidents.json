@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:43:24Z",
+ "updated": "2026-12-24T16:23:46Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,8 +25,76 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Krebs on Security: robots.txt does not allow this feed",
+  "Cybersecurity News: not well-formed (invalid token): line 1, column 119",
+  "SC Media: HTTP 500"
+ ],
  "incidents": [
+  {
+   "id": "d8712e868c",
+   "victim": "France’s Interior Ministry",
+   "victim_key": "frances interior ministry",
+   "sector": "Government & defence",
+   "country": "France",
+   "country_key": "France",
+   "city": null,
+   "lat": 46.61,
+   "lon": 2.34,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-24T14:41:37Z",
+   "last_seen": "2026-12-24T14:41:37Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206335/data-breach/cyberattack-on-frances-interior-ministry-exposes-sensitive-police-data.html",
+     "title": "Cyberattack on France’s Interior Ministry Exposes Sensitive Police Data",
+     "published": "2026-12-24T14:41:37Z"
+    }
+   ]
+  },
+  {
+   "id": "4586c4d4f4",
+   "victim": "ScyllaDB Cloud",
+   "victim_key": "scylladb cloud",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-24T12:19:04Z",
+   "last_seen": "2026-12-24T12:19:04Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+     "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+     "published": "2026-12-24T12:19:04Z"
+    }
+   ]
+  },
   {
    "id": "d9a7a86718",
    "victim": null,
