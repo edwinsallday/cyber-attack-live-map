@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:54:03Z",
+ "updated": "2026-12-25T16:28:41Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,70 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "d8a2ff1194",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-25T15:39:06Z",
+   "last_seen": "2026-12-25T15:39:06Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
+     "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
+     "published": "2026-12-25T15:39:06Z"
+    }
+   ]
+  },
+  {
+   "id": "22a7154966",
+   "victim": "KFC Japan",
+   "victim_key": "kfc japan",
+   "sector": "Technology",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-25T12:45:18Z",
+   "last_seen": "2026-12-25T12:45:18Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/kfc-japan-data-breach/",
+     "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
+     "published": "2026-12-25T12:45:18Z"
+    }
+   ]
+  },
   {
    "id": "352d4106f9",
    "victim": null,
@@ -20998,38 +21062,6 @@
      "url": "https://www.infosecurity-magazine.com/news/copenhagen-university-data-breach/",
      "title": "Copenhagen University Breach Compromises Data on Half a Million People",
      "published": "2026-10-27T11:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "0b355f8ee9",
-   "victim": null,
-   "victim_key": "",
-   "sector": null,
-   "country": "Japan",
-   "country_key": "Japan",
-   "city": null,
-   "lat": 36.02,
-   "lon": 136.88,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-26T10:36:24Z",
-   "last_seen": "2026-10-26T10:36:24Z",
-   "sources": [
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/gmo-internet-japanese-companies/",
-     "title": "GMO Internet Compensates Users as Cyberattacks Hit Japanese Companies",
-     "published": "2026-10-26T10:36:24Z"
     }
    ]
   }
