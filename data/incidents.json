@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:28:41Z",
+ "updated": "2026-12-25T21:32:15Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,38 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "3a1d8ceb04",
+   "victim": "Nexi",
+   "victim_key": "nexi",
+   "sector": null,
+   "country": "Italy",
+   "country_key": "Italy",
+   "city": null,
+   "lat": 43.47,
+   "lon": 12.22,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-25T17:35:40Z",
+   "last_seen": "2026-12-25T17:35:40Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
+     "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+     "published": "2026-12-25T17:35:40Z"
+    }
+   ]
+  },
   {
    "id": "d8a2ff1194",
    "victim": null,
@@ -810,6 +842,38 @@
      "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/",
      "title": "Orlando Health reports cyber incident disrupting phones, IT systems",
      "published": "2026-12-23T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "b0f0e184c6",
+   "victim": "Erie Insurance",
+   "victim_key": "erie insurance",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-23T14:44:00Z",
+   "last_seen": "2026-12-23T14:44:00Z",
+   "sources": [
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/",
+     "title": "Erie Insurance discloses operations disruption, data theft from cyberattack",
+     "published": "2026-12-23T14:44:00Z"
     }
    ]
   },
