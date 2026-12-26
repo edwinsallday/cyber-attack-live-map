@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:31:32Z",
+ "updated": "2026-12-26T15:13:41Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,9 +25,7 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Help Net Security: HTTP 301"
- ],
+ "feed_errors": [],
  "incidents": [
   {
    "id": "3a1d8ceb04",
@@ -51,13 +49,89 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-25T17:35:40Z",
-   "last_seen": "2026-12-25T17:35:40Z",
+   "last_seen": "2026-12-26T13:22:23Z",
    "sources": [
     {
      "name": "Security Affairs",
      "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
      "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
      "published": "2026-12-25T17:35:40Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+     "published": "2026-12-26T08:47:44Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/nexi-data-breach/",
+     "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
+     "published": "2026-12-26T13:22:23Z"
+    }
+   ]
+  },
+  {
+   "id": "5ea69936a5",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-26T13:17:20Z",
+   "last_seen": "2026-12-26T13:17:20Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+     "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+     "published": "2026-12-26T13:17:20Z"
+    }
+   ]
+  },
+  {
+   "id": "38f34f494a",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-26T13:06:03Z",
+   "last_seen": "2026-12-26T13:06:03Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
+     "title": "The 2026 Public Breach Census",
+     "published": "2026-12-26T13:06:03Z"
     }
    ]
   },
@@ -21064,70 +21138,6 @@
      "url": "https://www.infosecurity-magazine.com/news/hackers-infect-953-online-stores/",
      "title": "Hackers Infect 953 Online Stores With Scanner-Evading Code",
      "published": "2026-10-27T16:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "04758badbb",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "ransomware",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-27T12:30:00Z",
-   "last_seen": "2026-10-27T12:30:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/exploit-teams-chat-breach/",
-     "title": "Attackers Exploit Teams External Chat to Breach Organizations in Under 15 Minutes",
-     "published": "2026-10-27T12:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "4802622efb",
-   "victim": "Copenhagen University",
-   "victim_key": "copenhagen university",
-   "sector": "Education",
-   "country": "Denmark",
-   "country_key": "Denmark",
-   "city": null,
-   "lat": 56.22,
-   "lon": 9.31,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-27T11:00:00Z",
-   "last_seen": "2026-10-27T11:00:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/copenhagen-university-data-breach/",
-     "title": "Copenhagen University Breach Compromises Data on Half a Million People",
-     "published": "2026-10-27T11:00:00Z"
     }
    ]
   }
