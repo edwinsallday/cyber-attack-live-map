@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:13:41Z",
+ "updated": "2026-12-26T19:39:43Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,76 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "acc1dbf134",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "300,000 accounts",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-26T17:13:17Z",
+   "last_seen": "2026-12-26T17:13:17Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+     "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+     "published": "2026-12-26T17:13:17Z"
+    }
+   ]
+  },
+  {
+   "id": "b6d56ca4cc",
+   "victim": "Orlando Health",
+   "victim_key": "orlando health",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-23T11:00:21Z",
+   "last_seen": "2026-12-26T16:49:38Z",
+   "sources": [
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/",
+     "title": "Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals",
+     "published": "2026-12-23T11:00:21Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "published": "2026-12-26T16:49:38Z"
+    }
+   ]
+  },
   {
    "id": "3a1d8ceb04",
    "victim": "Nexi",
@@ -1374,38 +1444,6 @@
      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
      "published": "2026-12-23T11:49:58Z"
-    }
-   ]
-  },
-  {
-   "id": "b6d56ca4cc",
-   "victim": "Orlando Health",
-   "victim_key": "orlando health",
-   "sector": "Healthcare",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-23T11:00:21Z",
-   "last_seen": "2026-12-23T11:00:21Z",
-   "sources": [
-    {
-     "name": "HIPAA Journal",
-     "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/",
-     "title": "Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals",
-     "published": "2026-12-23T11:00:21Z"
     }
    ]
   },
@@ -21074,70 +21112,6 @@
      "url": "https://thecyberexpress.com/asd-cyber-threat-report/",
      "title": "Australian Data Breach Incidents Up 66% as AI Sharpens Scams",
      "published": "2026-10-28T07:25:16Z"
-    }
-   ]
-  },
-  {
-   "id": "50f45dab6d",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Healthcare",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "ransomware",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-27T16:45:00Z",
-   "last_seen": "2026-10-27T16:45:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/cyber-unmhealth-surgeries/",
-     "title": "Cyber Incident Forces UNM Health to Cancel Surgeries, Divert Ambulances",
-     "published": "2026-10-27T16:45:00Z"
-    }
-   ]
-  },
-  {
-   "id": "5a36d86bc0",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Retail & e-commerce",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-27T16:00:00Z",
-   "last_seen": "2026-10-27T16:00:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/hackers-infect-953-online-stores/",
-     "title": "Hackers Infect 953 Online Stores With Scanner-Evading Code",
-     "published": "2026-10-27T16:00:00Z"
     }
    ]
   }
