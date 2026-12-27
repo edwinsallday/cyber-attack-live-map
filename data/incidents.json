@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:04:35Z",
+ "updated": "2026-12-27T16:55:47Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -28,6 +28,38 @@
  "feed_errors": [],
  "incidents": [
   {
+   "id": "7159ae83f9",
+   "victim": "Vodafone",
+   "victim_key": "vodafone",
+   "sector": "Banking & finance",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-27T16:40:59Z",
+   "last_seen": "2026-12-27T16:40:59Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "title": "Vodafone data breach exposes banking details of some UK customers",
+     "published": "2026-12-27T16:40:59Z"
+    }
+   ]
+  },
+  {
    "id": "b6d56ca4cc",
    "victim": "Orlando Health",
    "victim_key": "orlando health",
@@ -49,7 +81,7 @@
    "summary": null,
    "confidence": "medium",
    "first_seen": "2026-12-23T11:00:21Z",
-   "last_seen": "2026-12-27T08:21:10Z",
+   "last_seen": "2026-12-27T13:04:12Z",
    "sources": [
     {
      "name": "HIPAA Journal",
@@ -74,6 +106,44 @@
      "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
      "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
      "published": "2026-12-27T08:21:10Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/",
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "published": "2026-12-27T13:04:12Z"
+    }
+   ]
+  },
+  {
+   "id": "78367be5e4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-27T13:03:45Z",
+   "last_seen": "2026-12-27T13:03:45Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/27/rajasthan-more-than-120-government-websites-shut-over-cyber-attack-threat/",
+     "title": "Rajasthan: More than 120 government websites shut over cyber attack threat",
+     "published": "2026-12-27T13:03:45Z"
     }
    ]
   },
@@ -21098,70 +21168,6 @@
      "url": "https://thecyberexpress.com/ai-cyberattacks-on-japan-artex-three-cases/",
      "title": "Three Cyberattack Campaigns Target Japan, Exposing AI’s Growing Role",
      "published": "2026-10-29T09:10:05Z"
-    }
-   ]
-  },
-  {
-   "id": "8ca3f003f6",
-   "victim": "Engie",
-   "victim_key": "engie",
-   "sector": "Energy & utilities",
-   "country": "France",
-   "country_key": "France",
-   "city": null,
-   "lat": 46.61,
-   "lon": 2.34,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "supply_chain",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-28T14:05:00Z",
-   "last_seen": "2026-10-28T14:05:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/energy-giant-engie-supply-chain/",
-     "title": "Energy Giant Engie Notifies Customers of Supply Chain Breach",
-     "published": "2026-10-28T14:05:00Z"
-    }
-   ]
-  },
-  {
-   "id": "ca44aa5255",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Healthcare",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "ransomware",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-28T10:10:28Z",
-   "last_seen": "2026-10-28T10:10:28Z",
-   "sources": [
-    {
-     "name": "HIPAA Journal",
-     "url": "https://www.hipaajournal.com/university-new-mexico-health-system-cyberattack/",
-     "title": "University of New Mexico Health System Diverts Ambulances Due to Ransomware Attack",
-     "published": "2026-10-28T10:10:28Z"
     }
    ]
   }
