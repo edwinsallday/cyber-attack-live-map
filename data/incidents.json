@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:55:47Z",
+ "updated": "2026-12-27T21:23:58Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,38 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "5489a280ec",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-27T16:55:49Z",
+   "last_seen": "2026-12-27T16:55:49Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
+     "title": "FreakHosting LTD security breach: entire customer database copied",
+     "published": "2026-12-27T16:55:49Z"
+    }
+   ]
+  },
   {
    "id": "7159ae83f9",
    "victim": "Vodafone",
