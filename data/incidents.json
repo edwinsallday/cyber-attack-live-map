@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:23:58Z",
+ "updated": "2026-12-28T01:38:02Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,146 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "0e23042efa",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-27T23:50:55Z",
+   "last_seen": "2026-12-27T23:50:55Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/rogers-communications-reports-data-breach-affecting-customer-information",
+     "title": "Rogers Communications reports data breach affecting customer information",
+     "published": "2026-12-27T23:50:55Z"
+    }
+   ]
+  },
+  {
+   "id": "7159ae83f9",
+   "victim": "Vodafone",
+   "victim_key": "vodafone",
+   "sector": "Banking & finance",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-27T16:40:59Z",
+   "last_seen": "2026-12-27T23:44:34Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "title": "Vodafone data breach exposes banking details of some UK customers",
+     "published": "2026-12-27T16:40:59Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers",
+     "title": "Vodafone confirms data breach affecting thousands of UK customers",
+     "published": "2026-12-27T23:44:34Z"
+    }
+   ]
+  },
+  {
+   "id": "16e025b3d4",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "China",
+   "country_key": "China",
+   "city": null,
+   "lat": 36.61,
+   "lon": 103.87,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-27T00:02:40Z",
+   "last_seen": "2026-12-27T23:38:50Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+     "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+     "published": "2026-12-27T00:02:40Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/ai-driven-attacks-target-over-50-chinese-payment-firms",
+     "title": "AI-driven attacks target over 50 Chinese payment firms",
+     "published": "2026-12-27T23:38:50Z"
+    }
+   ]
+  },
+  {
+   "id": "bae6f7b149",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Telecoms",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": "25,000 Customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-27T21:57:18Z",
+   "last_seen": "2026-12-27T21:57:18Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
+     "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack",
+     "published": "2026-12-27T21:57:18Z"
+    }
+   ]
+  },
   {
    "id": "5489a280ec",
    "victim": null,
@@ -56,38 +196,6 @@
      "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
      "title": "FreakHosting LTD security breach: entire customer database copied",
      "published": "2026-12-27T16:55:49Z"
-    }
-   ]
-  },
-  {
-   "id": "7159ae83f9",
-   "victim": "Vodafone",
-   "victim_key": "vodafone",
-   "sector": "Banking & finance",
-   "country": "United Kingdom",
-   "country_key": "United Kingdom",
-   "city": null,
-   "lat": 53.88,
-   "lon": -2.66,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-27T16:40:59Z",
-   "last_seen": "2026-12-27T16:40:59Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-     "title": "Vodafone data breach exposes banking details of some UK customers",
-     "published": "2026-12-27T16:40:59Z"
     }
    ]
   },
@@ -258,38 +366,6 @@
      "url": "https://www.scworld.com/brief/nexi-confirms-data-breach-involving-payment-card-details",
      "title": "Nexi confirms data breach involving payment card details",
      "published": "2026-12-27T01:44:24Z"
-    }
-   ]
-  },
-  {
-   "id": "16e025b3d4",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": "China",
-   "country_key": "China",
-   "city": null,
-   "lat": 36.61,
-   "lon": 103.87,
-   "precision": "country",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-27T00:02:40Z",
-   "last_seen": "2026-12-27T00:02:40Z",
-   "sources": [
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
-     "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
-     "published": "2026-12-27T00:02:40Z"
     }
    ]
   },
