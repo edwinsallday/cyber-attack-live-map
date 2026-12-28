@@ -371,6 +371,13 @@
   "country": "United States",
   "checked": "2026-12-16"
  },
+ "mistral ai": {
+  "qid": "Q119718658",
+  "label": "Mistral AI",
+  "description": "French AI company",
+  "country": "France",
+  "checked": "2026-12-28"
+ },
  "mixpanel": {
   "qid": "Q25048114",
   "label": "Mixpanel",
@@ -635,5 +642,8 @@
  },
  "yazio": {
   "checked": "2026-12-22"
+ },
+ "zerotier": {
+  "checked": "2026-12-28"
  }
 }

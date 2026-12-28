@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:40:48Z",
+ "updated": "2026-12-28T20:45:34Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,8 +25,442 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [],
+ "feed_errors": [
+  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
+ ],
  "incidents": [
+  {
+   "id": "b2f0593718",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T19:15:05Z",
+   "last_seen": "2026-12-28T19:15:05Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/news/mistral-ais-vibe-coding-and-productivity-tools-hacked",
+     "title": "Mistral AI’s vibe coding and productivity tools hacked",
+     "published": "2026-12-28T19:15:05Z"
+    }
+   ]
+  },
+  {
+   "id": "8fc898b2f5",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T19:15:00Z",
+   "last_seen": "2026-12-28T19:15:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/arizona-cyberattack-university-ai",
+     "title": "University of Arizona delays classes after cyberattack",
+     "published": "2026-12-28T19:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": "cc79437144",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T17:15:00Z",
+   "last_seen": "2026-12-28T17:15:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+     "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+     "published": "2026-12-28T17:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": "7eaa7eb58a",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Crypto & digital assets",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T17:00:39Z",
+   "last_seen": "2026-12-28T17:00:39Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+     "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+     "published": "2026-12-28T17:00:39Z"
+    }
+   ]
+  },
+  {
+   "id": "cee293d629",
+   "victim": "Coinbase",
+   "victim_key": "coinbase",
+   "sector": "Crypto & digital assets",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "$86.4M",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-21T15:26:55Z",
+   "last_seen": "2026-12-28T16:45:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+     "title": "Coinbase data breach exposes customer KYC verification information",
+     "published": "2026-12-21T15:26:55Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+     "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+     "published": "2026-12-21T15:26:55Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/coinbase-customer-data-exposed-in-third-party-identity-verification-breach",
+     "title": "Coinbase customer data exposed in third-party identity verification breach",
+     "published": "2026-12-21T22:44:39Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/coinbase-cyberattack-corporate-funds-stolen/",
+     "title": "Coinbase Confirms Christmas Day Hack, $86.4M in Crypto Withdrawals Reported",
+     "published": "2026-12-28T08:05:24Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+     "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+     "published": "2026-12-28T16:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": "9f18919265",
+   "victim": "Mistral AI",
+   "victim_key": "mistral ai",
+   "sector": "Technology",
+   "country": "France",
+   "country_key": "France",
+   "city": null,
+   "lat": 46.61,
+   "lon": 2.34,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T12:15:22Z",
+   "last_seen": "2026-12-28T15:45:22Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+     "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+     "published": "2026-12-28T12:15:22Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+     "title": "Mistral AI discloses breach, asks users to rotate credentials",
+     "published": "2026-12-28T15:45:22Z"
+    }
+   ]
+  },
+  {
+   "id": "777d214dbe",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Legal & professional services",
+   "country": "France",
+   "country_key": "France",
+   "city": null,
+   "lat": 46.61,
+   "lon": 2.34,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T14:45:00Z",
+   "last_seen": "2026-12-28T14:45:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+     "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+     "published": "2026-12-28T14:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": "8504568208",
+   "victim": "ZeroTier",
+   "victim_key": "zerotier",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T14:10:29Z",
+   "last_seen": "2026-12-28T14:10:29Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/zerotier-discloses-security-breach-involving-potential-exposure-of-controller-keys",
+     "title": "ZeroTier discloses security breach involving potential exposure of controller keys",
+     "published": "2026-12-28T14:10:29Z"
+    }
+   ]
+  },
+  {
+   "id": "8970d86f99",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": "Ukraine",
+   "country_key": "Ukraine",
+   "city": null,
+   "lat": 49.15,
+   "lon": 31.23,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T12:56:44Z",
+   "last_seen": "2026-12-28T12:56:44Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/",
+     "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
+     "published": "2026-12-28T12:56:44Z"
+    }
+   ]
+  },
+  {
+   "id": "c16969f7c5",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T12:23:41Z",
+   "last_seen": "2026-12-28T12:23:41Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+     "title": "Academic publishing giant Springer Nature hit by cyberattack",
+     "published": "2026-12-28T12:23:41Z"
+    }
+   ]
+  },
+  {
+   "id": "7159ae83f9",
+   "victim": "Vodafone",
+   "victim_key": "vodafone",
+   "sector": "Banking & finance",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "25,000 Customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-27T16:40:59Z",
+   "last_seen": "2026-12-28T09:57:23Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "title": "Vodafone data breach exposes banking details of some UK customers",
+     "published": "2026-12-27T16:40:59Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers",
+     "title": "Vodafone confirms data breach affecting thousands of UK customers",
+     "published": "2026-12-27T23:44:34Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/vodafone-uk-data-breach/",
+     "title": "Vodafone UK Data Breach Affects Fewer Than 25,000 Customers, Banking Details at Risk",
+     "published": "2026-12-28T02:47:25Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+     "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+     "published": "2026-12-28T09:57:23Z"
+    }
+   ]
+  },
+  {
+   "id": "df8718254b",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T09:51:00Z",
+   "last_seen": "2026-12-28T09:51:00Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html",
+     "title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions",
+     "published": "2026-12-28T09:51:00Z"
+    }
+   ]
+  },
   {
    "id": "efe6d0b1ae",
    "victim": null,
@@ -130,56 +564,6 @@
    ]
   },
   {
-   "id": "cee293d629",
-   "victim": "Coinbase",
-   "victim_key": "coinbase",
-   "sector": "Crypto & digital assets",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "$86.4M",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-21T15:26:55Z",
-   "last_seen": "2026-12-28T08:05:24Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-     "title": "Coinbase data breach exposes customer KYC verification information",
-     "published": "2026-12-21T15:26:55Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-     "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-     "published": "2026-12-21T15:26:55Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/coinbase-customer-data-exposed-in-third-party-identity-verification-breach",
-     "title": "Coinbase customer data exposed in third-party identity verification breach",
-     "published": "2026-12-21T22:44:39Z"
-    },
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/coinbase-cyberattack-corporate-funds-stolen/",
-     "title": "Coinbase Confirms Christmas Day Hack, $86.4M in Crypto Withdrawals Reported",
-     "published": "2026-12-28T08:05:24Z"
-    }
-   ]
-  },
-  {
    "id": "92107bb764",
    "victim": "Rogers",
    "victim_key": "rogers",
@@ -240,50 +624,6 @@
      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
      "published": "2026-12-28T04:34:56Z"
-    }
-   ]
-  },
-  {
-   "id": "7159ae83f9",
-   "victim": "Vodafone",
-   "victim_key": "vodafone",
-   "sector": "Banking & finance",
-   "country": "United Kingdom",
-   "country_key": "United Kingdom",
-   "city": null,
-   "lat": 53.88,
-   "lon": -2.66,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "25,000 Customers",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-27T16:40:59Z",
-   "last_seen": "2026-12-28T02:47:25Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-     "title": "Vodafone data breach exposes banking details of some UK customers",
-     "published": "2026-12-27T16:40:59Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers",
-     "title": "Vodafone confirms data breach affecting thousands of UK customers",
-     "published": "2026-12-27T23:44:34Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/vodafone-uk-data-breach/",
-     "title": "Vodafone UK Data Breach Affects Fewer Than 25,000 Customers, Banking Details at Risk",
-     "published": "2026-12-28T02:47:25Z"
     }
    ]
   },
