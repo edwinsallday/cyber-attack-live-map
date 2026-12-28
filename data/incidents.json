@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:38:02Z",
+ "updated": "2026-12-28T09:40:48Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,298 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "efe6d0b1ae",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "South Korea",
+   "country_key": "South Korea",
+   "city": null,
+   "lat": 36.43,
+   "lon": 127.82,
+   "precision": "country",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T09:19:44Z",
+   "last_seen": "2026-12-28T09:19:44Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/samsung-chip-cloud-breach/",
+     "title": "Hackers Breach Samsung Chip Cloud Using Certificate Stolen From Supplier’s Code Repository",
+     "published": "2026-12-28T09:19:44Z"
+    }
+   ]
+  },
+  {
+   "id": "5ea69936a5",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-26T13:17:20Z",
+   "last_seen": "2026-12-28T09:04:53Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+     "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+     "published": "2026-12-26T13:17:20Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+     "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+     "published": "2026-12-28T09:04:53Z"
+    }
+   ]
+  },
+  {
+   "id": "f89067209b",
+   "victim": "EZTV",
+   "victim_key": "eztv",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T08:19:09Z",
+   "last_seen": "2026-12-28T08:19:09Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html",
+     "title": "EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware",
+     "published": "2026-12-28T08:19:09Z"
+    }
+   ]
+  },
+  {
+   "id": "cee293d629",
+   "victim": "Coinbase",
+   "victim_key": "coinbase",
+   "sector": "Crypto & digital assets",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "$86.4M",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-21T15:26:55Z",
+   "last_seen": "2026-12-28T08:05:24Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+     "title": "Coinbase data breach exposes customer KYC verification information",
+     "published": "2026-12-21T15:26:55Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+     "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+     "published": "2026-12-21T15:26:55Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/coinbase-customer-data-exposed-in-third-party-identity-verification-breach",
+     "title": "Coinbase customer data exposed in third-party identity verification breach",
+     "published": "2026-12-21T22:44:39Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/coinbase-cyberattack-corporate-funds-stolen/",
+     "title": "Coinbase Confirms Christmas Day Hack, $86.4M in Crypto Withdrawals Reported",
+     "published": "2026-12-28T08:05:24Z"
+    }
+   ]
+  },
+  {
+   "id": "92107bb764",
+   "victim": "Rogers",
+   "victim_key": "rogers",
+   "sector": "Telecoms",
+   "country": "Canada",
+   "country_key": "Canada",
+   "city": null,
+   "lat": 57.75,
+   "lon": -101.57,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-28T05:41:08Z",
+   "last_seen": "2026-12-28T05:41:08Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+     "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+     "published": "2026-12-28T05:41:08Z"
+    }
+   ]
+  },
+  {
+   "id": "b8ecf05da1",
+   "victim": "Intruder",
+   "victim_key": "intruder",
+   "sector": "Technology",
+   "country": "France",
+   "country_key": "France",
+   "city": null,
+   "lat": 46.61,
+   "lon": 2.34,
+   "precision": "country",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-28T04:34:56Z",
+   "last_seen": "2026-12-28T04:34:56Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+     "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+     "published": "2026-12-28T04:34:56Z"
+    }
+   ]
+  },
+  {
+   "id": "7159ae83f9",
+   "victim": "Vodafone",
+   "victim_key": "vodafone",
+   "sector": "Banking & finance",
+   "country": "United Kingdom",
+   "country_key": "United Kingdom",
+   "city": null,
+   "lat": 53.88,
+   "lon": -2.66,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "25,000 Customers",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-27T16:40:59Z",
+   "last_seen": "2026-12-28T02:47:25Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "title": "Vodafone data breach exposes banking details of some UK customers",
+     "published": "2026-12-27T16:40:59Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers",
+     "title": "Vodafone confirms data breach affecting thousands of UK customers",
+     "published": "2026-12-27T23:44:34Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/vodafone-uk-data-breach/",
+     "title": "Vodafone UK Data Breach Affects Fewer Than 25,000 Customers, Banking Details at Risk",
+     "published": "2026-12-28T02:47:25Z"
+    }
+   ]
+  },
+  {
+   "id": "07ffb71c7d",
+   "victim": "Axis Bank",
+   "victim_key": "axis bank",
+   "sector": "Banking & finance",
+   "country": "India",
+   "country_key": "India",
+   "city": null,
+   "lat": 22.92,
+   "lon": 79.59,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T02:11:52Z",
+   "last_seen": "2026-12-28T02:11:52Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/axis-bank-cybersecurity-incident/",
+     "title": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected",
+     "published": "2026-12-28T02:11:52Z"
+    }
+   ]
+  },
   {
    "id": "0e23042efa",
    "victim": null,
@@ -56,44 +348,6 @@
      "url": "https://www.scworld.com/brief/rogers-communications-reports-data-breach-affecting-customer-information",
      "title": "Rogers Communications reports data breach affecting customer information",
      "published": "2026-12-27T23:50:55Z"
-    }
-   ]
-  },
-  {
-   "id": "7159ae83f9",
-   "victim": "Vodafone",
-   "victim_key": "vodafone",
-   "sector": "Banking & finance",
-   "country": "United Kingdom",
-   "country_key": "United Kingdom",
-   "city": null,
-   "lat": 53.88,
-   "lon": -2.66,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-27T16:40:59Z",
-   "last_seen": "2026-12-27T23:44:34Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-     "title": "Vodafone data breach exposes banking details of some UK customers",
-     "published": "2026-12-27T16:40:59Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers",
-     "title": "Vodafone confirms data breach affecting thousands of UK customers",
-     "published": "2026-12-27T23:44:34Z"
     }
    ]
   },
@@ -398,38 +652,6 @@
      "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
      "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
      "published": "2026-12-26T17:13:17Z"
-    }
-   ]
-  },
-  {
-   "id": "5ea69936a5",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Education",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-26T13:17:20Z",
-   "last_seen": "2026-12-26T13:17:20Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
-     "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
-     "published": "2026-12-26T13:17:20Z"
     }
    ]
   },
@@ -2596,50 +2818,6 @@
      "url": "https://www.hipaajournal.com/abbott-investigating-cyberattack-claims/",
      "title": "Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach",
      "published": "2026-12-22T11:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "cee293d629",
-   "victim": "Coinbase",
-   "victim_key": "coinbase",
-   "sector": "Crypto & digital assets",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-21T15:26:55Z",
-   "last_seen": "2026-12-21T22:44:39Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-     "title": "Coinbase data breach exposes customer KYC verification information",
-     "published": "2026-12-21T15:26:55Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-     "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-     "published": "2026-12-21T15:26:55Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/coinbase-customer-data-exposed-in-third-party-identity-verification-breach",
-     "title": "Coinbase customer data exposed in third-party identity verification breach",
-     "published": "2026-12-21T22:44:39Z"
     }
    ]
   },
@@ -21244,38 +21422,6 @@
      "url": "https://thecyberexpress.com/binance-data-breach-6-3-billion-assets-frozen/",
      "title": "Binance Security Incident Affects $6.3 Billion in Crypto Assets, $3 Billion Frozen",
      "published": "2026-10-30T10:58:24Z"
-    }
-   ]
-  },
-  {
-   "id": "e39e9cba52",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": "Japan",
-   "country_key": "Japan",
-   "city": null,
-   "lat": 36.02,
-   "lon": 136.88,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-10-29T09:10:05Z",
-   "last_seen": "2026-10-29T09:10:05Z",
-   "sources": [
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/ai-cyberattacks-on-japan-artex-three-cases/",
-     "title": "Three Cyberattack Campaigns Target Japan, Exposing AI’s Growing Role",
-     "published": "2026-10-29T09:10:05Z"
     }
    ]
   }

@@ -49,6 +49,13 @@
  "avant": {
   "checked": "2026-12-11"
  },
+ "axis bank": {
+  "qid": "Q2003549",
+  "label": "Axis Bank",
+  "description": "Indian private sector bank",
+  "country": "India",
+  "checked": "2026-12-28"
+ },
  "bain-backed whi pulls tokyo ipo days before listing": {
   "checked": "2026-12-07"
  },
@@ -65,6 +72,13 @@
   "description": "bitcoin exchange based in South Korea",
   "country": "South Korea",
   "checked": "2026-11-26"
+ },
+ "blackboard": {
+  "qid": "Q2905535",
+  "label": "Blackboard",
+  "description": "business enterprise",
+  "country": "United States",
+  "checked": "2026-12-28"
  },
  "booking.com": {
   "qid": "Q4035313",
@@ -201,6 +215,9 @@
  },
  "exposed millions of customers’ information": {
   "checked": "2026-12-23"
+ },
+ "eztv": {
+  "checked": "2026-12-28"
  },
  "f.b.i": {
   "checked": "2026-12-11"
