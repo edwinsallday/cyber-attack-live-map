@@ -118,6 +118,12 @@
   "country": "Japan",
   "checked": "2026-12-23"
  },
+ "citrix": {
+  "checked": "2026-12-29"
+ },
+ "citrix cloud service": {
+  "checked": "2026-12-29"
+ },
  "cleverbridge": {
   "qid": "Q139579308",
   "label": "Cleverbridge",
@@ -348,6 +354,9 @@
   "description": "Spanish national association football organization",
   "country": "Spain",
   "checked": "2026-11-24"
+ },
+ "lantern vpn": {
+  "checked": "2026-12-29"
  },
  "liberty mutual": {
   "checked": "2026-12-07"
