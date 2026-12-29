@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:45:34Z",
+ "updated": "2026-12-29T03:37:04Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,274 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "b6d56ca4cc",
+   "victim": "Orlando Health",
+   "victim_key": "orlando health",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-23T11:00:21Z",
+   "last_seen": "2026-12-29T03:33:17Z",
+   "sources": [
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/",
+     "title": "Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals",
+     "published": "2026-12-23T11:00:21Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "published": "2026-12-26T16:49:38Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/orlando-health-confirms-cyberattack-involving-artex-ai-framework",
+     "title": "Orlando Health confirms cyberattack involving ARTEX AI framework",
+     "published": "2026-12-27T02:02:42Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
+     "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+     "published": "2026-12-27T08:21:10Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/",
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "published": "2026-12-27T13:04:12Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/",
+     "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
+     "published": "2026-12-29T03:33:17Z"
+    }
+   ]
+  },
+  {
+   "id": "989e59c36f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T22:56:29Z",
+   "last_seen": "2026-12-28T22:56:29Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/popular-torrent-site-eztv-compromised-to-distribute-malware",
+     "title": "Popular torrent site EZTV compromised to distribute malware",
+     "published": "2026-12-28T22:56:29Z"
+    }
+   ]
+  },
+  {
+   "id": "0c12181ea1",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T22:55:11Z",
+   "last_seen": "2026-12-28T22:55:11Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/nukerat-command-and-control-framework-exploited-in-cyberattacks",
+     "title": "NukeRAT command-and-control framework exploited in cyberattacks",
+     "published": "2026-12-28T22:55:11Z"
+    }
+   ]
+  },
+  {
+   "id": "d98d15f21a",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "Japan",
+   "country_key": "Japan",
+   "city": null,
+   "lat": 36.02,
+   "lon": 136.88,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T22:51:08Z",
+   "last_seen": "2026-12-28T22:51:08Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+     "title": "Japan suspends some online services after My Number Portal breach",
+     "published": "2026-12-28T22:51:08Z"
+    }
+   ]
+  },
+  {
+   "id": "0ea965661a",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T22:41:39Z",
+   "last_seen": "2026-12-28T22:41:39Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/ai-powered-cyberattacks-threaten-global-banking-security",
+     "title": "AI-powered cyberattacks threaten global banking security",
+     "published": "2026-12-28T22:41:39Z"
+    }
+   ]
+  },
+  {
+   "id": "862666b743",
+   "victim": "Springer Nature",
+   "victim_key": "springer nature",
+   "sector": "Technology",
+   "country": "Germany",
+   "country_key": "Germany",
+   "city": null,
+   "lat": 51.13,
+   "lon": 10.29,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T22:17:50Z",
+   "last_seen": "2026-12-28T22:17:50Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/springer-nature-investigates-cyberattack-on-digital-platforms",
+     "title": "Springer Nature investigates cyberattack on digital platforms",
+     "published": "2026-12-28T22:17:50Z"
+    }
+   ]
+  },
+  {
+   "id": "5ea69936a5",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-26T13:17:20Z",
+   "last_seen": "2026-12-28T21:37:41Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+     "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+     "published": "2026-12-26T13:17:20Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+     "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+     "published": "2026-12-28T09:04:53Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+     "title": "Blackboard confirms security breach behind global LMS outage",
+     "published": "2026-12-28T21:37:41Z"
+    }
+   ]
+  },
   {
    "id": "b2f0593718",
    "victim": null,
@@ -380,6 +644,38 @@
    ]
   },
   {
+   "id": "b8cd7fc582",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": "606,000 Sites",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T12:07:57Z",
+   "last_seen": "2026-12-28T12:07:57Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/hackers-target-wordpress-websites/",
+     "title": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected",
+     "published": "2026-12-28T12:07:57Z"
+    }
+   ]
+  },
+  {
    "id": "7159ae83f9",
    "victim": "Vodafone",
    "victim_key": "vodafone",
@@ -490,44 +786,6 @@
      "url": "https://cybersecuritynews.com/samsung-chip-cloud-breach/",
      "title": "Hackers Breach Samsung Chip Cloud Using Certificate Stolen From Supplier’s Code Repository",
      "published": "2026-12-28T09:19:44Z"
-    }
-   ]
-  },
-  {
-   "id": "5ea69936a5",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Education",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-26T13:17:20Z",
-   "last_seen": "2026-12-28T09:04:53Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
-     "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
-     "published": "2026-12-26T13:17:20Z"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-     "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-     "published": "2026-12-28T09:04:53Z"
     }
    ]
   },
@@ -790,62 +1048,6 @@
      "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
      "title": "FreakHosting LTD security breach: entire customer database copied",
      "published": "2026-12-27T16:55:49Z"
-    }
-   ]
-  },
-  {
-   "id": "b6d56ca4cc",
-   "victim": "Orlando Health",
-   "victim_key": "orlando health",
-   "sector": "Healthcare",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-23T11:00:21Z",
-   "last_seen": "2026-12-27T13:04:12Z",
-   "sources": [
-    {
-     "name": "HIPAA Journal",
-     "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/",
-     "title": "Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals",
-     "published": "2026-12-23T11:00:21Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-     "published": "2026-12-26T16:49:38Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/orlando-health-confirms-cyberattack-involving-artex-ai-framework",
-     "title": "Orlando Health confirms cyberattack involving ARTEX AI framework",
-     "published": "2026-12-27T02:02:42Z"
-    },
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
-     "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
-     "published": "2026-12-27T08:21:10Z"
-    },
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/",
-     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-     "published": "2026-12-27T13:04:12Z"
     }
    ]
   },

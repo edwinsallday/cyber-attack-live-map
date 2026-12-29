@@ -445,6 +445,13 @@
   "country": "United States",
   "checked": "2026-11-18"
  },
+ "orlando health": {
+  "qid": "Q7103097",
+  "label": "Orlando Health",
+  "description": "hospital network in Florida, United States",
+  "country": "United States",
+  "checked": "2026-12-29"
+ },
  "osaic wealth": {
   "checked": "2026-12-03"
  },
@@ -549,6 +556,13 @@
  },
  "sincity hosting": {
   "checked": "2026-12-15"
+ },
+ "springer nature": {
+  "qid": "Q21096327",
+  "label": "Springer Nature",
+  "description": "academic publisher",
+  "country": "Germany",
+  "checked": "2026-12-29"
  },
  "standard chartered’s zodia custody": {
   "checked": "2026-11-26"
