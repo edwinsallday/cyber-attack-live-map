@@ -36,6 +36,13 @@
  "an unclassified cia system was": {
   "checked": "2026-11-25"
  },
+ "apache software foundation": {
+  "qid": "Q489709",
+  "label": "Apache Software Foundation",
+  "description": "American nonprofit open-source software community",
+  "country": "United States",
+  "checked": "2026-12-30"
+ },
  "apereo cas servers": {
   "checked": "2026-12-08"
  },
@@ -333,6 +340,9 @@
  },
  "itch.io": {
   "checked": "2026-12-24"
+ },
+ "jio payments bank": {
+  "checked": "2026-12-30"
  },
  "justice department": {
   "qid": "Q12734436",

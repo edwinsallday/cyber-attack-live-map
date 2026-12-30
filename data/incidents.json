@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:17:43Z",
+ "updated": "2026-12-30T08:33:47Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,140 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "516ecf14a5",
+   "victim": "Jio Payments Bank",
+   "victim_key": "jio payments bank",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T08:19:59Z",
+   "last_seen": "2026-12-30T08:19:59Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/jio-payments-bank-cyber-incident/",
+     "title": "Jio Payments Bank Confirms Cyber Incident After Reports of ₹3.63 Crore Stolen in 17 Minutes",
+     "published": "2026-12-30T08:19:59Z"
+    }
+   ]
+  },
+  {
+   "id": "4881809690",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T07:57:59Z",
+   "last_seen": "2026-12-30T07:57:59Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+     "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+     "published": "2026-12-30T07:57:59Z"
+    }
+   ]
+  },
+  {
+   "id": "984e0f749f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "2.6 Million People",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T07:23:20Z",
+   "last_seen": "2026-12-30T07:23:20Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+     "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+     "published": "2026-12-30T07:23:20Z"
+    }
+   ]
+  },
+  {
+   "id": "00f96adf43",
+   "victim": "Apache Software Foundation",
+   "victim_key": "apache software foundation",
+   "sector": "Charities & non-profits",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T02:38:42Z",
+   "last_seen": "2026-12-30T07:14:59Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+     "published": "2026-12-30T02:38:42Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/apache-software-foundation-breach/",
+     "title": "Apache Software Foundation Hacked via Public Demo, Exposing Internal Backups and Credentials",
+     "published": "2026-12-30T07:14:59Z"
+    }
+   ]
+  },
   {
    "id": "248e80a20b",
    "victim": "Google",
