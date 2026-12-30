@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:29:03Z",
+ "updated": "2026-12-30T22:25:36Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,204 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "5caf4d62a2",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T20:49:32Z",
+   "last_seen": "2026-12-30T20:49:32Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/feature/ai-will-accelerate-cyberattacks-and-reshape-cybercrime-in-2027",
+     "title": "AI will accelerate cyberattacks and reshape cybercrime in 2027",
+     "published": "2026-12-30T20:49:32Z"
+    }
+   ]
+  },
+  {
+   "id": "f4d0386c28",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T19:16:47Z",
+   "last_seen": "2026-12-30T19:16:47Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/p7-data-stealer-campaign-uses-steganography-to-infect-iphones",
+     "title": "P7 data stealer campaign uses steganography to infect iPhones",
+     "published": "2026-12-30T19:16:47Z"
+    }
+   ]
+  },
+  {
+   "id": "a27ebc8b4b",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Manufacturing & industry",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T19:16:33Z",
+   "last_seen": "2026-12-30T19:16:33Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/fronius-addresses-limited-ransomware-attack",
+     "title": "Fronius addresses limited ransomware attack",
+     "published": "2026-12-30T19:16:33Z"
+    }
+   ]
+  },
+  {
+   "id": "7210749801",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "South Korea",
+   "country_key": "South Korea",
+   "city": null,
+   "lat": 36.43,
+   "lon": 127.82,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-29T08:09:52Z",
+   "last_seen": "2026-12-30T18:34:55Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
+     "title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says",
+     "published": "2026-12-29T08:09:52Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/samsung-electronics-systems-breached-via-compromised-vendor-certificate",
+     "title": "Samsung electronics systems breached via compromised vendor certificate",
+     "published": "2026-12-30T18:34:55Z"
+    }
+   ]
+  },
+  {
+   "id": "11bc0e57f9",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "Singapore",
+   "country_key": "Singapore",
+   "city": null,
+   "lat": 1.35,
+   "lon": 103.82,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T18:30:00Z",
+   "last_seen": "2026-12-30T18:30:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+     "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+     "published": "2026-12-30T18:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "0120864db3",
+   "victim": "Navient",
+   "victim_key": "navient",
+   "sector": "Education",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T17:28:22Z",
+   "last_seen": "2026-12-30T17:28:22Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/",
+     "title": "Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records",
+     "published": "2026-12-30T17:28:22Z"
+    }
+   ]
+  },
   {
    "id": "248e80a20b",
    "victim": "Google",
@@ -1028,38 +1226,6 @@
      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
      "published": "2026-12-29T08:22:46Z"
-    }
-   ]
-  },
-  {
-   "id": "7210749801",
-   "victim": null,
-   "victim_key": "",
-   "sector": null,
-   "country": "South Korea",
-   "country_key": "South Korea",
-   "city": null,
-   "lat": 36.43,
-   "lon": 127.82,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-29T08:09:52Z",
-   "last_seen": "2026-12-29T08:09:52Z",
-   "sources": [
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
-     "title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says",
-     "published": "2026-12-29T08:09:52Z"
     }
    ]
   },

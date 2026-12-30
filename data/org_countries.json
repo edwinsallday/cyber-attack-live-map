@@ -417,6 +417,13 @@
   "country": "Germany",
   "checked": "2026-12-21"
  },
+ "navient": {
+  "qid": "Q19903490",
+  "label": "Navient",
+  "description": "a publicly traded U.S. corporation based in Wilmington, Delaware",
+  "country": "United States",
+  "checked": "2026-12-30"
+ },
  "nearly": {
   "checked": "2026-12-21"
  },
