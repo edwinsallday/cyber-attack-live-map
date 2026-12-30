@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:52:19Z",
+ "updated": "2026-12-30T01:17:43Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -49,7 +49,7 @@
    "summary": null,
    "confidence": "medium",
    "first_seen": "2026-12-29T15:00:16Z",
-   "last_seen": "2026-12-29T18:23:03Z",
+   "last_seen": "2026-12-29T21:11:23Z",
    "sources": [
     {
      "name": "BleepingComputer",
@@ -80,6 +80,12 @@
      "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/",
      "title": "Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas",
      "published": "2026-12-29T18:23:03Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+     "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
+     "published": "2026-12-29T21:11:23Z"
     }
    ]
   },
