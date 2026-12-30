@@ -318,6 +318,9 @@
  "ikea": {
   "checked": "2026-12-23"
  },
+ "impact": {
+  "checked": "2026-12-30"
+ },
  "infoblox": {
   "qid": "Q15831130",
   "label": "Infoblox",
@@ -601,6 +604,9 @@
   "description": "Indian wind turbine company",
   "country": "India",
   "checked": "2026-11-24"
+ },
+ "synlab": {
+  "checked": "2026-12-30"
  },
  "task management app todoist": {
   "checked": "2026-11-25"

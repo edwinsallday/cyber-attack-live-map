@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:33:47Z",
+ "updated": "2026-12-30T16:29:03Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,476 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "248e80a20b",
+   "victim": "Google",
+   "victim_key": "google",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-29T15:00:16Z",
+   "last_seen": "2026-12-30T15:55:50Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "published": "2026-12-29T15:00:16Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "published": "2026-12-29T16:11:48Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/google-gemini-hacked/",
+     "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
+     "published": "2026-12-29T16:36:27Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+     "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+     "published": "2026-12-29T17:58:28Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/",
+     "title": "Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas",
+     "published": "2026-12-29T18:23:03Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+     "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
+     "published": "2026-12-29T21:11:23Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/news/google-confirms-theft-of-code-from-two-gemini-ai-models",
+     "title": "Google confirms theft of code from two Gemini AI models",
+     "published": "2026-12-30T15:55:50Z"
+    }
+   ]
+  },
+  {
+   "id": "f0f4c8b32f",
+   "victim": "SYNLAB",
+   "victim_key": "synlab",
+   "sector": "Healthcare",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T14:30:11Z",
+   "last_seen": "2026-12-30T14:30:11Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/",
+     "title": "SYNLAB hacked: medical, banking data and Social Security numbers stolen",
+     "published": "2026-12-30T14:30:11Z"
+    }
+   ]
+  },
+  {
+   "id": "00f96adf43",
+   "victim": "Apache Software Foundation",
+   "victim_key": "apache software foundation",
+   "sector": "Charities & non-profits",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T02:38:42Z",
+   "last_seen": "2026-12-30T13:58:29Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+     "published": "2026-12-30T02:38:42Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/apache-software-foundation-breach/",
+     "title": "Apache Software Foundation Hacked via Public Demo, Exposing Internal Backups and Credentials",
+     "published": "2026-12-30T07:14:59Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+     "title": "Apache Software Foundation discloses breach, resets credentials",
+     "published": "2026-12-30T13:58:29Z"
+    }
+   ]
+  },
+  {
+   "id": "2d7f22c0ed",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T13:43:55Z",
+   "last_seen": "2026-12-30T13:43:55Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec/",
+     "title": "Google reports theft of two AI models to SEC",
+     "published": "2026-12-30T13:43:55Z"
+    }
+   ]
+  },
+  {
+   "id": "2508678e31",
+   "victim": "Slovakia",
+   "victim_key": "slovakia",
+   "sector": "Government & defence",
+   "country": "Slovakia",
+   "country_key": "Slovakia",
+   "city": null,
+   "lat": 48.73,
+   "lon": 19.51,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-30T13:15:00Z",
+   "last_seen": "2026-12-30T13:15:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/slovakia-cyberattack-government-office",
+     "title": "Slovakia confirms cyberattack on government systems",
+     "published": "2026-12-30T13:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": "2c91eb7e3b",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Healthcare",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "source",
+   "type": "data_breach",
+   "records": "$7 million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-29T13:27:00Z",
+   "last_seen": "2026-12-30T13:02:36Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+     "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+     "published": "2026-12-29T13:27:00Z"
+    },
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/yale-new-haven-health-settlement-ny-ct-ma/",
+     "title": "Yale New Haven Health to Pay $7 Million to Resolve Multistate Data Breach Investigation",
+     "published": "2026-12-30T13:02:36Z"
+    }
+   ]
+  },
+  {
+   "id": "7468673957",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "Uzbekistan",
+   "country_key": "Uzbekistan",
+   "city": null,
+   "lat": 41.75,
+   "lon": 63.2,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T13:00:00Z",
+   "last_seen": "2026-12-30T13:00:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+     "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+     "published": "2026-12-30T13:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "eb943312cc",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T12:50:12Z",
+   "last_seen": "2026-12-30T12:50:12Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/",
+     "title": "Hackers Use Stolen AWS Credentials to Hunt Cloud Secrets as AI Attack Infrastructure Emerges",
+     "published": "2026-12-30T12:50:12Z"
+    }
+   ]
+  },
+  {
+   "id": "a0d6b18abc",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "14,435 Accounts",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T11:18:47Z",
+   "last_seen": "2026-12-30T11:18:47Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/hackers-breach-cybercrime-forum/",
+     "title": "Hackers Breach Cybercrime Forum, Leak 14,435 Accounts and Thousands of Private Messages",
+     "published": "2026-12-30T11:18:47Z"
+    }
+   ]
+  },
+  {
+   "id": "ed3d57c2e9",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T10:29:57Z",
+   "last_seen": "2026-12-30T10:29:57Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/mistral-ai-breach/",
+     "title": "Hackers Breach Mistral AI Coding Workspaces, Putting Source Code and API Keys at Risk",
+     "published": "2026-12-30T10:29:57Z"
+    }
+   ]
+  },
+  {
+   "id": "dcb2e3b1a5",
+   "victim": "Impact",
+   "victim_key": "impact",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "8.1 Million People",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T09:06:43Z",
+   "last_seen": "2026-12-30T09:06:43Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+     "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+     "published": "2026-12-30T09:06:43Z"
+    }
+   ]
+  },
+  {
+   "id": "61ac5d6c36",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T09:05:42Z",
+   "last_seen": "2026-12-30T09:05:42Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/fake-chrome-update/",
+     "title": "Fake Chrome Update Installs Mac Malware That Steals Passwords and Hijacks Browser Sessions",
+     "published": "2026-12-30T09:05:42Z"
+    }
+   ]
+  },
+  {
+   "id": "be11d16841",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Crypto & digital assets",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": "325,000 accounts",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T08:36:09Z",
+   "last_seen": "2026-12-30T08:36:09Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html",
+     "title": "Leaked.cx shuts down after massive data breach exposed 325,000 accounts",
+     "published": "2026-12-30T08:36:09Z"
+    }
+   ]
+  },
   {
    "id": "516ecf14a5",
    "victim": "Jio Payments Bank",
@@ -120,106 +590,6 @@
      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
      "published": "2026-12-30T07:23:20Z"
-    }
-   ]
-  },
-  {
-   "id": "00f96adf43",
-   "victim": "Apache Software Foundation",
-   "victim_key": "apache software foundation",
-   "sector": "Charities & non-profits",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-30T02:38:42Z",
-   "last_seen": "2026-12-30T07:14:59Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-     "published": "2026-12-30T02:38:42Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/apache-software-foundation-breach/",
-     "title": "Apache Software Foundation Hacked via Public Demo, Exposing Internal Backups and Credentials",
-     "published": "2026-12-30T07:14:59Z"
-    }
-   ]
-  },
-  {
-   "id": "248e80a20b",
-   "victim": "Google",
-   "victim_key": "google",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-29T15:00:16Z",
-   "last_seen": "2026-12-29T21:11:23Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-     "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-     "published": "2026-12-29T15:00:16Z"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-     "published": "2026-12-29T16:11:48Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/google-gemini-hacked/",
-     "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
-     "published": "2026-12-29T16:36:27Z"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-     "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-     "published": "2026-12-29T17:58:28Z"
-    },
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/",
-     "title": "Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas",
-     "published": "2026-12-29T18:23:03Z"
-    },
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
-     "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
-     "published": "2026-12-29T21:11:23Z"
     }
    ]
   },
@@ -492,38 +862,6 @@
      "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
      "title": "Citrix says breach exposed customers’ device management credentials",
      "published": "2026-12-29T13:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "2c91eb7e3b",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Healthcare",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": "$7 million",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-29T13:27:00Z",
-   "last_seen": "2026-12-29T13:27:00Z",
-   "sources": [
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
-     "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
-     "published": "2026-12-29T13:27:00Z"
     }
    ]
   },
