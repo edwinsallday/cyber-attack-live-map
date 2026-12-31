@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:11:53Z",
+ "updated": "2026-12-31T23:52:09Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,256 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "b8ecf05da1",
+   "victim": "Intruder",
+   "victim_key": "intruder",
+   "sector": "Technology",
+   "country": "France",
+   "country_key": "France",
+   "city": null,
+   "lat": 46.61,
+   "lon": 2.34,
+   "precision": "country",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-28T04:34:56Z",
+   "last_seen": "2026-12-31T21:00:07Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+     "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+     "published": "2026-12-28T04:34:56Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/",
+     "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+     "published": "2026-12-31T21:00:07Z"
+    }
+   ]
+  },
+  {
+   "id": "739dd3f235",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Government & defence",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-29T12:40:12Z",
+   "last_seen": "2026-12-31T20:56:54Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/",
+     "title": "Wyoming Governor Gordon declares state of emergency in response to cyberattacks",
+     "published": "2026-12-29T12:40:12Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+     "title": "Wyoming declares state of emergency after flood of cyberattacks",
+     "published": "2026-12-29T16:32:43Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+     "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+     "published": "2026-12-31T20:56:54Z"
+    }
+   ]
+  },
+  {
+   "id": "248e80a20b",
+   "victim": "Google",
+   "victim_key": "google",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-29T15:00:16Z",
+   "last_seen": "2026-12-31T20:45:56Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "published": "2026-12-29T15:00:16Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "published": "2026-12-29T16:11:48Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/google-gemini-hacked/",
+     "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
+     "published": "2026-12-29T16:36:27Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+     "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+     "published": "2026-12-29T17:58:28Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/",
+     "title": "Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas",
+     "published": "2026-12-29T18:23:03Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+     "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
+     "published": "2026-12-29T21:11:23Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/news/google-confirms-theft-of-code-from-two-gemini-ai-models",
+     "title": "Google confirms theft of code from two Gemini AI models",
+     "published": "2026-12-30T15:55:50Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/",
+     "title": "Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei",
+     "published": "2026-12-31T06:59:55Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+     "published": "2026-12-31T08:51:31Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/anthropic-hacking-attempts/",
+     "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft",
+     "published": "2026-12-31T09:09:29Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+     "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+     "published": "2026-12-31T16:14:11Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html",
+     "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+     "published": "2026-12-31T18:11:06Z"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/31/update-your-claude-install-to-kill-anthropics-data-theft/",
+     "title": "Update your Claude install to kill Anthropic’s data theft",
+     "published": "2026-12-31T20:45:56Z"
+    }
+   ]
+  },
+  {
+   "id": "7217c3acdc",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-31T18:52:26Z",
+   "last_seen": "2026-12-31T18:52:26Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/news/ai-assisted-cyberattacks-force-banks-worldwide-to-bolster-defenses",
+     "title": "AI-assisted cyberattacks force banks worldwide to bolster defenses",
+     "published": "2026-12-31T18:52:26Z"
+    }
+   ]
+  },
+  {
+   "id": "698253b2b1",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Education",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": "$1.2 Million",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-31T18:29:33Z",
+   "last_seen": "2026-12-31T18:29:33Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/31/attorney-general-james-secures-1-2-million-from-powerschool-after-2024-data-breach/",
+     "title": "Attorney General James Secures $1.2 Million from PowerSchool after 2024 Data Breach",
+     "published": "2026-12-31T18:29:33Z"
+    }
+   ]
+  },
   {
    "id": "c8f2ccc264",
    "victim": null,
@@ -94,98 +344,6 @@
      "url": "https://www.scworld.com/brief/leaked-cx-shuts-down-after-massive-data-breach",
      "title": "Leaked.cx shuts down after massive data breach",
      "published": "2026-12-31T16:46:47Z"
-    }
-   ]
-  },
-  {
-   "id": "248e80a20b",
-   "victim": "Google",
-   "victim_key": "google",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-29T15:00:16Z",
-   "last_seen": "2026-12-31T16:14:11Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-     "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-     "published": "2026-12-29T15:00:16Z"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-     "published": "2026-12-29T16:11:48Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/google-gemini-hacked/",
-     "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
-     "published": "2026-12-29T16:36:27Z"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-     "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-     "published": "2026-12-29T17:58:28Z"
-    },
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/",
-     "title": "Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas",
-     "published": "2026-12-29T18:23:03Z"
-    },
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
-     "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
-     "published": "2026-12-29T21:11:23Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/news/google-confirms-theft-of-code-from-two-gemini-ai-models",
-     "title": "Google confirms theft of code from two Gemini AI models",
-     "published": "2026-12-30T15:55:50Z"
-    },
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/",
-     "title": "Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei",
-     "published": "2026-12-31T06:59:55Z"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-     "published": "2026-12-31T08:51:31Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/anthropic-hacking-attempts/",
-     "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft",
-     "published": "2026-12-31T09:09:29Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-     "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-     "published": "2026-12-31T16:14:11Z"
     }
    ]
   },
@@ -1238,44 +1396,6 @@
      "url": "https://therecord.media/starlink-hack-vienna-students",
      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
      "published": "2026-12-29T16:45:00Z"
-    }
-   ]
-  },
-  {
-   "id": "739dd3f235",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Government & defence",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-29T12:40:12Z",
-   "last_seen": "2026-12-29T16:32:43Z",
-   "sources": [
-    {
-     "name": "DataBreaches.net",
-     "url": "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/",
-     "title": "Wyoming Governor Gordon declares state of emergency in response to cyberattacks",
-     "published": "2026-12-29T12:40:12Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-     "title": "Wyoming declares state of emergency after flood of cyberattacks",
-     "published": "2026-12-29T16:32:43Z"
     }
    ]
   },
@@ -2394,38 +2514,6 @@
      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
      "published": "2026-12-28T05:41:08Z"
-    }
-   ]
-  },
-  {
-   "id": "b8ecf05da1",
-   "victim": "Intruder",
-   "victim_key": "intruder",
-   "sector": "Technology",
-   "country": "France",
-   "country_key": "France",
-   "city": null,
-   "lat": 46.61,
-   "lon": 2.34,
-   "precision": "country",
-   "country_source": null,
-   "type": "supply_chain",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-28T04:34:56Z",
-   "last_seen": "2026-12-28T04:34:56Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-     "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-     "published": "2026-12-28T04:34:56Z"
     }
    ]
   },
