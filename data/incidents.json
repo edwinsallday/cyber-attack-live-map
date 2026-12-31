@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:00:12Z",
+ "updated": "2026-12-31T10:37:01Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -26,10 +26,121 @@
   "CSIS"
  ],
  "feed_errors": [
-  "Infosecurity Magazine: HTTP 503",
-  "Help Net Security: HTTP 301"
+  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
  ],
  "incidents": [
+  {
+   "id": "248e80a20b",
+   "victim": "Google",
+   "victim_key": "google",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-29T15:00:16Z",
+   "last_seen": "2026-12-31T08:51:31Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "published": "2026-12-29T15:00:16Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "published": "2026-12-29T16:11:48Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/google-gemini-hacked/",
+     "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
+     "published": "2026-12-29T16:36:27Z"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+     "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+     "published": "2026-12-29T17:58:28Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/",
+     "title": "Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas",
+     "published": "2026-12-29T18:23:03Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+     "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
+     "published": "2026-12-29T21:11:23Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/news/google-confirms-theft-of-code-from-two-gemini-ai-models",
+     "title": "Google confirms theft of code from two Gemini AI models",
+     "published": "2026-12-30T15:55:50Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/",
+     "title": "Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei",
+     "published": "2026-12-31T06:59:55Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+     "published": "2026-12-31T08:51:31Z"
+    }
+   ]
+  },
+  {
+   "id": "157d922c1c",
+   "victim": "Woolworths",
+   "victim_key": "woolworths",
+   "sector": "Retail & e-commerce",
+   "country": "South Africa",
+   "country_key": "South Africa",
+   "city": null,
+   "lat": -28.96,
+   "lon": 25.12,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": "$1 Billion",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-31T07:38:06Z",
+   "last_seen": "2026-12-31T07:38:06Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/woolworths-group-cyberattack-sales-impact/",
+     "title": "Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales",
+     "published": "2026-12-31T07:38:06Z"
+    }
+   ]
+  },
   {
    "id": "f4e48ab6d4",
    "victim": "Zoho",
@@ -52,7 +163,7 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-31T01:18:44Z",
-   "last_seen": "2026-12-31T02:44:39Z",
+   "last_seen": "2026-12-31T06:02:27Z",
    "sources": [
     {
      "name": "The Hacker News",
@@ -65,6 +176,44 @@
      "url": "https://cybersecuritynews.com/zoho-data-breach/",
      "title": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts",
      "published": "2026-12-31T02:44:39Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/zoho-data-breach-sensitive-information/",
+     "title": "Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe",
+     "published": "2026-12-31T06:02:27Z"
+    }
+   ]
+  },
+  {
+   "id": "419584889c",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-31T00:00:00Z",
+   "last_seen": "2026-12-31T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+     "title": "European banks shut off online services as cyberattacks surge",
+     "published": "2026-12-31T00:00:00Z"
     }
    ]
   },
@@ -263,74 +412,6 @@
      "url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/",
      "title": "Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records",
      "published": "2026-12-30T17:28:22Z"
-    }
-   ]
-  },
-  {
-   "id": "248e80a20b",
-   "victim": "Google",
-   "victim_key": "google",
-   "sector": "Technology",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-12-29T15:00:16Z",
-   "last_seen": "2026-12-30T15:55:50Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-     "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-     "published": "2026-12-29T15:00:16Z"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-     "published": "2026-12-29T16:11:48Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/google-gemini-hacked/",
-     "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
-     "published": "2026-12-29T16:36:27Z"
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-     "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-     "published": "2026-12-29T17:58:28Z"
-    },
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/",
-     "title": "Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas",
-     "published": "2026-12-29T18:23:03Z"
-    },
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
-     "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
-     "published": "2026-12-29T21:11:23Z"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/news/google-confirms-theft-of-code-from-two-gemini-ai-models",
-     "title": "Google confirms theft of code from two Gemini AI models",
-     "published": "2026-12-30T15:55:50Z"
     }
    ]
   },
