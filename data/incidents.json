@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:37:01Z",
+ "updated": "2026-12-31T18:11:53Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -25,10 +25,78 @@
   "Wired Security",
   "CSIS"
  ],
- "feed_errors": [
-  "Cybersecurity News: not well-formed (invalid token): line 1, column 119"
- ],
+ "feed_errors": [],
  "incidents": [
+  {
+   "id": "c8f2ccc264",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "France",
+   "country_key": "France",
+   "city": null,
+   "lat": 46.61,
+   "lon": 2.34,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-31T17:33:02Z",
+   "last_seen": "2026-12-31T17:33:02Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
+     "title": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach",
+     "published": "2026-12-31T17:33:02Z"
+    }
+   ]
+  },
+  {
+   "id": "be11d16841",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Crypto & digital assets",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": "325,000 accounts",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T08:36:09Z",
+   "last_seen": "2026-12-31T16:46:47Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html",
+     "title": "Leaked.cx shuts down after massive data breach exposed 325,000 accounts",
+     "published": "2026-12-30T08:36:09Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/leaked-cx-shuts-down-after-massive-data-breach",
+     "title": "Leaked.cx shuts down after massive data breach",
+     "published": "2026-12-31T16:46:47Z"
+    }
+   ]
+  },
   {
    "id": "248e80a20b",
    "victim": "Google",
@@ -51,7 +119,7 @@
    "summary": null,
    "confidence": "medium",
    "first_seen": "2026-12-29T15:00:16Z",
-   "last_seen": "2026-12-31T08:51:31Z",
+   "last_seen": "2026-12-31T16:14:11Z",
    "sources": [
     {
      "name": "BleepingComputer",
@@ -106,6 +174,284 @@
      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
      "published": "2026-12-31T08:51:31Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/anthropic-hacking-attempts/",
+     "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft",
+     "published": "2026-12-31T09:09:29Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+     "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+     "published": "2026-12-31T16:14:11Z"
+    }
+   ]
+  },
+  {
+   "id": "00f96adf43",
+   "victim": "Apache Software Foundation",
+   "victim_key": "apache software foundation",
+   "sector": "Charities & non-profits",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-30T02:38:42Z",
+   "last_seen": "2026-12-31T15:50:46Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+     "published": "2026-12-30T02:38:42Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/apache-software-foundation-breach/",
+     "title": "Apache Software Foundation Hacked via Public Demo, Exposing Internal Backups and Credentials",
+     "published": "2026-12-30T07:14:59Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+     "title": "Apache Software Foundation discloses breach, resets credentials",
+     "published": "2026-12-30T13:58:29Z"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/apache-software-foundation-discloses-security-breach-involving-internal-systems",
+     "title": "Apache Software Foundation discloses security breach involving internal systems",
+     "published": "2026-12-31T15:50:46Z"
+    }
+   ]
+  },
+  {
+   "id": "278b500f7d",
+   "victim": "Vail Resorts",
+   "victim_key": "vail resorts",
+   "sector": "Travel & hospitality",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-31T15:49:47Z",
+   "last_seen": "2026-12-31T15:49:47Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+     "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+     "published": "2026-12-31T15:49:47Z"
+    }
+   ]
+  },
+  {
+   "id": "8504568208",
+   "victim": "ZeroTier",
+   "victim_key": "zerotier",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-28T14:10:29Z",
+   "last_seen": "2026-12-31T15:17:26Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/zerotier-discloses-security-breach-involving-potential-exposure-of-controller-keys",
+     "title": "ZeroTier discloses security breach involving potential exposure of controller keys",
+     "published": "2026-12-28T14:10:29Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+     "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+     "published": "2026-12-31T15:17:26Z"
+    }
+   ]
+  },
+  {
+   "id": "f4e48ab6d4",
+   "victim": "Zoho",
+   "victim_key": "zoho",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "phishing",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-31T01:18:44Z",
+   "last_seen": "2026-12-31T14:45:30Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+     "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+     "published": "2026-12-31T01:18:44Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/zoho-data-breach/",
+     "title": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts",
+     "published": "2026-12-31T02:44:39Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/zoho-data-breach-sensitive-information/",
+     "title": "Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe",
+     "published": "2026-12-31T06:02:27Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+     "title": "Zoho confirms data breach after hackers compromise employee accounts",
+     "published": "2026-12-31T14:45:30Z"
+    }
+   ]
+  },
+  {
+   "id": "d5f6fd2bba",
+   "victim": null,
+   "victim_key": "",
+   "sector": null,
+   "country": "Italy",
+   "country_key": "Italy",
+   "city": null,
+   "lat": 43.47,
+   "lon": 12.22,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-31T14:37:00Z",
+   "last_seen": "2026-12-31T14:37:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+     "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+     "published": "2026-12-31T14:37:00Z"
+    }
+   ]
+  },
+  {
+   "id": "d16b2ade6a",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": "Spain",
+   "country_key": "Spain",
+   "city": null,
+   "lat": 40.35,
+   "lon": -3.62,
+   "precision": "country",
+   "country_source": null,
+   "type": "other",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-31T13:15:00Z",
+   "last_seen": "2026-12-31T13:15:00Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/spain-football-rfef-cyberattack",
+     "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+     "published": "2026-12-31T13:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": "5a97459260",
+   "victim": "Xchanging",
+   "victim_key": "xchanging",
+   "sector": "Banking & finance",
+   "country": "Italy",
+   "country_key": "Italy",
+   "city": null,
+   "lat": 43.47,
+   "lon": 12.22,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2026-12-31T10:36:33Z",
+   "last_seen": "2026-12-31T10:36:33Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/xchanging-cyberattack/",
+     "title": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms",
+     "published": "2026-12-31T10:36:33Z"
     }
    ]
   },
@@ -138,50 +484,6 @@
      "url": "https://thecyberexpress.com/woolworths-group-cyberattack-sales-impact/",
      "title": "Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales",
      "published": "2026-12-31T07:38:06Z"
-    }
-   ]
-  },
-  {
-   "id": "f4e48ab6d4",
-   "victim": "Zoho",
-   "victim_key": "zoho",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "phishing",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-31T01:18:44Z",
-   "last_seen": "2026-12-31T06:02:27Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-     "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-     "published": "2026-12-31T01:18:44Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/zoho-data-breach/",
-     "title": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts",
-     "published": "2026-12-31T02:44:39Z"
-    },
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/zoho-data-breach-sensitive-information/",
-     "title": "Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe",
-     "published": "2026-12-31T06:02:27Z"
     }
    ]
   },
@@ -444,50 +746,6 @@
      "url": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/",
      "title": "SYNLAB hacked: medical, banking data and Social Security numbers stolen",
      "published": "2026-12-30T14:30:11Z"
-    }
-   ]
-  },
-  {
-   "id": "00f96adf43",
-   "victim": "Apache Software Foundation",
-   "victim_key": "apache software foundation",
-   "sector": "Charities & non-profits",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": "wikidata",
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-30T02:38:42Z",
-   "last_seen": "2026-12-30T13:58:29Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-     "published": "2026-12-30T02:38:42Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/apache-software-foundation-breach/",
-     "title": "Apache Software Foundation Hacked via Public Demo, Exposing Internal Backups and Credentials",
-     "published": "2026-12-30T07:14:59Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-     "title": "Apache Software Foundation discloses breach, resets credentials",
-     "published": "2026-12-30T13:58:29Z"
     }
    ]
   },
@@ -782,38 +1040,6 @@
      "url": "https://cybersecuritynews.com/fake-chrome-update/",
      "title": "Fake Chrome Update Installs Mac Malware That Steals Passwords and Hijacks Browser Sessions",
      "published": "2026-12-30T09:05:42Z"
-    }
-   ]
-  },
-  {
-   "id": "be11d16841",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Crypto & digital assets",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "supply_chain",
-   "records": "325,000 accounts",
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-30T08:36:09Z",
-   "last_seen": "2026-12-30T08:36:09Z",
-   "sources": [
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html",
-     "title": "Leaked.cx shuts down after massive data breach exposed 325,000 accounts",
-     "published": "2026-12-30T08:36:09Z"
     }
    ]
   },
@@ -1894,38 +2120,6 @@
      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
      "published": "2026-12-28T14:45:00Z"
-    }
-   ]
-  },
-  {
-   "id": "8504568208",
-   "victim": "ZeroTier",
-   "victim_key": "zerotier",
-   "sector": null,
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-28T14:10:29Z",
-   "last_seen": "2026-12-28T14:10:29Z",
-   "sources": [
-    {
-     "name": "SC Media",
-     "url": "https://www.scworld.com/brief/zerotier-discloses-security-breach-involving-potential-exposure-of-controller-keys",
-     "title": "ZeroTier discloses security breach involving potential exposure of controller keys",
-     "published": "2026-12-28T14:10:29Z"
     }
    ]
   },
