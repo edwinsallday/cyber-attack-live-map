@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:52:09Z",
+ "updated": "2027-01-01T06:37:32Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,94 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "94b0dd7a8d",
+   "victim": "Citrix",
+   "victim_key": "citrix",
+   "sector": "Technology",
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-29T03:48:40Z",
+   "last_seen": "2027-01-01T05:26:30Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+     "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+     "published": "2026-12-29T03:48:40Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/citrix-cloud-breach/",
+     "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+     "published": "2026-12-29T04:54:25Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+     "title": "Citrix discloses breach, urges customers to rotate credentials",
+     "published": "2026-12-29T08:14:58Z"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+     "title": "Citrix says breach exposed customers’ device management credentials",
+     "published": "2026-12-29T13:30:00Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
+     "title": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps",
+     "published": "2027-01-01T05:26:30Z"
+    }
+   ]
+  },
+  {
+   "id": "138a74fe84",
+   "victim": "Zapier",
+   "victim_key": "zapier",
+   "sector": null,
+   "country": "United States",
+   "country_key": "United States of America",
+   "city": null,
+   "lat": 39.5,
+   "lon": -99.06,
+   "precision": "country",
+   "country_source": "wikidata",
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2027-01-01T03:29:05Z",
+   "last_seen": "2027-01-01T03:29:05Z",
+   "sources": [
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/zapier-data-breach/",
+     "title": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations",
+     "published": "2027-01-01T03:29:05Z"
+    }
+   ]
+  },
   {
    "id": "b8ecf05da1",
    "victim": "Intruder",
@@ -1478,56 +1566,6 @@
      "url": "https://www.scworld.com/brief/ansible-galaxy-platform-breached-by-hackers",
      "title": "Ansible Galaxy platform breached by hackers",
      "published": "2026-12-29T13:31:43Z"
-    }
-   ]
-  },
-  {
-   "id": "94b0dd7a8d",
-   "victim": "Citrix",
-   "victim_key": "citrix",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-29T03:48:40Z",
-   "last_seen": "2026-12-29T13:30:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-     "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-     "published": "2026-12-29T03:48:40Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/citrix-cloud-breach/",
-     "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
-     "published": "2026-12-29T04:54:25Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-     "title": "Citrix discloses breach, urges customers to rotate credentials",
-     "published": "2026-12-29T08:14:58Z"
-    },
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
-     "title": "Citrix says breach exposed customers’ device management credentials",
-     "published": "2026-12-29T13:30:00Z"
     }
    ]
   },
@@ -23532,38 +23570,6 @@
      "url": "https://www.infosecurity-magazine.com/news/chainalysis-customers-offensive/",
      "title": "Chainalysis Warns Customers After “Offensive Agentic” Security Incident",
      "published": "2026-11-02T09:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "b1bba571e1",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Energy & utilities",
-   "country": "Russia",
-   "country_key": "Russia",
-   "city": null,
-   "lat": 60.0,
-   "lon": 95.0,
-   "precision": "country",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-02T06:12:09Z",
-   "last_seen": "2026-11-02T06:12:09Z",
-   "sources": [
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/emergency-alert-app-cyberattacks-hit-russia/",
-     "title": "Russia and Ukraine Emergency Apps Hacked With Fake Threat Alerts",
-     "published": "2026-11-02T06:12:09Z"
     }
    ]
   }

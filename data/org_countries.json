@@ -699,6 +699,13 @@
  "yazio": {
   "checked": "2026-12-22"
  },
+ "zapier": {
+  "qid": "Q27150165",
+  "label": "Zapier",
+  "description": "software company based in California",
+  "country": "United States",
+  "checked": "2027-01-01"
+ },
  "zerotier": {
   "checked": "2026-12-28"
  },
