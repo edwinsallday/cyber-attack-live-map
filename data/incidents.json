@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:45:09Z",
+ "updated": "2027-01-01T22:11:04Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,62 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "f4e48ab6d4",
+   "victim": "Zoho",
+   "victim_key": "zoho",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "phishing",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-31T01:18:44Z",
+   "last_seen": "2027-01-01T21:11:46Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+     "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+     "published": "2026-12-31T01:18:44Z"
+    },
+    {
+     "name": "Cybersecurity News",
+     "url": "https://cybersecuritynews.com/zoho-data-breach/",
+     "title": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts",
+     "published": "2026-12-31T02:44:39Z"
+    },
+    {
+     "name": "The Cyber Express",
+     "url": "https://thecyberexpress.com/zoho-data-breach-sensitive-information/",
+     "title": "Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe",
+     "published": "2026-12-31T06:02:27Z"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+     "title": "Zoho confirms data breach after hackers compromise employee accounts",
+     "published": "2026-12-31T14:45:30Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html",
+     "title": "Zoho Confirms Employee Credentials Stolen in Social Engineering Attack",
+     "published": "2027-01-01T21:11:46Z"
+    }
+   ]
+  },
   {
    "id": "d1e9866493",
    "victim": null,
@@ -628,56 +684,6 @@
      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
      "published": "2026-12-31T15:17:26Z"
-    }
-   ]
-  },
-  {
-   "id": "f4e48ab6d4",
-   "victim": "Zoho",
-   "victim_key": "zoho",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "phishing",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-31T01:18:44Z",
-   "last_seen": "2026-12-31T14:45:30Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-     "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-     "published": "2026-12-31T01:18:44Z"
-    },
-    {
-     "name": "Cybersecurity News",
-     "url": "https://cybersecuritynews.com/zoho-data-breach/",
-     "title": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts",
-     "published": "2026-12-31T02:44:39Z"
-    },
-    {
-     "name": "The Cyber Express",
-     "url": "https://thecyberexpress.com/zoho-data-breach-sensitive-information/",
-     "title": "Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe",
-     "published": "2026-12-31T06:02:27Z"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-     "title": "Zoho confirms data breach after hackers compromise employee accounts",
-     "published": "2026-12-31T14:45:30Z"
     }
    ]
   },
