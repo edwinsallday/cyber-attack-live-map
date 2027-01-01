@@ -274,6 +274,13 @@
   "country": "Taiwan",
   "checked": "2026-12-03"
  },
+ "foxit": {
+  "qid": "Q5477193",
+  "label": "Foxit",
+  "description": "Chinese software company",
+  "country": "People's Republic of China",
+  "checked": "2027-01-01"
+ },
  "frontline education": {
   "checked": "2026-11-18"
  },

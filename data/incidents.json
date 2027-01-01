@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:37:32Z",
+ "updated": "2027-01-01T15:45:09Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -28,6 +28,76 @@
  "feed_errors": [],
  "incidents": [
   {
+   "id": "d1e9866493",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2027-01-01T13:41:40Z",
+   "last_seen": "2027-01-01T13:41:40Z",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling/",
+     "title": "Info on thousands of Sotheby’s high-wealth bidders leaked after “nothing but silence and stalling”",
+     "published": "2027-01-01T13:41:40Z"
+    }
+   ]
+  },
+  {
+   "id": "419584889c",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Banking & finance",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2026-12-31T00:00:00Z",
+   "last_seen": "2027-01-01T11:34:47Z",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+     "title": "European banks shut off online services as cyberattacks surge",
+     "published": "2026-12-31T00:00:00Z"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html",
+     "title": "Cyberattacks Disrupt Services of European Banks",
+     "published": "2027-01-01T11:34:47Z"
+    }
+   ]
+  },
+  {
    "id": "94b0dd7a8d",
    "victim": "Citrix",
    "victim_key": "citrix",
@@ -49,7 +119,7 @@
    "summary": null,
    "confidence": "low",
    "first_seen": "2026-12-29T03:48:40Z",
-   "last_seen": "2027-01-01T05:26:30Z",
+   "last_seen": "2027-01-01T07:02:29Z",
    "sources": [
     {
      "name": "The Hacker News",
@@ -80,6 +150,12 @@
      "url": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
      "title": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps",
      "published": "2027-01-01T05:26:30Z"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+     "published": "2027-01-01T07:02:29Z"
     }
    ]
   },
@@ -730,38 +806,6 @@
      "url": "https://thecyberexpress.com/woolworths-group-cyberattack-sales-impact/",
      "title": "Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales",
      "published": "2026-12-31T07:38:06Z"
-    }
-   ]
-  },
-  {
-   "id": "419584889c",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Banking & finance",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-12-31T00:00:00Z",
-   "last_seen": "2026-12-31T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-     "title": "European banks shut off online services as cyberattacks surge",
-     "published": "2026-12-31T00:00:00Z"
     }
    ]
   },
@@ -23506,70 +23550,6 @@
      "url": "https://www.hipaajournal.com/marathon-health-data-breach/",
      "title": "Marathon Health Data Breach Reportedly Affects 5.7 Million Individuals",
      "published": "2026-11-03T11:26:17Z"
-    }
-   ]
-  },
-  {
-   "id": "995515088b",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Crypto & digital assets",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "financial_theft",
-   "records": null,
-   "actor": null,
-   "attacker_country": "North Korea",
-   "attacker_lat": 40.14,
-   "attacker_lon": 127.16,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-02T10:15:00Z",
-   "last_seen": "2026-11-02T10:15:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/fbi-attributes-binance-north/",
-     "title": "FBI Attributes Binance Heist to North Korea’s TraderTraitor",
-     "published": "2026-11-02T10:15:00Z"
-    }
-   ]
-  },
-  {
-   "id": "9fb19f3000",
-   "victim": null,
-   "victim_key": "",
-   "sector": "Technology",
-   "country": null,
-   "country_key": null,
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "precision": "none",
-   "country_source": null,
-   "type": "other",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": false,
-   "summary": null,
-   "confidence": "low",
-   "first_seen": "2026-11-02T09:30:00Z",
-   "last_seen": "2026-11-02T09:30:00Z",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/chainalysis-customers-offensive/",
-     "title": "Chainalysis Warns Customers After “Offensive Agentic” Security Incident",
-     "published": "2026-11-02T09:30:00Z"
     }
    ]
   }
