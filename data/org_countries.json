@@ -400,6 +400,13 @@
   "country": "United States",
   "checked": "2026-12-16"
  },
+ "michelin": {
+  "qid": "Q151107",
+  "label": "Michelin",
+  "description": "French multinational tyre manufacturing company",
+  "country": "France",
+  "checked": "2027-01-02"
+ },
  "mistral ai": {
   "qid": "Q119718658",
   "label": "Mistral AI",
