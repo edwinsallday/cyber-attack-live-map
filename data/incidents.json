@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:11:04Z",
+ "updated": "2027-01-02T02:53:29Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,38 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "6f107b622a",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "other",
+   "records": "27 Users",
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2027-01-02T01:52:58Z",
+   "last_seen": "2027-01-02T01:52:58Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+     "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+     "published": "2027-01-02T01:52:58Z"
+    }
+   ]
+  },
   {
    "id": "f4e48ab6d4",
    "victim": "Zoho",
