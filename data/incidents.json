@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:11:14Z",
+ "updated": "2027-01-02T17:03:01Z",
  "coverage_from": "2026-11-18T03:12:00Z",
  "sources": [
   "The Hacker News",
@@ -27,6 +27,134 @@
  ],
  "feed_errors": [],
  "incidents": [
+  {
+   "id": "9fe2446d4f",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Technology",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "supply_chain",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2027-01-02T15:11:21Z",
+   "last_seen": "2027-01-02T15:11:21Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+     "title": "The biggest cybersecurity and cyberattack stories of 2026",
+     "published": "2027-01-02T15:11:21Z"
+    }
+   ]
+  },
+  {
+   "id": "6b73302485",
+   "victim": null,
+   "victim_key": "",
+   "sector": "Media & entertainment",
+   "country": "France",
+   "country_key": "France",
+   "city": null,
+   "lat": 46.61,
+   "lon": 2.34,
+   "precision": "country",
+   "country_source": null,
+   "type": "ransomware",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2027-01-02T14:59:23Z",
+   "last_seen": "2027-01-02T14:59:23Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/207082/cyber-crime/anubis-leak-exposes-part-of-the-french-criminal-file-against-telegram-founder-pavel-durov.html",
+     "title": "Anubis Leak Exposes Part of the French Criminal File Against Telegram Founder Pavel Durov",
+     "published": "2027-01-02T14:59:23Z"
+    }
+   ]
+  },
+  {
+   "id": "13b462a739",
+   "victim": "Alby",
+   "victim_key": "alby",
+   "sector": "Crypto & digital assets",
+   "country": null,
+   "country_key": null,
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "precision": "none",
+   "country_source": null,
+   "type": "financial_theft",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": false,
+   "summary": null,
+   "confidence": "low",
+   "first_seen": "2027-01-02T12:30:52Z",
+   "last_seen": "2027-01-02T12:30:52Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+     "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+     "published": "2027-01-02T12:30:52Z"
+    }
+   ]
+  },
+  {
+   "id": "2203b1d5ae",
+   "victim": "Italian Utility A2A",
+   "victim_key": "italian utility a2a",
+   "sector": "Energy & utilities",
+   "country": "Italy",
+   "country_key": "Italy",
+   "city": null,
+   "lat": 43.47,
+   "lon": 12.22,
+   "precision": "country",
+   "country_source": null,
+   "type": "data_breach",
+   "records": null,
+   "actor": null,
+   "attacker_country": null,
+   "attacker_lat": null,
+   "attacker_lon": null,
+   "critical": true,
+   "summary": null,
+   "confidence": "medium",
+   "first_seen": "2027-01-02T10:51:51Z",
+   "last_seen": "2027-01-02T10:51:51Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/207064/data-breach/italian-utility-a2a-confirms-data-theft-after-ai-assisted-cyberattack-italian-customers-face-fraud-risks.html",
+     "title": "Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks",
+     "published": "2027-01-02T10:51:51Z"
+    }
+   ]
+  },
   {
    "id": "40cb2eaae4",
    "victim": "Michelin",
@@ -23582,44 +23710,6 @@
      "url": "https://www.wired.com/story/binance-says-hackers-used-well-known-tricks-to-carry-out-a-dollar634-billion-heist/",
      "title": "Binance Says Hackers Used Well-Known Tricks to Carry Out a $6.34 Billion Heist",
      "published": "2026-11-03T19:04:58Z"
-    }
-   ]
-  },
-  {
-   "id": "0598a73861",
-   "victim": "Marathon Health",
-   "victim_key": "marathon health",
-   "sector": "Healthcare",
-   "country": "United States",
-   "country_key": "United States of America",
-   "city": null,
-   "lat": 39.5,
-   "lon": -99.06,
-   "precision": "country",
-   "country_source": null,
-   "type": "data_breach",
-   "records": null,
-   "actor": null,
-   "attacker_country": null,
-   "attacker_lat": null,
-   "attacker_lon": null,
-   "critical": true,
-   "summary": null,
-   "confidence": "medium",
-   "first_seen": "2026-11-03T11:00:10Z",
-   "last_seen": "2026-11-03T11:26:17Z",
-   "sources": [
-    {
-     "name": "HIPAA Journal",
-     "url": "https://www.hipaajournal.com/cognitive-health-technologies-data-breach/",
-     "title": "Cognitive Health Technologies Data Breach Affects 49,500 Individuals",
-     "published": "2026-11-03T11:00:10Z"
-    },
-    {
-     "name": "HIPAA Journal",
-     "url": "https://www.hipaajournal.com/marathon-health-data-breach/",
-     "title": "Marathon Health Data Breach Reportedly Affects 5.7 Million Individuals",
-     "published": "2026-11-03T11:26:17Z"
     }
    ]
   }
